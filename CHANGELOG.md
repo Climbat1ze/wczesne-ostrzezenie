@@ -8,7 +8,7 @@ liczenia, **PATCH** = poprawka wzorca, tekstu albo błędu. Wersja żyje w `app/
 ## [2.1.1] - 2026-11-28
 
 ### Zmienione
-- Przebieg co 2 godziny zamiast co godzinę, żeby zmniejszyć liczbę zapytań do Claude. Sztafeta czeka ok. 2 godzin,
+- Przebieg co 2 godziny zamiast co godzinę (CR-014), żeby zmniejszyć liczbę zapytań do Claude. Sztafeta czeka ok. 2 godzin,
   przebieg z crona jest pomijany przy danych młodszych niż 100 minut, czuwanie ratuje po 150 minutach, a issue „przerwa”
   zakłada po 240 minutach. Wyłączone automaty tygodniowe: autoulepszanie i zgłoszenia (pliki zostają, można je włączyć).
 
