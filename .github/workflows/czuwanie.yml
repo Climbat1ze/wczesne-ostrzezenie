@@ -1,8 +1,8 @@
 # Czuwanie nad przebiegami głównego workflow „wczesne-ostrzezenie”.
 # Co godzinę sprawdza wiek ostatniego zapisu na gałęzi dane (zapisuje ją każdy udany przebieg).
-# Ponad 90 min: uruchamia główny workflow ręcznie (workflow_dispatch, tryb harmonogram), bo GitHub gubi uruchomienia z crona.
-# Ponad 180 min: zakłada issue z etykietą „przerwa” (GitHub wysyła właścicielowi powiadomienie mailem). Jedno issue na incydent.
-# Po powrocie świeżych danych (poniżej 90 min) zamyka otwarte issue z komentarzem.
+# Ponad 150 min: uruchamia główny workflow ręcznie (workflow_dispatch, tryb harmonogram), bo GitHub gubi uruchomienia z crona.
+# Ponad 240 min: zakłada issue z etykietą „przerwa” (GitHub wysyła właścicielowi powiadomienie mailem). Jedno issue na incydent.
+# Po powrocie świeżych danych (poniżej 150 min) zamyka otwarte issue z komentarzem.
 name: czuwanie
 
 on:
@@ -34,7 +34,7 @@ jobs:
           echo "Ostatni zapis danych: $OST ($MIN min temu)"
           OTWARTE=$(gh issue list -R "$R" --label przerwa --state open --json number --jq '.[0].number // empty')
 
-          if [ "$MIN" -lt 90 ]; then
+          if [ "$MIN" -lt 150 ]; then
             if [ -n "$OTWARTE" ]; then
               gh issue close "$OTWARTE" -R "$R" --comment "Przebiegi wróciły: ostatni zapis danych $OST ($MIN min temu)."
             fi
@@ -49,7 +49,7 @@ jobs:
             echo "Główny workflow już trwa lub czeka ($AKTYWNE)"
           fi
 
-          if [ "$MIN" -ge 180 ] && [ -z "$OTWARTE" ]; then
+          if [ "$MIN" -ge 240 ] && [ -z "$OTWARTE" ]; then
             gh label create przerwa -R "$R" --color FBCA04 --description "Brak przebiegów głównego workflow" --force
             gh issue create -R "$R" --label przerwa \
               --title "Przerwa w przebiegach: $MIN min bez nowych danych" \

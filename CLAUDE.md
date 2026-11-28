@@ -1,6 +1,6 @@
 # Wczesne Ostrzeżenie
 
-Publiczny pulpit sygnałów zagrożenia wobec Polski i Bałtów (Python + RSS, GitHub Actions co godzinę, strona w GitHub Pages). Opis działania: `README.md`, routing zadań: `CONTEXT.md`, plany: `docs/`.
+Publiczny pulpit sygnałów zagrożenia wobec Polski i Bałtów (Python + RSS, GitHub Actions co 2 godziny, strona w GitHub Pages). Opis działania: `README.md`, routing zadań: `CONTEXT.md`, plany: `docs/`.
 
 ## Reguły globalne (linki, nie kopie)
 Reguły rozmowy wczytują się z `~/.claude/CLAUDE.md`. Reguły pracy w repo:

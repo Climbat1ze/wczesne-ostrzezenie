@@ -1,6 +1,6 @@
 # Wczesne Ostrzeżenie
 
-Pulpit sygnałów zagrożenia wobec Polski i Bałtów z ocenionych źródeł RSS, aktualizowany co godzinę. Główny parametr: współczynnik wpierdolu (WW, 0–100) i zegar zagłady.
+Pulpit sygnałów zagrożenia wobec Polski i Bałtów z ocenionych źródeł RSS, aktualizowany co 2 godziny. Główny parametr: współczynnik wpierdolu (WW, 0–100) i zegar zagłady.
 
 **Strona:** https://climbat1ze.github.io/wczesne-ostrzezenie/ · **Metodyka:** https://climbat1ze.github.io/wczesne-ostrzezenie/metodyka.html
 
@@ -28,7 +28,7 @@ gh secret set MAIL_DO -R Climbat1ze/wczesne-ostrzezenie
 ```
 
 ## Jak to działa
-Workflow `.github/workflows/ostrzezenie.yml` ma w harmonogramie minuty 13 i 43, ale pomija przebieg, gdy dane mają mniej niż 40 minut, więc zwykle działa raz na godzinę, a zgubione przez GitHub uruchomienie nadrabia drugi wpis. Pobiera kanały, tłumaczy bałtyckie i nordyckie nagłówki (Claude haiku na subskrypcji, wspólne paczki po 60 nagłówków ze wszystkich kanałów, w ramach dziennego budżetu), liczy WW, wysyła alarmy (najwyżej 3 na dobę, reszta zbiorczo) i publikuje stronę na GitHub Pages. Stan (historia, wpisy, statystyki źródeł, budżet, dziennik maili i alarmów, zdrowie) żyje na gałęzi `dane`, nadpisywanej jednym commitem przy każdym przebiegu.
+Workflow `.github/workflows/ostrzezenie.yml` ma w harmonogramie minuty 13 i 43, ale pomija przebieg, gdy dane mają mniej niż 100 minut, więc zwykle działa raz na 2 godziny, a zgubione przez GitHub uruchomienie nadrabia drugi wpis. Pobiera kanały, tłumaczy bałtyckie i nordyckie nagłówki (Claude haiku na subskrypcji, wspólne paczki po 60 nagłówków ze wszystkich kanałów, w ramach dziennego budżetu), liczy WW, wysyła alarmy (najwyżej 3 na dobę, reszta zbiorczo) i publikuje stronę na GitHub Pages. Stan (historia, wpisy, statystyki źródeł, budżet, dziennik maili i alarmów, zdrowie) żyje na gałęzi `dane`, nadpisywanej jednym commitem przy każdym przebiegu.
 
 W poniedziałek rano ten sam przebieg dodatkowo:
 - przegląda źródła (martwe kanały, koniec 30 dni próby) i zapisuje `app/zrodla.yaml` na `main`;

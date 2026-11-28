@@ -1,5 +1,5 @@
 # Workflow publicznego repo „wczesne-ostrzezenie”.
-# Co godzinę: pobranie kanałów, tłumaczenie bałtyckich nagłówków (subskrypcja Claude), WW, alarmy mailem, strona na GitHub Pages.
+# Co 2 godziny: pobranie kanałów, tłumaczenie bałtyckich nagłówków (subskrypcja Claude), WW, alarmy mailem, strona na GitHub Pages.
 # Raport tygodniowy mailem w poniedziałek o godzinie ze zmiennej STATUS_GODZINY (Warszawa, domyślnie 7).
 # Sekrety: SMTP_USER, SMTP_PASS (hasło aplikacji Gmail), MAIL_DO (odbiorcy po przecinku), CLAUDE_CODE_OAUTH_TOKEN.
 # Opcjonalnie: sekret MAIL_ADMIN; zmienne STATUS_GODZINY, STATUS_DNI, STATUS_FORMA, SITE_URL,
@@ -7,10 +7,10 @@
 # Settings → Pages → Source: GitHub Actions.
 name: wczesne-ostrzezenie
 
-# Sztafeta (od 2.0.3): każdy przebieg na końcu czeka ok. godziny i sam zleca następny (workflow_dispatch),
+# Sztafeta (od 2.0.3): każdy przebieg na końcu czeka ok. 2 godzin (od 2026-11-28; wcześniej godzinę) i sam zleca następny (workflow_dispatch),
 # bo GitHub gubi większość uruchomień z crona (4–5.11: 3 z ok. 45). Czeka tylko jeden job sztafety naraz
 # (nowszy anuluje starszy), więc łańcuchy się nie mnożą. Wyłącznik: zmienna repo SZTAFETA_WYLACZ=1.
-# Cron zostaje jako zapas: dwa wpisy co 30 minut; job „sprawdz” pomija przebieg z crona przy danych młodszych niż 40 minut.
+# Cron zostaje jako zapas: dwa wpisy co 30 minut; job „sprawdz” pomija przebieg z crona przy danych młodszych niż 100 minut.
 # Czuwanie (czuwanie.yml) ratuje, gdy przerwie się i sztafeta, i cron.
 on:
   schedule:
@@ -50,7 +50,7 @@ jobs:
           if [ -z "$OST" ]; then echo "uruchom=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           MIN=$(( ( $(date -u +%s) - $(date -u -d "$OST" +%s) ) / 60 ))
           echo "Ostatni zapis danych: $OST ($MIN min temu)"
-          if [ "$MIN" -lt 40 ]; then echo "Pomijam: świeże dane"; echo "uruchom=false" >> "$GITHUB_OUTPUT"; else echo "uruchom=true" >> "$GITHUB_OUTPUT"; fi
+          if [ "$MIN" -lt 100 ]; then echo "Pomijam: świeże dane"; echo "uruchom=false" >> "$GITHUB_OUTPUT"; else echo "uruchom=true" >> "$GITHUB_OUTPUT"; fi
 
   run:
     needs: sprawdz
@@ -159,7 +159,7 @@ jobs:
     needs: [sprawdz, run]
     if: ${{ !cancelled() && vars.SZTAFETA_WYLACZ != '1' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     permissions:
       actions: write
       contents: read
@@ -177,10 +177,10 @@ jobs:
           while true; do
             OST=$(gh api "repos/$R/commits/dane" --jq '.commit.committer.date' 2>/dev/null || echo "")
             TERAZ=$(date -u +%s)
-            CEL=$(( START + 45*60 ))
+            CEL=$(( START + 105*60 ))
             if [ -n "$OST" ]; then
               ZAPIS=$(date -u -d "$OST" +%s)
-              [ $(( ZAPIS + 58*60 )) -gt "$CEL" ] && CEL=$(( ZAPIS + 58*60 ))
+              [ $(( ZAPIS + 118*60 )) -gt "$CEL" ] && CEL=$(( ZAPIS + 118*60 ))
             fi
             [ "$TERAZ" -ge "$CEL" ] && break
             CZEKAJ=$(( CEL - TERAZ )); [ "$CZEKAJ" -gt 900 ] && CZEKAJ=900

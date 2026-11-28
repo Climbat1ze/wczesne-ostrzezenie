@@ -5,6 +5,13 @@ Zasada numeracji w tej aplikacji: **MAJOR** = nowy moduł albo zmiana sposobu li
 liczenia, **PATCH** = poprawka wzorca, tekstu albo błędu. Wersja żyje w `app/WERSJA`; test `tests/test_wersja.py` pilnuje,
 żeby pierwsza pozycja tego pliku była równa wersji. Zgłoszenia zmian (CR): `docs/change_requests.md`.
 
+## [2.1.1] - 2026-11-28
+
+### Zmienione
+- Przebieg co 2 godziny zamiast co godzinę, żeby zmniejszyć liczbę zapytań do Claude. Sztafeta czeka ok. 2 godzin,
+  przebieg z crona jest pomijany przy danych młodszych niż 100 minut, czuwanie ratuje po 150 minutach, a issue „przerwa”
+  zakłada po 240 minutach. Wyłączone automaty tygodniowe: autoulepszanie i zgłoszenia (pliki zostają, można je włączyć).
+
 ## [2.1.0] - 2026-11-16
 
 ### Zmienione
