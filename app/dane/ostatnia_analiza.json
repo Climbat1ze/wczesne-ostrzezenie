@@ -1,0 +1,1074 @@
+{
+ "wygenerowano": "2026-12-12T11:30+00:00",
+ "dzien": "2026-12-12",
+ "indeks": 17.1,
+ "natezenie": {
+  "wojska_granica": 0.494,
+  "gotowosc": 0.137,
+  "ewakuacja": 0.0,
+  "ostrzezenia_sojusznikow": 0.149,
+  "pretekst": 0.0,
+  "retoryka": 0.557,
+  "hybryda": 0.822,
+  "cyber": 0.602,
+  "granica_migracja": 0.339,
+  "przestrzen_transport": 0.0,
+  "cwiczenia": 0.0,
+  "deeskalacja": 0.904
+ },
+ "sila": {
+  "wojska_granica": 2.73,
+  "gotowosc": 0.59,
+  "ewakuacja": 0.0,
+  "ostrzezenia_sojusznikow": 0.65,
+  "pretekst": 0.0,
+  "retoryka": 3.26,
+  "hybryda": 6.91,
+  "cyber": 3.69,
+  "granica_migracja": 1.66,
+  "przestrzen_transport": 0.0,
+  "cwiczenia": 0.0,
+  "deeskalacja": 9.38
+ },
+ "wpisow_24h": 129,
+ "prog": {
+  "od": 0,
+  "nazwa": "Spokojnie",
+  "kolor": "zielony",
+  "opis": "Tło informacyjne bez wyraźnych sygnałów wobec Polski i Bałtów.",
+  "luzno": "Pij kawę",
+  "luzno_opis": "Świat jak zwykle wariuje, ale nie celuje w nas."
+ },
+ "trend": {
+  "wczoraj": 21.7,
+  "sr_7": 16.4,
+  "sr_30": 17.5,
+  "dni_historii": 53
+ },
+ "zbieznosc": {
+  "poziom": 2,
+  "nazwa": "Ostrzeżenie",
+  "kategorie": {
+   "wojska_granica": {
+    "grupy": 8,
+    "przyklady": [
+     {
+      "tytul": "Rosja chce wzmocnić wojska przy granicy z Polską. Padła deklaracja Putina",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkVfUHU0OGdKbDNNNW4xSWk0TkpZaVB0NW1KQkowbnkwUTFwVllTdmd1anM3NS1UQmRXMkRwenh1UnhlVC1naEtJelRCMHhLbWktTk4xNEJZRFdQbGhnTUtEYWdNbXkydVRmX19pQklnZTdxbXMzRTJBSkRWLVZXSmFIQXk3c3RTb3REX0ZxYkpBeTk1RDFaZ1lLQ2dudWhHZG42VlVwRXNHRDFxTHJrUVFGdw?oc=5",
+      "wydawca": "Strefa Obrony"
+     },
+     {
+      "tytul": "Zelenskyy says Russia plans to deploy 40,000 troops in Kaliningrad exclave",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPam83RmI4eV9lbnJ1LXBJejRwZUlPTmhLNXA3MU5lMW5LTkZsY1g3dUlocGgtUUI2S1lDckdYUFhjd25PRHp4Zm43YUN4QnN0LXhTUXhvUnBQSUo3cmJHNmk5bmg2VmtlZTZKeDdmQ0ppOGhoaUY1OVk5bmQ5RnBma2R2RUpVWmNCUlNlMGs3a3pGVTBhejI3em03M3ZnR1Y4ejhaUW9jd08xUVdRV1E?oc=5",
+      "wydawca": "Anadolu Ajansı"
+     },
+     {
+      "tytul": "Zelenskyy says Russia plans to deploy 40,000 troops in Kaliningrad",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUJib01nc09jNmVyazkxM1FIOWJxWWg4d1VId0Z5emV3SlU4WVJzOVV3V2NTa2FNVGdPblE2VGluY0c2NEpsMGFqTGhweG41SkZlZndycjBaUzVuVE9YdGY0eWRhbDdRb1BZNlJpYVZQY042ZjRPNFBHVDl3RXNkb0c5dk9qQllpeExYV1FtWGRJTktiUVFqT2xxVlU4WUQwWmMw?oc=5",
+      "wydawca": "Operativ Məlumat Mərkəzi"
+     },
+     {
+      "tytul": "Zelenskyy says Russia plans to deploy 40,000 troops in Kaliningrad",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcjNFVmVST25nSHd5TklIUGxncFdQWDFUcV80N3BNWU1lTlk2TWxwMEg3d0VEMjg1VmFObGZYUDQ2a0pWLTFjV0JYdkRzT3hReXlCR2I2aTRPNkhzYWhsc09DeUcyUVoyR25QNm4wQlNVanctZGJHV3g3MUFDSHdwdEcyN1hYejFoT2VOc0F5S1I?oc=5",
+      "wydawca": "Latest news from Azerbaijan"
+     }
+    ]
+   },
+   "gotowosc": {
+    "grupy": 0,
+    "przyklady": []
+   },
+   "ewakuacja": {
+    "grupy": 0,
+    "przyklady": []
+   },
+   "ostrzezenia_sojusznikow": {
+    "grupy": 1,
+    "przyklady": [
+     {
+      "tytul": "Poland issues warning over threat of air attack — RMF24",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkhIYWotQWpleEhXcXZfMXY0Zm5iQnY4RkJUdGJELVozSVhDOUw0Mi1xT05XU3QyT2tDUzBBYTRvUG9lcHZNRllYRk1aQS1jUWlkVEYwNk5JMS1YVE1jR0lHUE9lR2tlSXFaZXBVeWV4dzRwOTNzdzdpMXRBdUhwMG02OW43WkFCdlhJU0xRUU84Y3V6MGFUWA?oc=5",
+      "wydawca": "UA.NEWS"
+     }
+    ]
+   },
+   "pretekst": {
+    "grupy": 1,
+    "przyklady": [
+     {
+      "tytul": "Zełenski: nie można mówić o 21 dronach na terytorium Polski jak o wypadku",
+      "link": "https://defence24.pl/polityka-obronna/zelenski-nie-mozna-mowic-o-21-dronach-na-terytorium-polski-jak-o-wypadku",
+      "wydawca": "Defence24"
+     }
+    ]
+   },
+   "retoryka": {
+    "grupy": 9,
+    "przyklady": [
+     {
+      "tytul": "Pytanie, na które Putin nie znalazł odpowiedzi: „Wtedy zdecydujemy, co robić dalej”",
+      "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/klausimas-i-kuri-putinas-nerado-atsakymo-tada-ir-nuspresime-ka-daryti-po-to-57-2825786?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+      "wydawca": "15min.lt (Litwa)"
+     },
+     {
+      "tytul": "'We Have Nuclear Weapons': Putin Issues Warning To Britain, France Over Kaliningrad",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNGxDR05BTk1ULWd5bjZvQUltQjBZQXNadkw3OEgwend4RUMtYzg4ZV9BZHhTVjVoclNCR1F0eUM3QjdrN0d2TEkyZGd5MWUyc1V5Zy04ZGxqOXlaYTF6M0cydjNwUFRRMWtPX1NRejdDMmgzNHpGZkxoUlQ0LVlHLWh0RXhNQ0ZrZmhpS0Rjb1F1aTRIRi04M0lmaFFoelA5b2JjcWpFclp0S3d0TjcwVlNXNGRzcnNhc0E4MzltUVlPS3FEcDIyNDJCcGNBU29SS05EYWpB0gHbAUFVX3lxTE1qSTZnb200VFVfYUdqNWpGTmJ4cHp2bEFkcVdLV3BjdlZMVGE2SWoxNHRFQTZENHdKazdwNEYxV1ZXRTRlMXd1RG1qajNRV1JtYXI0YXZRWTR5ZnI4ckZDdDd3Q1NkZmlKbWI1Undob1BWRGR3VGlhZ3o3Qkpaa04zaVBXTVlKQV9vaEwzbjFUc3MxVG1SdWw2SVdFeDRxOGNOR2hOVzk2Q0lWMjdid2dXajNZbG9mbS1nUzVKVFo5MGFFWUF3a2J2cFcxWGlxd2R2aWJpcHY2TVBuSQ?oc=5",
+      "wydawca": "Times Now"
+     },
+     {
+      "tytul": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+      "link": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
+      "wydawca": "Al Jazeera English"
+     },
+     {
+      "tytul": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
+      "link": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1",
+      "wydawca": "Financial Times Europe"
+     }
+    ]
+   },
+   "hybryda": {
+    "grupy": 8,
+    "przyklady": [
+     {
+      "tytul": "17-letni Ukrainiec zatrzymany pod Warszawą. Planował dywersję",
+      "link": "https://www.rmf24.pl/regiony/warszawa/news-17-letni-ukrainiec-zatrzymany-pod-warszawa-planowal-dywersje,nIdn,1029738",
+      "wydawca": "RMF24 Polska"
+     },
+     {
+      "tytul": "Planował dywersję. 17-letni Ukrainiec zatrzymany pod Warszawą",
+      "link": "https://www.rp.pl/przestepczosc/art45618061-planowal-dywersje-17-letni-ukrainiec-zatrzymany-pod-warszawa",
+      "wydawca": "Rzeczpospolita"
+     },
+     {
+      "tytul": "W odpowiedzi na zagrożenie ze strony Rosji Norwegia tworzy jednostkę do walki z dywersją",
+      "link": "https://www.lrt.lt/naujienos/pasaulyje/6/3141248/reaguodama-i-rusijos-gresme-norvegija-kuria-kovos-su-diversijomis-padalini",
+      "wydawca": "LRT (Litwa, po litewsku)"
+     },
+     {
+      "tytul": "W odpowiedzi na zagrożenie ze strony Rosji Norwegia tworzy jednostkę do walki z dywersją",
+      "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/reaguodama-i-rusijos-gresme-norvegija-kuria-kovos-su-diversijomis-padalini-57-2826754?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+      "wydawca": "15min.lt (Litwa)"
+     }
+    ]
+   },
+   "przestrzen_transport": {
+    "grupy": 0,
+    "przyklady": []
+   }
+  },
+  "zbiezne": [
+   "wojska_granica",
+   "retoryka",
+   "hybryda"
+  ]
+ },
+ "analogia": [
+  {
+   "kategoria": "wojska_granica",
+   "kiedy": "XI 2021",
+   "co": "Zdjęcia satelitarne i dokument wywiadu USA: ok. 175 tys. żołnierzy przy granicy Ukrainy (Washington Post, 3.12.2021).",
+   "odpowiednik": "Rosja lub Białoruś gromadzi albo przerzuca własne wojska, sprzęt lub rakiety w pobliże Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": true,
+   "grup": 12,
+   "odrzucone": 18,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Inwestycje Rosji przy granicy NATO. Satelity ujawniły skalę prac",
+     "link": "https://defence24.pl/polityka-obronna/inwestycje-rosji-przy-granicy-nato-satelity-ujawnily-skale-prac",
+     "wydawca": "Defence24",
+     "powod": "Zdjęcia satelitarne pokazują rosyjską infrastrukturę przy granicy NATO umożliwiającą zwiększenie liczby wojsk – to analogia do satelitarnych dowodów z 2021, choć dotyczy infrastruktury, a nie samych w"
+    },
+    {
+     "tytul": "Rosja chce wzmocnić wojska przy granicy z Polską. Padła deklaracja Putina",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkVfUHU0OGdKbDNNNW4xSWk0TkpZaVB0NW1KQkowbnkwUTFwVllTdmd1anM3NS1UQmRXMkRwenh1UnhlVC1naEtJelRCMHhLbWktTk4xNEJZRFdQbGhnTUtEYWdNbXkydVRmX19pQklnZTdxbXMzRTJBSkRWLVZXSmFIQXk3c3RTb3REX0ZxYkpBeTk1RDFaZ1lLQ2dudWhHZG42VlVwRXNHRDFxTHJrUVFGdw?oc=5",
+     "wydawca": "Strefa Obrony",
+     "powod": "Nagłówek mówi o Rosji, która chce wzmocnić własne wojska przy granicy z Polską, więc strona i kierunek się zgadzają. Jest też odniesienie do deklaracji Putina. Pewność jest umiarkowana, bo to zapowied"
+    }
+   ]
+  },
+  {
+   "kategoria": "ostrzezenia_sojusznikow",
+   "kiedy": "XI–XII 2021",
+   "co": "USA i Wielka Brytania publicznie ostrzegają, że Rosja może zaatakować; odtajniają wywiad.",
+   "odpowiednik": "Rząd, wywiad albo dowództwo USA, Wielkiej Brytanii, NATO lub państwa regionu publicznie ostrzega, że Rosja lub Białoruś może zaatakować Polskę, Bałtów lub kraje nordyckie, albo ujawnia wywiad o takich planach. Rosyjskie oskarżenia, że to Polska lub NATO szykuje atak, NIE są odpowiednikiem (to pretekst).",
+   "trafienie": true,
+   "grup": 4,
+   "odrzucone": 30,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "War with Russia 'could come by 2028', Estonia warns",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGNZRFVZVWNuVmFMU0xuc2tRQXc5WkRMYlptOEVXUnhleUJ1UDJ1a0syUDUwY2pOLThsQ01BY1NaejNvbU5TRlByWlN5VTUzREozMDBPeDl5STZ1X1YyMDVvcU5IblVvZDBiSkYyZVlZR3FVMmkwQTRmTnhkc0prYXRDR3VEdV9ySjFWUm42Z2h1ZUJIQ0Z0OVBoUHNhS2dCcDBucllRNmt1OXgwMTM0?oc=5",
+     "wydawca": "Daily Mail",
+     "powod": "Rząd Estonii publicznie ostrzega, że wojna z Rosją może wybuchnąć do 2028 r. To ostrzeżenie państwa regionu, choć dość ogólne, bez ujawnionego wywiadu."
+    },
+    {
+     "tytul": "Estonia Warns Russia Could Attack NATO in 2028",
+     "link": "https://www.kyivpost.com/post/92458",
+     "wydawca": "Kyiv Post",
+     "powod": "Minister obrony Estonii (państwo regionu) publicznie ostrzega, że Rosja może zaatakować NATO w 2028 r. To konkretna wypowiedź urzędnika rządowego, choć bez ujawnienia wywiadu."
+    }
+   ]
+  },
+  {
+   "kategoria": "retoryka",
+   "kiedy": "17.12.2021",
+   "co": "Rosja publikuje projekty traktatów z NATO i USA: żądanie gwarancji bezpieczeństwa i wycofania NATO.",
+   "odpowiednik": "Rosja stawia NATO, Polsce lub Bałtom formalne żądania albo ultimatum dotyczące bezpieczeństwa (wycofanie wojsk, gwarancje, strefy wpływów).",
+   "trafienie": false,
+   "grup": 1,
+   "odrzucone": 63,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Rosja postawiła żądania w sprawie wojny. Media: Jedno dotyczy Polski",
+     "link": "https://www.polsatnews.pl/wiadomosc/2026-11-14/rosja-postawila-zadania-w-sprawie-wojny-media-jedno-dotyczy-polski/",
+     "wydawca": "Polsat News Świat",
+     "powod": "Rosja (strona działająca) według NYT domagała się w negocjacjach wycofania wojsk NATO ze wschodniej flanki, w tym z Polski, czyli formalnego żądania bezpieczeństwa wobec NATO/Polski. Zgodne z kryteriu"
+    }
+   ]
+  },
+  {
+   "kategoria": "cyber",
+   "kiedy": "14.01.2022",
+   "co": "Atak na ukraińskie strony rządowe i złośliwe oprogramowanie WhisperGate.",
+   "odpowiednik": "Poważny cyberatak na instytucje państwowe lub infrastrukturę Polski, Bałtów albo krajów nordyckich, przypisywany Rosji lub Białorusi.",
+   "trafienie": false,
+   "grup": 1,
+   "odrzucone": 40,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Atak prorosyjskiej grupy na polską oczyszczalnię ścieków. Policja potwierdza",
+     "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-prorosyjskiej-grupy-na-polska-oczyszczalnie-sciekow-policja-potwierdza",
+     "wydawca": "CyberDefence24",
+     "powod": "Cyberatak prorosyjskiej grupy na polską oczyszczalnię ścieków, zmieniono parametry urządzeń, policja potwierdza. Dotyczy polskiej infrastruktury i grupy powiązanej z Rosją. Skala jest jednak lokalna, "
+    }
+   ]
+  },
+  {
+   "kategoria": "pretekst",
+   "kiedy": "14.01.2022",
+   "co": "USA ostrzegają, że Rosja przygotowuje operację pod fałszywą flagą jako pretekst.",
+   "odpowiednik": "Zachodnie służby lub rządy ostrzegają, że Rosja szykuje prowokację pod fałszywą flagą wobec Polski, Bałtów lub krajów nordyckich, albo Rosja oskarża te państwa o przygotowanie ataku i buduje w ten sposób pretekst.",
+   "trafienie": true,
+   "grup": 32,
+   "odrzucone": 71,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Poland and allies say Russian missile a ‘provocation’ from Moscow",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek9CbTRRak9LTkFNemd6T1BrTlFqajIyaFpTZTY5bzFVenJ1dlhHMktHWW9CQldxOUlOOHBZaGVodVRUejBudmFqZmJIWmZQbWhhZ3BIZUJjRHc1bXkxU3M5QmdFN050N2tBdU9WMVREUkZjaUlRUEZEdENNU1ZKWmZDMnJvRGFMSGRvTWJlLXhNc2FO?oc=5",
+     "wydawca": "Macau Business",
+     "powod": "Polska i sojusznicy publicznie nazywają rosyjską rakietę 'prowokacją' Moskwy – zachodnie rządy wskazują na celową prowokację wobec Polski. Nie jest to jednak ostrzeżenie z wyprzedzeniem o fałszywej fl"
+    },
+    {
+     "tytul": "Poland prevented Russian false-flag operation at border, says advisor to defence minister",
+     "link": "https://notesfrompoland.com/2026/11/20/poland-prevented-russian-false-flag-operation-at-border-says-advisor-to-defence-minister/",
+     "wydawca": "Notes from Poland",
+     "powod": "Doradca ministra obrony Polski mówi o udaremnionej rosyjskiej operacji pod fałszywą flagą na granicy. To konkretne zdarzenie i zachodnie ostrzeżenie dotyczące Polski."
+    }
+   ]
+  },
+  {
+   "kategoria": "gotowosc",
+   "kiedy": "I 2022",
+   "co": "Doniesienia o zapasach krwi i szpitalach polowych przy granicy.",
+   "odpowiednik": "Rosja lub Białoruś gromadzi zapasy krwi, rozwija szpitale polowe, mobilizuje rezerwistów albo podnosi gotowość bojową w pobliżu Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": true,
+   "grup": 6,
+   "odrzucone": 9,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Rozkaz Łukaszenki dotarł do granicy z Litwą",
+     "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/lukasenkos-nurodymas-pasieke-lietuvos-pasieni-57-2817132?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+     "wydawca": "15min.lt (Litwa)",
+     "powod": "Rozkaz Łukaszenki o sprawdzeniu gotowości bojowej oddziałów ochotniczych dotarł do rejonów przy granicy z Litwą."
+    },
+    {
+     "tytul": "Pełna gotowość bojowa na granicy z Polską. Łukaszenka wydał rozkaz. Co to oznacza?",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xc213UjdqRUtUNnE1VC1TdWJUMWtlUmZibkxqN0ltSXFxc1gtTVN6ZlFEZExSYVI5bFRQWmR2TWp4cDk1TTU3cFRWekJfSG1iOGczNUFIOUFELS1MT1EyNjZWS25zbEk?oc=5",
+     "wydawca": "Nasza Polska",
+     "powod": "Łukaszenka rozkazał pełną gotowość bojową na granicy z Polską."
+    }
+   ]
+  },
+  {
+   "kategoria": "ewakuacja",
+   "kiedy": "23.01 i 11.02.2022",
+   "co": "USA ewakuują rodziny dyplomatów z Kijowa, potem wzywają obywateli do wyjazdu.",
+   "odpowiednik": "Państwa zachodnie ewakuują dyplomatów lub wzywają obywateli do opuszczenia Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 8,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "cwiczenia",
+   "kiedy": "10–20.02.2022",
+   "co": "Ćwiczenia Union Resolve na Białorusi; wojska rosyjskie nie wracają po ich końcu.",
+   "odpowiednik": "Duże ćwiczenia wojsk Rosji lub Białorusi blisko Polski, Bałtów lub krajów nordyckich, zwłaszcza gdy wojska nie wracają po ich końcu. Ćwiczenia NATO, Polski albo państw europejskich NIE są odpowiednikiem.",
+   "trafienie": false,
+   "grup": 1,
+   "odrzucone": 23,
+   "niezweryfikowane": 1,
+   "przyklady": [
+    {
+     "tytul": "Ekspert: Home run dla Rosji po rakietach manewrujących nad Polską",
+     "link": "https://www.sverigesradio.se/artikel/9352112",
+     "wydawca": "Sveriges Radio Ekot (Szwecja)",
+     "powod": null
+    }
+   ]
+  },
+  {
+   "kategoria": "przestrzen_transport",
+   "kiedy": "II 2022",
+   "co": "Ubezpieczyciele i linie lotnicze wycofują się z ukraińskiego nieba; 24.02 zamknięcie przestrzeni.",
+   "odpowiednik": "Ubezpieczyciele lub linie lotnicze wycofują się z lotów nad Polską, Bałtami lub krajami nordyckimi z powodu zagrożenia wojskowego, albo przestrzeń zostaje zamknięta.",
+   "trafienie": false,
+   "grup": 1,
+   "odrzucone": 7,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Polskie lotnisko wstrzymuje ruch lotniczy z powodu podejrzenia naruszenia przestrzeni powietrznej",
+     "link": "https://www.berlingske.dk/internationalt/polsk-lufthavn-stopper-flytrafik-efter-mistanke-om-luftrumskraenkelse?referrer=RSS",
+     "wydawca": "Berlingske (Dania)",
+     "powod": "Polskie lotnisko wstrzymało ruch z powodu podejrzenia naruszenia przestrzeni powietrznej, co jest zamknięciem przestrzeni z powodu zagrożenia wojskowego, choć tymczasowym."
+    }
+   ]
+  },
+  {
+   "kategoria": "hybryda",
+   "kiedy": "II 2022",
+   "co": "Incydenty i ostrzał w Donbasie przedstawiane przez Rosję jako ataki Ukrainy.",
+   "odpowiednik": "Incydenty, sabotaż, drony lub prowokacje na terytorium Polski, Bałtów lub krajów nordyckich, przypisywane Rosji lub Białorusi albo przedstawiane przez Rosję jako agresja tych państw.",
+   "trafienie": true,
+   "grup": 90,
+   "odrzucone": 156,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Norway says Russia sought Norwegian recruits for sabotage against Ukraine support",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXVTdF9NMTFFMk40VmktZmFZNXM5V3ZRZ1pmNzJwTGg4LWVQc2lOVXR6ZWpibWZ2MGlVVkRwdDB0cGtfRG9sX2JaV3IyWUVtMktha2lOazVwOEZjdlpUR2dPLVJ4VFRQTlJCdERleE1YY1JsbTM5eG5oZG1Zd2VVVV9zcUQzMm5UTE16cDdtYVNwdlBRVGF3Nkd2X1phdnVLOEFRUnh4bERRTmZaSVRlYWJXOEptTXdRb1A0ZVhn?oc=5",
+     "wydawca": "Anadolu Ajansı",
+     "powod": "Norwegia informuje, że Rosja szukała norweskich rekrutów do sabotażu wymierzonego we wsparcie dla Ukrainy – to konkretne zdarzenie dotyczące kraju nordyckiego, przypisane Rosji. Nie jest to jednak sab"
+    },
+    {
+     "tytul": "Ukraine and Poland arrest 42 over suspected Russian sabotage",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWY1LUFUazNmT0RVSFEyX2hrU2Z6RVQ0TXhKaTVZbG9kdExQSk5tTWpzZDVZbFNKMThSenFNWVlhUVpuMjI3a1ZZRHlsR1BSaVJvb1l6eFB5cmVJem9aN2syYlBQenhBY3hlNDE0cl9wV3NsYk4wdzl2X0dTaWtfOG5oc3NTMzdt?oc=5",
+     "wydawca": "Latest news from Azerbaijan",
+     "powod": "Aresztowanie 42 osób w Polsce i na Ukrainie za podejrzewany rosyjski sabotaż – dotyczy także Polski, choć lokalizacja czynów nie jest dokładnie określona."
+    }
+   ]
+  }
+ ],
+ "skoki": [],
+ "trend_alarm": {
+  "stan": "norma",
+  "opis": "średnia z 7 dni +1 pkt wobec normy 17 z poprzednich 30 dni; suma nadwyżek 0 przy progu 26.",
+  "norma": 16.6,
+  "sigma": 6.4,
+  "suma": 0.0,
+  "prog": 25.7,
+  "nadwyzka_7d": 1.0
+ },
+ "najwazniejsze": [
+  {
+   "tytul": "Zelensky: Putin will deploy 40k troops to Kaliningrad",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkJIbjJOa2w1SEJ1NUZlbDRGSUhMd0hNOXREYmduMVFKU2EwUEo5RGNBZzhnNEh6emtsMTFLMVZDQzFITExfWDl4SmR0MV9Ha25QNWFqZndRRmpzdjFxUlo3UGVNNW8yd1ZIdzZUWG44Xzk3YmZxXzh5VGlRWjhYdGN2ZU5wNEI0QVpJa3JicTVSZ29rcnRKX3lZQTJTTHgwNEpkSnln?oc=5",
+   "lead": "Zelensky: Putin will deploy 40k troops to Kaliningrad The Telegraph",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-11T13:07+00:00",
+   "kategorie": [
+    "wojska_granica"
+   ],
+   "ocena": 2.16,
+   "zrodla": [
+    [
+     "The Telegraph",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkJIbjJOa2w1SEJ1NUZlbDRGSUhMd0hNOXREYmduMVFKU2EwUEo5RGNBZzhnNEh6emtsMTFLMVZDQzFITExfWDl4SmR0MV9Ha25QNWFqZndRRmpzdjFxUlo3UGVNNW8yd1ZIdzZUWG44Xzk3YmZxXzh5VGlRWjhYdGN2ZU5wNEI0QVpJa3JicTVSZ29rcnRKX3lZQTJTTHgwNEpkSnln?oc=5"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Szefowie dyplomacji Rosji i Norwegii telefonicznie omówili „kwestie międzynarodowe”",
+   "link": "https://www.lrt.lt/naujienos/pasaulyje/6/3141417/rusijos-ir-norvegijos-diplomatijos-vadovai-telefonu-aptare-tarptautinius-klausimus",
+   "lead": "Gdy Norwegia ostrzegała przed – jej zdaniem – zagrożeniem dywersją płynącym z Moskwy, rosyjski minister spraw zagranicznych Siergiej Ławrow w piątek rozmawiał telefonicznie z szefem dyplomacji tego skandynawskiego kraju, poinformowała Rosj…",
+   "jezyk": "lt",
+   "oryginal": "Rusijos ir Norvegijos diplomatijos vadovai telefonu aptarė „tarptautinius klausimus“",
+   "data": "2026-12-11T17:07+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 2.04,
+   "zrodla": [
+    [
+     "LRT (Litwa, po litewsku)",
+     "https://www.lrt.lt/naujienos/pasaulyje/6/3141417/rusijos-ir-norvegijos-diplomatijos-vadovai-telefonu-aptare-tarptautinius-klausimus"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Cyberatak na Certum z użyciem AI. Problemy z podpisem elektronicznym",
+   "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-certum-z-uzyciem-ai-problemy-z-podpisem-elektronicznym",
+   "lead": "Systemy Certum, jednego z największych dostawców usług w Polsce, stały się celem wielowektorowego cyberataku z wykorzystaniem sztucznej inteligencji. Incydent dotknął m.in. system umożliwiający składanie wniosków o wydanie i odnowienie podpisu elektronicznego.",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-11T15:20+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.7,
+   "zrodla": [
+    [
+     "CyberDefence24",
+     "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-certum-z-uzyciem-ai-problemy-z-podpisem-elektronicznym"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Estonia Warns Russia's Shadow War Is No Longer Just An Eastern Flank Problem",
+   "link": "https://www.rferl.org/a/estonia-minister-taro-russia-sabotage-europe/33918143.html",
+   "lead": "Estonia's Interior Minister Igor Taro says Russia's escalating campaign of sabotage and covert operations across Europe should be understood as a war against the entire continent, not simply a threat to countries on NATO's eastern flank.",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-12T07:18+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.7,
+   "zrodla": [
+    [
+     "Radio Free Europe / Radio Liberty",
+     "https://www.rferl.org/a/estonia-minister-taro-russia-sabotage-europe/33918143.html"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Streeting says Britain is not counting down to war",
+   "link": "https://ukdefencejournal.org.uk/streeting-says-britain-is-not-counting-down-to-war/",
+   "lead": "Wes Streeting says Britain is not counting down to war after his 1,000 days warning, and wants NATO's estimate of when Russia could attack pushed back. The post Streeting says Britain is not counting down to war first appeared on UK Defence Journal .",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-12T07:00+00:00",
+   "kategorie": [
+    "ostrzezenia_sojusznikow"
+   ],
+   "ocena": 1.58,
+   "zrodla": [
+    [
+     "UK Defence Journal",
+     "https://ukdefencejournal.org.uk/streeting-says-britain-is-not-counting-down-to-war/"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Norway says Russia sought Norwegian recruits for sabotage against Ukraine support",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXVTdF9NMTFFMk40VmktZmFZNXM5V3ZRZ1pmNzJwTGg4LWVQc2lOVXR6ZWpibWZ2MGlVVkRwdDB0cGtfRG9sX2JaV3IyWUVtMktha2lOazVwOEZjdlpUR2dPLVJ4VFRQTlJCdERleE1YY1JsbTM5eG5oZG1Zd2VVVV9zcUQzMm5UTE16cDdtYVNwdlBRVGF3Nkd2X1phdnVLOEFRUnh4bERRTmZaSVRlYWJXOEptTXdRb1A0ZVhn?oc=5",
+   "lead": "Norway says Russia sought Norwegian recruits for sabotage against Ukraine support Anadolu Ajansı",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-11T14:11+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "Anadolu Ajansı",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXVTdF9NMTFFMk40VmktZmFZNXM5V3ZRZ1pmNzJwTGg4LWVQc2lOVXR6ZWpibWZ2MGlVVkRwdDB0cGtfRG9sX2JaV3IyWUVtMktha2lOazVwOEZjdlpUR2dPLVJ4VFRQTlJCdERleE1YY1JsbTM5eG5oZG1Zd2VVVV9zcUQzMm5UTE16cDdtYVNwdlBRVGF3Nkd2X1phdnVLOEFRUnh4bERRTmZaSVRlYWJXOEptTXdRb1A0ZVhn?oc=5"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Russian nuclear threat in Kaliningrad is ‘real’, Sikorski warns",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbXVfUFdIaExSQjNUeWtJUFZOdkM5d2NQZU11aG5GMVVWM0VWTmEtanJvQktDNDdFMEdFbURKU2hwYy1hZ3dINm96RFBvTFlRV0VvRTZsRlF6ZGpGX1RwUDc3YkpSYm1mOFZqNXNWU3B0aWc3WVVnRVM3N0p4UWF1VWJNVS1RTFY3b0NwLWZMaERlRm83SE5IQg?oc=5",
+   "lead": "Russian nuclear threat in Kaliningrad is ‘real’, Sikorski warns TVP World",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-11T17:15+00:00",
+   "kategorie": [
+    "retoryka"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "TVP World",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbXVfUFdIaExSQjNUeWtJUFZOdkM5d2NQZU11aG5GMVVWM0VWTmEtanJvQktDNDdFMEdFbURKU2hwYy1hZ3dINm96RFBvTFlRV0VvRTZsRlF6ZGpGX1RwUDc3YkpSYm1mOFZqNXNWU3B0aWc3WVVnRVM3N0p4UWF1VWJNVS1RTFY3b0NwLWZMaERlRm83SE5IQg?oc=5"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Norway’s FM speaks with Lavrov amid Russian sabotage warnings",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TY2R4VDkwRElvNldiZjdmblFldERMQkFpWjZxVTVQM3NWWFVYNnVQdFJHOFBreHhDVkNreDJfWTlLckk1VDNkNmtpLVZ3ME5wUGlHam9NaFViRGJFcGxrY0J6LXp2dkVZZlNGY1huMzdOSV9TZUFYQkpoOUZVSHc?oc=5",
+   "lead": "Norway’s FM speaks with Lavrov amid Russian sabotage warnings AOL.co.uk",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-11T20:05+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "AOL.co.uk",
+     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TY2R4VDkwRElvNldiZjdmblFldERMQkFpWjZxVTVQM3NWWFVYNnVQdFJHOFBreHhDVkNreDJfWTlLckk1VDNkNmtpLVZ3ME5wUGlHam9NaFViRGJFcGxrY0J6LXp2dkVZZlNGY1huMzdOSV9TZUFYQkpoOUZVSHc?oc=5"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Norweski minister zadzwonił do Ławrowa",
+   "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/norvegijos-ministras-skambino-lavrovui-57-2827162?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "lead": "Gdy Norwegia ostrzegała przed – jej zdaniem – zagrożeniem dywersją płynącym z Moskwy, rosyjski minister spraw zagranicznych Siergiej Ławrow w piątek rozmawiał telefonicznie z szefem dyplomacji tego skandynawskiego kraju, poinformowała Rosj…",
+   "jezyk": "lt",
+   "oryginal": "Norvegijos ministras skambino Lavrovui",
+   "data": "2026-12-11T16:45+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.39,
+   "zrodla": [
+    [
+     "15min.lt (Litwa)",
+     "https://www.15min.lt/naujiena/aktualu/pasaulis/norvegijos-ministras-skambino-lavrovui-57-2827162?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Norway Creates Anti-Sabotage Unit Amid Growing Russian Threat",
+   "link": "https://www.kyivpost.com/post/92767",
+   "lead": "Norway has established a dedicated counter-sabotage unit after its security service revealed Russian attempts to recruit Norwegian citizens for covert operations. Intelligence officials warned that undermining support for Ukraine could be Moscow’s primary objective.",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-12T00:49+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.39,
+   "zrodla": [
+    [
+     "Kyiv Post",
+     "https://www.kyivpost.com/post/92767"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Cyberatak na polski serwis rządowy. Strona tymczasowo wyłączona",
+   "link": "https://www.rmf24.pl/fakty/polska/news-cyberatak-na-polski-serwis-rzadowy-strona-tymczasowo-wylaczo,nIdn,1029957",
+   "lead": "Cyberatak na polski serwis rządowy. Strona tymczasowo wyłączona",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-11T13:40+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.2,
+   "zrodla": [
+    [
+     "RMF24 Polska",
+     "https://www.rmf24.pl/fakty/polska/news-cyberatak-na-polski-serwis-rzadowy-strona-tymczasowo-wylaczo,nIdn,1029957"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "US, Ukraine, Europe, NATO discuss post-conflict security guarantees in Brussels — Kushner",
+   "link": "https://tass.com/world/2233763",
+   "lead": "The US leader’s special envoy emphasized that much of the work required to end the war is complex, technical and takes place away from the headlines",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-11T15:09+00:00",
+   "kategorie": [
+    "retoryka"
+   ],
+   "ocena": 1.2,
+   "zrodla": [
+    [
+     "TASS (EN)",
+     "https://tass.com/world/2233763"
+    ]
+   ],
+   "grup": 1
+  }
+ ],
+ "wlasne": [
+  {
+   "tytul": "Estonia Warns Russia's Shadow War Is No Longer Just An Eastern Flank Problem",
+   "link": "https://www.rferl.org/a/estonia-minister-taro-russia-sabotage-europe/33918143.html",
+   "wydawca": "Radio Free Europe / Radio Liberty",
+   "data": "2026-12-12T07:18+00:00",
+   "zdjete": [
+    "ostrzezenia_sojusznikow"
+   ],
+   "zdjete_nazwy": [
+    "ostrzeżenia wywiadu i sojuszników"
+   ],
+   "powod": "Wypowiedź estońskiego ministra spraw wewnętrznych (strona własna) ostrzegająca przed rosyjską kampanią sabotażu i operacji niejawnych w Europie. Opisuje ona działania przeciwnika (hybryda), więc ta ka",
+   "grup": 1
+  },
+  {
+   "tytul": "NKVC: rosyjski i białoruski wywiad na „Telegramie” zachęcają do zbierania danych o wojsku",
+   "link": "https://www.lrt.lt/naujienos/lietuvoje/2/3141434/nkvc-rusijos-ir-baltarusijos-zvalgybos-telegram-kviecia-rinkti-duomenis-apie-kariuomene",
+   "wydawca": "LRT (Litwa, po litewsku)",
+   "data": "2026-12-11T19:12+00:00",
+   "zdjete": [
+    "wojska_granica"
+   ],
+   "zdjete_nazwy": [
+    "koncentracja wojsk przy granicy"
+   ],
+   "powod": "Rosyjski i białoruski wywiad werbuje przez Telegram do zbierania danych o wojsku – działanie szpiegowskie/hybrydowe, a nie koncentracja wojsk przy granicy (kategoria wojska_granica nietrafna).",
+   "grup": 1
+  },
+  {
+   "tytul": "Polish foreign minister warns of threat posed by Russian nuclear weapons in Kaliningrad",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/11/8067374/",
+   "wydawca": "Ukrainska Pravda EN",
+   "data": "2026-12-11T18:06+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Wypowiedź ministra Sikorskiego (strona własna) ostrzegająca przed rosyjską bronią jądrową w Kaliningradzie. To ostrzeżenie polskiego rządu skierowane do sojuszników i opinii publicznej, a nie rosyjski",
+   "grup": 2
+  },
+  {
+   "tytul": "Donald Tusk po rozmowach z Xi Jinpingiem: Postawiłem warunki Chinom",
+   "link": "https://www.rp.pl/polityka/art45625631-donald-tusk-po-rozmowach-z-xi-jinpingiem-postawilem-warunki-chinom",
+   "wydawca": "Rzeczpospolita",
+   "data": "2026-12-11T15:43+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Premier Polski relacjonuje rozmowy dyplomatyczne z Chinami; to nie jest retoryka Kremla ani sygnał zagrożenia ze strony przeciwnika.",
+   "grup": 1
+  },
+  {
+   "tytul": "Sikorski: zagrożenie nuklearne ze strony Rosji z obwodu kaliningradzkiego jest realne",
+   "link": "https://www.lrt.lt/naujienos/pasaulyje/6/3141393/sikorskis-rusijos-branduoline-gresme-is-kaliningrado-srities-yra-reali",
+   "wydawca": "LRT (Litwa, po litewsku)",
+   "data": "2026-12-11T15:37+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Ostrzeżenie szefa polskiego MSZ o zagrożeniu nuklearnym to wypowiedź strony własnej, nie ultimatum Kremla. Wzmianka o planowanym rozmieszczeniu 40 tys. żołnierzy w Kaliningradzie to doniesienie, które",
+   "grup": 1
+  },
+  {
+   "tytul": "Sikorski o rosyjskiej broni w Kaliningradzie: „Te głowice mogą spaść na kilka stolic Europy”",
+   "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/radoslawas-sikorskis-rusijos-branduoline-gresme-is-kaliningrado-srities-yra-reali-57-2827108?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "wydawca": "15min.lt (Litwa)",
+   "data": "2026-12-11T15:20+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Wypowiedź Sikorskiego (strona własna) o rosyjskiej broni w Kaliningradzie, nie retoryka Kremla. Treść taka sama jak w pozycji 1: niepotwierdzone doniesienia o 40 tys. żołnierzy są tylko tłem.",
+   "grup": 1
+  },
+  {
+   "tytul": "Branża ochrony alarmuje. Strategiczne obiekty narażone na akty sabotażu i dywersji",
+   "link": "https://defence24.pl/polityka-obronna/branza-ochrony-alarmuje-strategiczne-obiekty-narazone-na-akty-sabotazu-i-dywersji",
+   "wydawca": "Defence24",
+   "data": "2026-12-11T14:24+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Apel branży ochrony w Polsce o kontrolę dostępu do obiektów; ogólne ostrzeżenie, bez konkretnego incydentu ani działania przeciwnika.",
+   "grup": 1
+  },
+  {
+   "tytul": "Norwegia tworzy wyspecjalizowaną jednostkę do walki z zagrożeniem sabotażem",
+   "link": "https://pmo.ee/8599965",
+   "wydawca": "TVNET (Łotwa)",
+   "data": "2026-12-11T12:56+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Norweska PST tworzy jednostkę do przeciwdziałania sabotażowi. To działanie obronne strony własnej, a nie sygnał zagrożenia ze strony przeciwnika. Kategoria 'hybryda' dopasowana tylko słownikowo.",
+   "grup": 1
+  }
+ ],
+ "intencja": {
+  "ocenione": 128,
+  "po_stronie": {
+   "wlasna": 45,
+   "sojusznicza": 23,
+   "przeciwnik": 41,
+   "neutralna": 19
+  },
+  "przyklady_wlasne": [
+   "Is NATO ready for a Russian attack on Estonia? Military exercises on the border",
+   "Poland scrambles military aircraft and suspends operations at two airports due to Russian missile attack on Ukraine",
+   "Kushner, Witkoff Hold Strategy Talks With Ukraine, Europe on Security Guarantees",
+   "Ukraine and Poland arrest 42 over suspected Russian sabotage",
+   "NATO Members Meet in Brussels"
+  ]
+ },
+ "historia": [
+  {
+   "dzien": "2026-10-19",
+   "indeks": 4.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-20",
+   "indeks": 1.7,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-21",
+   "indeks": 3.2,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-22",
+   "indeks": 0.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-23",
+   "indeks": 2.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-25",
+   "indeks": 0.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-26",
+   "indeks": 3.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-27",
+   "indeks": 0.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-28",
+   "indeks": 6.1,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-29",
+   "indeks": 7.1,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-30",
+   "indeks": 3.4,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-31",
+   "indeks": 6.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-11-01",
+   "indeks": 1.8,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-11-02",
+   "indeks": 24.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-03",
+   "indeks": 29.6,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-04",
+   "indeks": 15.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-05",
+   "indeks": 14.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-06",
+   "indeks": 18.7,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-07",
+   "indeks": 7.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-08",
+   "indeks": 4.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-09",
+   "indeks": 15.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-10",
+   "indeks": 17.7,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-11",
+   "indeks": 14.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-12",
+   "indeks": 13.6,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-13",
+   "indeks": 11.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-14",
+   "indeks": 7.6,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-15",
+   "indeks": 13.0,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-16",
+   "indeks": 18.4,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-17",
+   "indeks": 16.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-18",
+   "indeks": 20.8,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-19",
+   "indeks": 22.6,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-20",
+   "indeks": 26.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-21",
+   "indeks": 15.9,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-22",
+   "indeks": 17.0,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-23",
+   "indeks": 26.9,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-24",
+   "indeks": 14.1,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-25",
+   "indeks": 11.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-26",
+   "indeks": 22.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-27",
+   "indeks": 21.5,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-28",
+   "indeks": 7.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-29",
+   "indeks": 9.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-30",
+   "indeks": 19.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-01",
+   "indeks": 23.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-02",
+   "indeks": 33.2,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-03",
+   "indeks": 14.8,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-04",
+   "indeks": 19.1,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-05",
+   "indeks": 9.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-06",
+   "indeks": 11.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-07",
+   "indeks": 17.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-08",
+   "indeks": 15.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-09",
+   "indeks": 19.4,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-10",
+   "indeks": 20.0,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-11",
+   "indeks": 21.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-12",
+   "indeks": 17.1,
+   "alarm": 2,
+   "rek": false
+  }
+ ],
+ "skrot": [
+  "Poziom: spokojnie, współczynnik wpierdolu 17/100. Wobec tygodnia: bez zmian (+1); wobec miesiąca: bez zmian (-0).",
+  "Najsilniejsze sygnały: sabotaż, drony, naruszenia przestrzeni (82% skali); koncentracja wojsk przy granicy (49% skali); cyberataki na państwo i infrastrukturę (60% skali).",
+  "Spiętrzenie zbieżnych komunikatów: ostrzeżenie. Co najmniej 3 niezależne redakcje w 72 h w kategoriach: koncentracja wojsk przy granicy, retoryka i ultimata kremla, sabotaż, drony, naruszenia przestrzeni.",
+  "Sygnały deeskalacji obecne (90% skali), obniżają indeks.",
+  "Analogia do zimy 2021/22: 5 z 10 zdarzeń, które poprzedziły atak Rosji na Ukrainę 24.02.2022, ma dziś odpowiednik w wiadomościach o Polsce, Bałtach i krajach nordyckich (każde opisały co najmniej 2 niezależne redakcje w 30 dniach)."
+ ]
+}

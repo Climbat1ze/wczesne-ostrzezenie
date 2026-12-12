@@ -1,0 +1,16 @@
+{"data": "2026-11-02", "id": "pap-en", "nazwa": "PAP English", "powod": "najnowszy wpis sprzed 472 dni; brak zastępstwa", "typ": "status", "z": "obserwacja", "na": "zablokowane"}
+{"data": "2026-11-09", "id": "us-travel", "nazwa": "US State Dept Travel Advisories", "powod": "najnowszy wpis sprzed 17 dni; szukam zastępstwa co tydzień", "typ": "status", "z": "aktywne", "na": "obserwacja"}
+{"data": "2026-11-23", "id": "bellingcat", "nazwa": "Bellingcat", "powod": "najnowszy wpis sprzed 18 dni; znaleziony działający kanał w tej samej domenie", "typ": "nowy adres", "z": "https://www.bellingcat.com/feed/", "na": "https://www.bellingcat.com/rss"}
+{"data": "2026-12-07", "id": "oko-press", "nazwa": "OKO.press", "powod": "próba zaliczona: krzykliwość 6%, potwierdzalność 92%", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "dn", "nazwa": "Dagens Nyheter (Szwecja)", "powod": "próba zaliczona: krzykliwość 2%, potwierdzalność 33%", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "aftenposten", "nazwa": "Aftenposten (Norwegia)", "powod": "próba zaliczona: krzykliwość 0%, potwierdzalność 43%", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "berlingske", "nazwa": "Berlingske (Dania)", "powod": "próba zaliczona: krzykliwość 1%, potwierdzalność 67%", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "ruv-en", "nazwa": "RÚV English (Islandia)", "powod": "próba zaliczona: krzykliwość 8%, mało alarmowych trafień", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "15min-lt", "nazwa": "15min.lt (Litwa)", "powod": "próba zaliczona: krzykliwość 1%, potwierdzalność 70%", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "lrytas-lt", "nazwa": "Lrytas.lt (Litwa)", "powod": "kanał nie działa od 12 dni; znaleziony działający kanał w tej samej domenie", "typ": "nowy adres", "z": "https://www.lrytas.lt/rss", "na": "https://www.lrytas.lt/rss.xml"}
+{"data": "2026-12-07", "id": "delfi-lt", "nazwa": "Delfi.lt (Litwa, po litewsku)", "powod": "próba zaliczona: krzykliwość 0%, mało alarmowych trafień", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "tvnet-lv", "nazwa": "TVNET (Łotwa)", "powod": "próba zaliczona: krzykliwość 5%, potwierdzalność 71%", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "diena-lv", "nazwa": "Diena (Łotwa)", "powod": "próba zaliczona: krzykliwość 1%, potwierdzalność 62%", "typ": "status", "z": "obserwacja", "na": "aktywne"}
+{"data": "2026-12-07", "id": "postimees-ee", "nazwa": "Postimees (Estonia, po estońsku)", "powod": "krzykliwe tytuły 25% (próg 15%)", "typ": "status", "z": "obserwacja", "na": "zablokowane"}
+{"data": "2026-12-07", "id": "postimees-en", "nazwa": "Postimees (Estonia, po angielsku)", "powod": "krzykliwe tytuły 21% (próg 15%)", "typ": "status", "z": "obserwacja", "na": "zablokowane"}
+{"data": "2026-12-07", "id": "euvsdisinfo", "nazwa": "EUvsDisinfo (EEAS)", "powod": "najnowszy wpis sprzed 17 dni; szukam zastępstwa co tydzień", "typ": "status", "z": "aktywne", "na": "obserwacja"}
