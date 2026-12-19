@@ -1,0 +1,1126 @@
+{
+ "wygenerowano": "2026-12-19T14:55+00:00",
+ "dzien": "2026-12-19",
+ "indeks": 21.8,
+ "natezenie": {
+  "wojska_granica": 0.158,
+  "gotowosc": 0.304,
+  "ewakuacja": 0.0,
+  "ostrzezenia_sojusznikow": 0.386,
+  "pretekst": 0.101,
+  "retoryka": 0.406,
+  "hybryda": 0.759,
+  "cyber": 0.838,
+  "granica_migracja": 0.217,
+  "przestrzen_transport": 0.0,
+  "cwiczenia": 0.109,
+  "deeskalacja": 0.591
+ },
+ "sila": {
+  "wojska_granica": 0.69,
+  "gotowosc": 1.45,
+  "ewakuacja": 0.0,
+  "ostrzezenia_sojusznikow": 1.95,
+  "pretekst": 0.43,
+  "retoryka": 2.08,
+  "hybryda": 5.69,
+  "cyber": 7.29,
+  "granica_migracja": 0.98,
+  "przestrzen_transport": 0.0,
+  "cwiczenia": 0.46,
+  "deeskalacja": 3.57
+ },
+ "wpisow_24h": 79,
+ "prog": {
+  "od": 0,
+  "nazwa": "Spokojnie",
+  "kolor": "zielony",
+  "opis": "Tło informacyjne bez wyraźnych sygnałów wobec Polski i Bałtów.",
+  "luzno": "Pij kawę",
+  "luzno_opis": "Świat jak zwykle wariuje, ale nie celuje w nas."
+ },
+ "trend": {
+  "wczoraj": 22.3,
+  "sr_7": 19.2,
+  "sr_30": 18.6,
+  "dni_historii": 60
+ },
+ "zbieznosc": {
+  "poziom": 3,
+  "nazwa": "Alarm",
+  "kategorie": {
+   "wojska_granica": {
+    "grupy": 1,
+    "przyklady": [
+     {
+      "tytul": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcDhXcF9yRW04cU56VUtSQlBYbUZkTDBiVm5kbFdvbmxOUTdHVE5uUHQxaGFDNUYxRHViNDROMW1VRTVrWXBQaXNPSkdFV3A4TGVlc3VMeWdYQ3pVekZKcnU1blVMYlFUTnZDai1kbFZZbHRub01ES3JoTDJWOExRYXRJX2tvWjJ5X3FHNlhHOW05aEROckgtS2tMOU8xNlp1dG1CVktGc2J6cGJOZnowME1Kdk1XelpRYzFnSXZHVjE3LUhB?oc=5",
+      "wydawca": "WFIW"
+     }
+    ]
+   },
+   "gotowosc": {
+    "grupy": 1,
+    "przyklady": [
+     {
+      "tytul": "Łukaszenka wygłosił orędzie. Uderzył w Zachód kłamstwami",
+      "link": "https://defence24.pl/geopolityka/lukaszenka-wyglosil-oredzie-uderzyl-w-zachod-klamstwami",
+      "wydawca": "Defence24"
+     }
+    ]
+   },
+   "ewakuacja": {
+    "grupy": 0,
+    "przyklady": []
+   },
+   "ostrzezenia_sojusznikow": {
+    "grupy": 4,
+    "przyklady": [
+     {
+      "tytul": "Po drugiej stronie Bałtyku także ostrzegają przed większą liczbą ataków hybrydowych. Ale wojskowe zagrożenie ze strony Rosji nie wydaje się się zmieniać",
+      "link": "https://www.dr.dk/nyheder/udland/paa-den-anden-side-af-oestersoeen-advarer-de-ogsaa-om-flere-hybridangreb-men-den-militaere-trussel",
+      "wydawca": "DR Udland (Dania)"
+     },
+     {
+      "tytul": "Danish intelligence warns of rising Baltic tensions with Russia",
+      "link": "https://yle.fi/a/74-20263003?origin=rss",
+      "wydawca": "Yle News (Finlandia, po angielsku)"
+     },
+     {
+      "tytul": "'Russia Preparing To Attack NATO': Estonia Sounds Alarm, Warns Putin Could Strike By 2028",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzBfRFZwWm5Jcl85SEhDWGhGb3l5dXMycWZ0RUMyWmlkeDZuTzlzUTlRUXBoaEZoOXVaT3NwSUw0ZFpmM0NvSUkwbXU0MmRTVXJ4UDQ2RFR4SUFlcXFpVVM4ZmhqWEN5d29KUjZ3SDdSanRpcEtpWGp6Um5xNS0tZVVEVWlYYy03U2dfY1RSQlk1eHloTGFrN0I3Ym9NS3pROVJVNnYwc2RPZ2tianpLcGRtai1QaWxNZ2tiSk15N01jN1lBdVQwVTloYzF2RElrN2800gHYAUFVX3lxTE00bGlLZ3VuN1NSLW96aDIyeHNtMi1SRjJLb2t5ZHZRQzdRdlI1ZHhzTElpa0JZSmRVcHAxVVYyUzRheDlVZldWcW1UcU9icExHMDM0Z3czXzFDQTEwWXpiX000Um4wemlRa1Z2NVhPeGg0YzZiVVVyTkZJSm1QWDZ2UWt0T1c1NWE3RjU1Z0FYTzJGQWVXTUdJVlNVcmZVMnE0aGNSdXNhV2FJUXZVbzg3alRkekx4VlZCZkxNRWl5VFhhUmE5X1VITnhiOEI5dGVPNDFyZE51OQ?oc=5",
+      "wydawca": "Times Now"
+     },
+     {
+      "tytul": "Łukaszenka wygłosił orędzie. Uderzył w Zachód kłamstwami",
+      "link": "https://defence24.pl/geopolityka/lukaszenka-wyglosil-oredzie-uderzyl-w-zachod-klamstwami",
+      "wydawca": "Defence24"
+     }
+    ]
+   },
+   "pretekst": {
+    "grupy": 6,
+    "przyklady": [
+     {
+      "tytul": "Rosja szykuje prowokacje z eksklawy Kaliningradu przeciwko sąsiadom, twierdzi litewski minister",
+      "link": "https://pmo.ee/8602907",
+      "wydawca": "TVNET (Łotwa)"
+     },
+     {
+      "tytul": "Lithuania says Russia sought false-flag operations from Kaliningrad to blame Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYXYwMjFFekNKMzY1ZUE4ZVVXaWo0QUdXTzdVWlZFazUtOUdsVVNrbXJ6cmxQMzE5MElPLVdVcmxGYk5mS3gyMXVSbFBmQzB6ZlIxUEo5WHBIWEM5MUU5cHdxWGdZTU5KbzFBNW4zbHd1UGxyLXE2SkFXQUV1WVFBOF8tZ3VqVHF4aW1MREpER1BHeEY5eE9HYjJmN0p3b0poOWhUNGhZOE9GVU1rXzNoanlDZnRwczZqN0ZEb0xjSWtPSWc?oc=5",
+      "wydawca": "Anadolu Ajansı"
+     },
+     {
+      "tytul": "K. Budrys: wykryto próby rosyjskiego wywiadu zorganizowania prowokacji z Kaliningradu",
+      "link": "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/16/news/k-budrys-fiksuojami-rusijos-zvalgybos-bandymai-rengti-provokacijas-is-kaliningrado-45393786",
+      "wydawca": "Lrytas.lt (Litwa)"
+     },
+     {
+      "tytul": "West seeks to open second front in Kaliningrad — Belarusian president",
+      "link": "https://tass.com/world/2236681",
+      "wydawca": "TASS (EN)"
+     }
+    ]
+   },
+   "retoryka": {
+    "grupy": 3,
+    "przyklady": [
+     {
+      "tytul": "Putin Orders Russia to Prepare Military Bases for Troops Near NATO Borders",
+      "link": "https://www.kyivpost.com/post/93348",
+      "wydawca": "Kyiv Post"
+     },
+     {
+      "tytul": "Łukaszenko ostrzega NATO i mówi o rosyjskiej broni jądrowej na Białorusi",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkI5WHUtcGhrNW0yMUtkWmxtMm1RMXFlNGs4S25ObTUxc0YtLS1RSGREaUFCU1BVbFIwYzVOLWhjSU1KVXlzNTJpRFo2TnJEbzVOMkh3dXlodng5NXNlc1MxZEl2cGd1Tzh4dUhuMkJvX3VVS29lbjhZWWF4djM1QmZzRk44YmhJMW1QQXQ4b2pRQVNURkJvSXpzQWMyQmNlQklQQ3VtMjRJbXAxWGZwQzVB?oc=5",
+      "wydawca": "Rzeczpospolita"
+     },
+     {
+      "tytul": "Some of Russia’s neighbors say ready to host nuclear weapons — diplomat",
+      "link": "https://tass.com/politics/2238235",
+      "wydawca": "TASS (EN)"
+     }
+    ]
+   },
+   "hybryda": {
+    "grupy": 5,
+    "przyklady": [
+     {
+      "tytul": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+      "link": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+      "wydawca": "LRT English (Litwa)"
+     },
+     {
+      "tytul": "Russia is using freedom of movement within Schengen Area to organize acts of sabotage in Europe, - Latvia’s Interior Ministry",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMDBsWkY5a25BMGZEWmV1UEFrcklfQWFYNjE4UjVLOHU1SVVSZFU5dHZuWVRHNEgxM1dEWXpaSXNJUDc2MzZiRDNfMWdrdUI2TUhwTTduODV6dmFwdHNxLTNfS2hGZjFEdDNmS3lpVWo1akpPeEwyRFNYWVE5ei1rcDJnOUVxcXVyR3kyUzRxblI3VXoxenowUHBVZDR4aWRjOFBXQkpBblh0bjFwY1BLMjBvMXUybHFMby1HN2FVYXJJQ0pKam1FMDJB?oc=5",
+      "wydawca": "Цензор.НЕТ"
+     },
+     {
+      "tytul": "Russia Is Recruiting Foreigners to Carry Out Sabotage Operations in Europe Using the Schengen Area — Latvian Ministry of the Interior",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHluVG5xR0hmYVJzSHZnMkpJNEFsdi1rZFBHaV9UMlpjdGRqQjVyTDVVSlNxQTc2RUVsMkRHZnFqajJ6dFJuaU9VcjBaUnplQS04X1ZaX3NYVUZObWRYMVRoblNmUE5MMkRxU0l3VDVxd1VPUGJQcEF6RGJaVVFwaW9HckdzUHV4MG00STNtdmQ1cnBkcGtwclJuVV94eWJBcXJQcVZITjJpY2pZUjFz?oc=5",
+      "wydawca": "UA.NEWS"
+     },
+     {
+      "tytul": "Zagrożenie sabotażem. Kto ma dostęp do polskich fabryk amunicji i baz wojskowych? [WYWIAD]",
+      "link": "https://defence24.pl/polityka-obronna/zagrozenie-sabotazem-kto-ma-dostep-do-polskich-fabryk-amunicji-i-baz-wojskowych-wywiad",
+      "wydawca": "Defence24"
+     }
+    ]
+   },
+   "przestrzen_transport": {
+    "grupy": 0,
+    "przyklady": []
+   }
+  },
+  "zbiezne": [
+   "ostrzezenia_sojusznikow",
+   "pretekst",
+   "retoryka",
+   "hybryda"
+  ]
+ },
+ "analogia": [
+  {
+   "kategoria": "wojska_granica",
+   "kiedy": "XI 2021",
+   "co": "Zdjęcia satelitarne i dokument wywiadu USA: ok. 175 tys. żołnierzy przy granicy Ukrainy (Washington Post, 3.12.2021).",
+   "odpowiednik": "Rosja lub Białoruś gromadzi albo przerzuca własne wojska, sprzęt lub rakiety w pobliże Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": true,
+   "grup": 19,
+   "odrzucone": 17,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcDhXcF9yRW04cU56VUtSQlBYbUZkTDBiVm5kbFdvbmxOUTdHVE5uUHQxaGFDNUYxRHViNDROMW1VRTVrWXBQaXNPSkdFV3A4TGVlc3VMeWdYQ3pVekZKcnU1blVMYlFUTnZDai1kbFZZbHRub01ES3JoTDJWOExRYXRJX2tvWjJ5X3FHNlhHOW05aEROckgtS2tMOU8xNlp1dG1CVktGc2J6cGJOZnowME1Kdk1XelpRYzFnSXZHVjE3LUhB?oc=5",
+     "wydawca": "WFIW",
+     "powod": "Nagłówek mówi o rosyjskich wojskach rozmieszczonych w Kaliningradzie (tuż przy Polsce i Litwie) – to konkretne działanie Rosji i przerzut własnych sił w pobliże Polski/Bałtów. Słabsze, bo ICBM w silos"
+    },
+    {
+     "tytul": "Russia may redeploy troops from the Sumy and Kharkiv regions to Kaliningrad — ISW",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMHFZd1R3R1hraU9lZURrbzh3bkZRN0IwbEFneWRWc0xrYlV2Sm5YM1FBbFdaZFYwQWdjUEFXaTV6dUhwTVpDSE5SdTJfMUNIcUVZUnRHcGZ0NGdwMWEwVTZPN2Y3aVZ0N1NrTmhGSHkzNnQyajVWN05KenR2V0dYU09Pb3lJNGo0SWZwMWtEcHY5Tjk4R0VGSmlGU3UtVkhva1VsZXRoZVMxZDhaRUZKZw?oc=5",
+     "wydawca": "UA.NEWS",
+     "powod": "ISW: Rosja może przerzucić własne wojska do Kaliningradu (blisko Polski i Litwy) – to przemieszczenie sił, ale tylko ocena/możliwość, nie potwierdzony fakt."
+    }
+   ]
+  },
+  {
+   "kategoria": "ostrzezenia_sojusznikow",
+   "kiedy": "XI–XII 2021",
+   "co": "USA i Wielka Brytania publicznie ostrzegają, że Rosja może zaatakować; odtajniają wywiad.",
+   "odpowiednik": "Rząd, wywiad albo dowództwo USA, Wielkiej Brytanii, NATO lub państwa regionu publicznie ostrzega, że Rosja lub Białoruś może zaatakować Polskę, Bałtów lub kraje nordyckie, albo ujawnia wywiad o takich planach. Rosyjskie oskarżenia, że to Polska lub NATO szykuje atak, NIE są odpowiednikiem (to pretekst).",
+   "trafienie": true,
+   "grup": 7,
+   "odrzucone": 36,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "'Russia Preparing To Attack NATO': Estonia Sounds Alarm, Warns Putin Could Strike By 2028",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzBfRFZwWm5Jcl85SEhDWGhGb3l5dXMycWZ0RUMyWmlkeDZuTzlzUTlRUXBoaEZoOXVaT3NwSUw0ZFpmM0NvSUkwbXU0MmRTVXJ4UDQ2RFR4SUFlcXFpVVM4ZmhqWEN5d29KUjZ3SDdSanRpcEtpWGp6Um5xNS0tZVVEVWlYYy03U2dfY1RSQlk1eHloTGFrN0I3Ym9NS3pROVJVNnYwc2RPZ2tianpLcGRtai1QaWxNZ2tiSk15N01jN1lBdVQwVTloYzF2RElrN2800gHYAUFVX3lxTE00bGlLZ3VuN1NSLW96aDIyeHNtMi1SRjJLb2t5ZHZRQzdRdlI1ZHhzTElpa0JZSmRVcHAxVVYyUzRheDlVZldWcW1UcU9icExHMDM0Z3czXzFDQTEwWXpiX000Um4wemlRa1Z2NVhPeGg0YzZiVVVyTkZJSm1QWDZ2UWt0T1c1NWE3RjU1Z0FYTzJGQWVXTUdJVlNVcmZVMnE0aGNSdXNhV2FJUXZVbzg3alRkekx4VlZCZkxNRWl5VFhhUmE5X1VITnhiOEI5dGVPNDFyZE51OQ?oc=5",
+     "wydawca": "Times Now",
+     "powod": "Estonia, państwo regionu, publicznie ostrzega, że Rosja przygotowuje atak na NATO i może uderzyć do 2028 r. To oficjalne ostrzeżenie strony zachodniej, choć dość ogólne i z odległym horyzontem czasowy"
+    },
+    {
+     "tytul": "Danish intelligence warns of rising Baltic tensions with Russia",
+     "link": "https://yle.fi/a/74-20263003?origin=rss",
+     "wydawca": "Yle News (Finlandia, po angielsku)",
+     "powod": "Duński wywiad (państwo regionu) publicznie ostrzega przed zagrożeniem ze strony Rosji i napięciami na Bałtyku; konkretny raport, choć bardziej ogólny niż ostrzeżenie o planowanym ataku."
+    }
+   ]
+  },
+  {
+   "kategoria": "retoryka",
+   "kiedy": "17.12.2021",
+   "co": "Rosja publikuje projekty traktatów z NATO i USA: żądanie gwarancji bezpieczeństwa i wycofania NATO.",
+   "odpowiednik": "Rosja stawia NATO, Polsce lub Bałtom formalne żądania albo ultimatum dotyczące bezpieczeństwa (wycofanie wojsk, gwarancje, strefy wpływów).",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 63,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "cyber",
+   "kiedy": "14.01.2022",
+   "co": "Atak na ukraińskie strony rządowe i złośliwe oprogramowanie WhisperGate.",
+   "odpowiednik": "Poważny cyberatak na instytucje państwowe lub infrastrukturę Polski, Bałtów albo krajów nordyckich, przypisywany Rosji lub Białorusi.",
+   "trafienie": true,
+   "grup": 11,
+   "odrzucone": 64,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Po cyberataku, najprawdopodobniej przeprowadzonym przez Rosję – najnowsze wiadomości o Orlen",
+     "link": "https://www.lrytas.lt/verslas/rinkos-pulsas/2026/12/18/news/po-numanomai-rusijos-surengtos-kibernetines-atakos-naujausia-orlen-zinia-45431136",
+     "wydawca": "Lrytas.lt (Litwa)",
+     "powod": "Ten sam incydent: wielkoskalowy cyberatak na Orlen, najprawdopodobniej przeprowadzony przez Rosję."
+    },
+    {
+     "tytul": "Orlen czasowo zamknął wszystkie swoje stacje paliw na Słowacji po cyberataku",
+     "link": "https://rus.err.ee/1610229052/orlen-vremenno-zakryl-vse-svoi-avtozapravochnye-stancii-v-slovakii-posle-kiberataki",
+     "wydawca": "ERR (Estonia, po rosyjsku)",
+     "powod": "Cyberatak na Orlen skutkujący zamknięciem stacji na Słowacji; dotyczy polskiego koncernu państwowego, ale nagłówek nie wspomina o przypisaniu Rosji."
+    }
+   ]
+  },
+  {
+   "kategoria": "pretekst",
+   "kiedy": "14.01.2022",
+   "co": "USA ostrzegają, że Rosja przygotowuje operację pod fałszywą flagą jako pretekst.",
+   "odpowiednik": "Zachodnie służby lub rządy ostrzegają, że Rosja szykuje prowokację pod fałszywą flagą wobec Polski, Bałtów lub krajów nordyckich, albo Rosja oskarża te państwa o przygotowanie ataku i buduje w ten sposób pretekst.",
+   "trafienie": true,
+   "grup": 14,
+   "odrzucone": 74,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "West seeks to open second front in Kaliningrad — Belarusian president",
+     "link": "https://tass.com/world/2236681",
+     "wydawca": "TASS (EN)",
+     "powod": "Łukaszenka oskarża Zachód o chęć otwarcia drugiego frontu w Kaliningradzie i nazywa oskarżenia pod adresem Rosji pretekstem – rosyjska strona buduje narrację o agresji Zachodu. Jest to jednak wypowied"
+    },
+    {
+     "tytul": "K. Budrys: wykryto próby rosyjskiego wywiadu zorganizowania prowokacji z Kaliningradu",
+     "link": "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/16/news/k-budrys-fiksuojami-rusijos-zvalgybos-bandymai-rengti-provokacijas-is-kaliningrado-45393786",
+     "wydawca": "Lrytas.lt (Litwa)",
+     "powod": "Litewski minister (rząd regionu) ujawnia, że rosyjski wywiad próbował zorganizować prowokacje z Kaliningradu wobec sąsiadów jako pretekst – zgodne z ostrzeżeniem o fałszywej fladze."
+    }
+   ]
+  },
+  {
+   "kategoria": "gotowosc",
+   "kiedy": "I 2022",
+   "co": "Doniesienia o zapasach krwi i szpitalach polowych przy granicy.",
+   "odpowiednik": "Rosja lub Białoruś gromadzi zapasy krwi, rozwija szpitale polowe, mobilizuje rezerwistów albo podnosi gotowość bojową w pobliżu Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": true,
+   "grup": 4,
+   "odrzucone": 10,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Białoruś ćwiczy „pospolite ruszenie” 150 km od Polski. Jest nagranie cywilów z bronią",
+     "link": "https://defence24.pl/polityka-obronna/bialorus-cwiczy-pospolite-ruszenie-150-km-od-polski-jest-nagranie-cywilow-z-bronia",
+     "wydawca": "Defence24",
+     "powod": "Białoruś (na polecenie Łukaszenki) sprawdza gotowość bojową „pospolitego ruszenia” ok. 150 km od Polski, co jest konkretnym zdarzeniem podnoszącym gotowość w pobliżu Polski."
+    },
+    {
+     "tytul": "Rozkaz Łukaszenki dotarł do granicy z Litwą",
+     "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/lukasenkos-nurodymas-pasieke-lietuvos-pasieni-57-2817132?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+     "wydawca": "15min.lt (Litwa)",
+     "powod": "Rozkaz Łukaszenki o sprawdzeniu gotowości bojowej oddziałów ochotniczych dotarł do rejonów przy granicy z Litwą."
+    }
+   ]
+  },
+  {
+   "kategoria": "ewakuacja",
+   "kiedy": "23.01 i 11.02.2022",
+   "co": "USA ewakuują rodziny dyplomatów z Kijowa, potem wzywają obywateli do wyjazdu.",
+   "odpowiednik": "Państwa zachodnie ewakuują dyplomatów lub wzywają obywateli do opuszczenia Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 11,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "cwiczenia",
+   "kiedy": "10–20.02.2022",
+   "co": "Ćwiczenia Union Resolve na Białorusi; wojska rosyjskie nie wracają po ich końcu.",
+   "odpowiednik": "Duże ćwiczenia wojsk Rosji lub Białorusi blisko Polski, Bałtów lub krajów nordyckich, zwłaszcza gdy wojska nie wracają po ich końcu. Ćwiczenia NATO, Polski albo państw europejskich NIE są odpowiednikiem.",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 23,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "przestrzen_transport",
+   "kiedy": "II 2022",
+   "co": "Ubezpieczyciele i linie lotnicze wycofują się z ukraińskiego nieba; 24.02 zamknięcie przestrzeni.",
+   "odpowiednik": "Ubezpieczyciele lub linie lotnicze wycofują się z lotów nad Polską, Bałtami lub krajami nordyckimi z powodu zagrożenia wojskowego, albo przestrzeń zostaje zamknięta.",
+   "trafienie": false,
+   "grup": 1,
+   "odrzucone": 9,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Polskie lotnisko wstrzymuje ruch lotniczy z powodu podejrzenia naruszenia przestrzeni powietrznej",
+     "link": "https://www.berlingske.dk/internationalt/polsk-lufthavn-stopper-flytrafik-efter-mistanke-om-luftrumskraenkelse?referrer=RSS",
+     "wydawca": "Berlingske (Dania)",
+     "powod": "Polskie lotnisko wstrzymało ruch z powodu podejrzenia naruszenia przestrzeni powietrznej, co jest zamknięciem przestrzeni z powodu zagrożenia wojskowego, choć tymczasowym."
+    }
+   ]
+  },
+  {
+   "kategoria": "hybryda",
+   "kiedy": "II 2022",
+   "co": "Incydenty i ostrzał w Donbasie przedstawiane przez Rosję jako ataki Ukrainy.",
+   "odpowiednik": "Incydenty, sabotaż, drony lub prowokacje na terytorium Polski, Bałtów lub krajów nordyckich, przypisywane Rosji lub Białorusi albo przedstawiane przez Rosję jako agresja tych państw.",
+   "trafienie": true,
+   "grup": 58,
+   "odrzucone": 162,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Poland turns to M-code GPS as Russian jamming hits the Baltic region",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXZ0TzhqZlVlenhzYXN2NHQ4V3NnY2Jad0lKRElpbDJQakxjbW9TbmY3RjFGR0dBOXhZTWgwdnN6RS1wTUZubGVPdzZDRWE4MW1EQlBFS1JhUjFvWlZ3dTZBZ25rOUFyQ0FDcmFZTXc1VmlUdGRWczVjOVZWRDhSSHFZWnA3d0ZHM1N2Qkk0RUF5NGFsZVdnQnNn0gGfAUFVX3lxTFBpVDVBOHNBbVVVc0tZbXJQZUVpcGNvaU1ERjl3NmFNM21pUF9yTkZzWmphRzFQTlVERHphOUhyQ1RWcGJacDVpbDdUdmJkY0FMVU1tR29rNmR4ZVI3c3N5X1R5S3hEajRsUm9rc0F2THMwdjVuOWREQlRDTVJfSHZTOTBSOWs1c0V0VnVpbkJSd0luYTFtUkVMWTNDRkppOA?oc=5",
+     "wydawca": "The Defence Blog",
+     "powod": "Rosyjskie zagłuszanie GPS w regionie Bałtyku to konkretna, przypisywana Rosji ingerencja dotykająca Polskę i Bałtów; nagłówek skupia się jednak na polskiej reakcji (kod M), więc nie jest to pełne dopa"
+    },
+    {
+     "tytul": "Norway says Russia sought Norwegian recruits for sabotage against Ukraine support",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXVTdF9NMTFFMk40VmktZmFZNXM5V3ZRZ1pmNzJwTGg4LWVQc2lOVXR6ZWpibWZ2MGlVVkRwdDB0cGtfRG9sX2JaV3IyWUVtMktha2lOazVwOEZjdlpUR2dPLVJ4VFRQTlJCdERleE1YY1JsbTM5eG5oZG1Zd2VVVV9zcUQzMm5UTE16cDdtYVNwdlBRVGF3Nkd2X1phdnVLOEFRUnh4bERRTmZaSVRlYWJXOEptTXdRb1A0ZVhn?oc=5",
+     "wydawca": "Anadolu Ajansı",
+     "powod": "Norwegia informuje, że Rosja szukała norweskich rekrutów do sabotażu wymierzonego we wsparcie dla Ukrainy – to konkretne zdarzenie dotyczące kraju nordyckiego, przypisane Rosji. Nie jest to jednak sab"
+    }
+   ]
+  }
+ ],
+ "skoki": [],
+ "trend_alarm": {
+  "stan": "norma",
+  "opis": "średnia z 7 dni +3 pkt wobec normy 17 z poprzednich 30 dni; suma nadwyżek 13 przy progu 24.",
+  "norma": 17.5,
+  "sigma": 6.0,
+  "suma": 12.6,
+  "prog": 23.8,
+  "nadwyzka_7d": 2.9
+ },
+ "najwazniejsze": [
+  {
+   "tytul": "Łukaszenka wygłosił orędzie. Uderzył w Zachód kłamstwami",
+   "link": "https://defence24.pl/geopolityka/lukaszenka-wyglosil-oredzie-uderzyl-w-zachod-klamstwami",
+   "lead": "Aleksander Łukaszenka po raz kolejny oskarżył państwa NATO o przygotowywanie się do wojny z Rosją i Białorusią. Zdaniem białoruskiego przywódcy, ewentualna konfrontacja militarna z Zachodem przerodziłaby się w III wojnę światową. Łukaszenka pokusił się również o wskazanie możliwości mobilizacyjnych ",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-19T04:30+00:00",
+   "kategorie": [
+    "gotowosc",
+    "ostrzezenia_sojusznikow"
+   ],
+   "ocena": 7.14,
+   "zrodla": [
+    [
+     "Defence24",
+     "https://defence24.pl/geopolityka/lukaszenka-wyglosil-oredzie-uderzyl-w-zachod-klamstwami"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "'Russia Preparing To Attack NATO': Estonia Sounds Alarm, Warns Putin Could Strike By 2028",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzBfRFZwWm5Jcl85SEhDWGhGb3l5dXMycWZ0RUMyWmlkeDZuTzlzUTlRUXBoaEZoOXVaT3NwSUw0ZFpmM0NvSUkwbXU0MmRTVXJ4UDQ2RFR4SUFlcXFpVVM4ZmhqWEN5d29KUjZ3SDdSanRpcEtpWGp6Um5xNS0tZVVEVWlYYy03U2dfY1RSQlk1eHloTGFrN0I3Ym9NS3pROVJVNnYwc2RPZ2tianpLcGRtai1QaWxNZ2tiSk15N01jN1lBdVQwVTloYzF2RElrN2800gHYAUFVX3lxTE00bGlLZ3VuN1NSLW96aDIyeHNtMi1SRjJLb2t5ZHZRQzdRdlI1ZHhzTElpa0JZSmRVcHAxVVYyUzRheDlVZldWcW1UcU9icExHMDM0Z3czXzFDQTEwWXpiX000Um4wemlRa1Z2NVhPeGg0YzZiVVVyTkZJSm1QWDZ2UWt0T1c1NWE3RjU1Z0FYTzJGQWVXTUdJVlNVcmZVMnE0aGNSdXNhV2FJUXZVbzg3alRkekx4VlZCZkxNRWl5VFhhUmE5X1VITnhiOEI5dGVPNDFyZE51OQ?oc=5",
+   "lead": "'Russia Preparing To Attack NATO': Estonia Sounds Alarm, Warns Putin Could Strike By 2028 Times Now",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-18T20:09+00:00",
+   "kategorie": [
+    "ostrzezenia_sojusznikow"
+   ],
+   "ocena": 2.88,
+   "zrodla": [
+    [
+     "Times Now",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzBfRFZwWm5Jcl85SEhDWGhGb3l5dXMycWZ0RUMyWmlkeDZuTzlzUTlRUXBoaEZoOXVaT3NwSUw0ZFpmM0NvSUkwbXU0MmRTVXJ4UDQ2RFR4SUFlcXFpVVM4ZmhqWEN5d29KUjZ3SDdSanRpcEtpWGp6Um5xNS0tZVVEVWlYYy03U2dfY1RSQlk1eHloTGFrN0I3Ym9NS3pROVJVNnYwc2RPZ2tianpLcGRtai1QaWxNZ2tiSk15N01jN1lBdVQwVTloYzF2RElrN2800gHYAUFVX3lxTE00bGlLZ3VuN1NSLW96aDIyeHNtMi1SRjJLb2t5ZHZRQzdRdlI1ZHhzTElpa0JZSmRVcHAxVVYyUzRheDlVZldWcW1UcU9icExHMDM0Z3czXzFDQTEwWXpiX000Um4wemlRa1Z2NVhPeGg0YzZiVVVyTkZJSm1QWDZ2UWt0T1c1NWE3RjU1Z0FYTzJGQWVXTUdJVlNVcmZVMnE0aGNSdXNhV2FJUXZVbzg3alRkekx4VlZCZkxNRWl5VFhhUmE5X1VITnhiOEI5dGVPNDFyZE51OQ?oc=5"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Orlen czasowo zamknął wszystkie swoje stacje paliw na Słowacji po cyberataku",
+   "link": "https://rus.err.ee/1610229052/orlen-vremenno-zakryl-vse-svoi-avtozapravochnye-stancii-v-slovakii-posle-kiberataki",
+   "lead": "Polski koncern paliwowy Orlen czasowo wstrzymał działalność wszystkich swoich stacji paliw na Słowacji po cyberataku.",
+   "jezyk": "ru",
+   "oryginal": "Orlen временно закрыл все свои автозаправочные станции в Словакии после кибератаки",
+   "data": "2026-12-18T16:11+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 2.04,
+   "zrodla": [
+    [
+     "ERR (Estonia, po rosyjsku)",
+     "https://rus.err.ee/1610229052/orlen-vremenno-zakryl-vse-svoi-avtozapravochnye-stancii-v-slovakii-posle-kiberataki"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Zagrożenie sabotażem. Kto ma dostęp do polskich fabryk amunicji i baz wojskowych? [WYWIAD]",
+   "link": "https://defence24.pl/polityka-obronna/zagrozenie-sabotazem-kto-ma-dostep-do-polskich-fabryk-amunicji-i-baz-wojskowych-wywiad",
+   "lead": "Seria aktów dywersji w Polsce, zagrożenie ze strony rosyjskich służb specjalnych oraz katastrofa w serbskiej fabryce materiałów wybuchowych stawiają w centrum uwagi bezpieczeństwo polskiego przemysłu obronnego. Tymczasem w systemie ochrony strategicznych obiektów wciąż pozostają luki. Kto i na jakic",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-18T17:18+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 2.04,
+   "zrodla": [
+    [
+     "Defence24",
+     "https://defence24.pl/polityka-obronna/zagrozenie-sabotazem-kto-ma-dostep-do-polskich-fabryk-amunicji-i-baz-wojskowych-wywiad"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "FSB zmienia strategię cyberataków. Na celowniku znalazły się Polska i Wielka Brytania",
+   "link": "https://www.rp.pl/bezpieczenstwo/art45660281-fsb-zmienia-strategie-cyberatakow-na-celowniku-znalazly-sie-polska-i-wielka-brytania",
+   "lead": "Rosyjska jednostka hakerska, która przez lata zajmowała się przede wszystkim szpiegostwem, zaczęła atakować systemy infrastruktury krytycznej. Według „New York Timesa” zmiana strategii Centrum 16 jest widoczna m.in. w operacjach wymierzonych w Polskę i Wielką Brytanię.",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-18T20:54+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 2.04,
+   "zrodla": [
+    [
+     "Rzeczpospolita",
+     "https://www.rp.pl/bezpieczenstwo/art45660281-fsb-zmienia-strategie-cyberatakow-na-celowniku-znalazly-sie-polska-i-wielka-brytania"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Some of Russia’s neighbors say ready to host nuclear weapons — diplomat",
+   "link": "https://tass.com/politics/2238235",
+   "lead": "Russian Deputy Foreign Minister Mikhail Galuzin also added that \"the alliance is making no secret of its plans to turn the Baltic Sea into NATO’s 'inland lake'\"",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-19T04:57+00:00",
+   "kategorie": [
+    "retoryka"
+   ],
+   "ocena": 2.0,
+   "zrodla": [
+    [
+     "TASS (EN)",
+     "https://tass.com/politics/2238235"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Po cyberataku, o który podejrzewa się Rosję, główne systemy Orlen znów działają",
+   "link": "https://www.lrt.lt/naujienos/verslas/4/3148446/po-kibernetines-atakos-kuria-itariama-rusija-pagrindines-orlen-sistemos-vel-veikia",
+   "lead": "Po wielkoskalowym cyberataku, który zakłócił działalność spółki Orlen w trzech krajach europejskich, polski gigant energetyczny przywrócił działanie najważniejszych usług, informuje portal „TVP World”. Badacze wyjaśniają…",
+   "jezyk": "lt",
+   "oryginal": "Po kibernetinės atakos, kuria įtariama Rusija, pagrindinės „Orlen“ sistemos vėl veikia",
+   "data": "2026-12-18T17:49+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.95,
+   "zrodla": [
+    [
+     "LRT (Litwa, po litewsku)",
+     "https://www.lrt.lt/naujienos/verslas/4/3148446/po-kibernetines-atakos-kuria-itariama-rusija-pagrindines-orlen-sistemos-vel-veikia"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Po cyberataku, najprawdopodobniej przeprowadzonym przez Rosję – najnowsze wiadomości o Orlen",
+   "link": "https://www.lrytas.lt/verslas/rinkos-pulsas/2026/12/18/news/po-numanomai-rusijos-surengtos-kibernetines-atakos-naujausia-orlen-zinia-45431136",
+   "lead": "Po wielkoskalowym cyberataku, który zakłócił działalność spółki Orlen w trzech krajach europejskich, polski gigant energetyczny przywrócił działanie najważniejszych usług, informuje portal „TVP World”.",
+   "jezyk": "lt",
+   "oryginal": "Po numanomai Rusijos surengtos kibernetinės atakos – naujausia „Orlen“ žinia",
+   "data": "2026-12-18T17:39+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "Lrytas.lt (Litwa)",
+     "https://www.lrytas.lt/verslas/rinkos-pulsas/2026/12/18/news/po-numanomai-rusijos-surengtos-kibernetines-atakos-naujausia-orlen-zinia-45431136"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOG9vM0xla1RyRmZMelVWa2R5OVA1UlFhcThKdng4SWZnVnhYejdqZjBmYkJnQkxwX0lyaFJfTXozMWwtbURiN2gzODNISXJnSDNkZk1ySVR3akhhMWQ1M3ZvblJPaFFPZDJvZWlDOEhqazVrQmJneE1rOHk1TnVMQndmNHlnSUsyTUU5eUZKQjFCTDJqbnlxaWtPTVByX0ktekFZQmpjOWFYUGlYS0NpbHFhZ002QlNJWjNObkd4di01blRUaDhXSkR4M29YWExWeEQ3LV9KeXRBc3ZBdFQ5Z2JBQXRlLUZnVHZmSENVY3JLZEMwcU5TR2RWNnlfTTVfVzY2Z1hKdznSAZwCQVVfeXFMTlRCc1VNcUt0VExIUC02Z0N0TjZva05HUnhJNWZ6YU5rMzE5cXJPYlhwVTdTNkwzbVI4cXhwZ0c0cmhIQmpyalRoYWRadDhrWVB1XzR6QzFoSnFkVmVOR2doZXFsWW9TYmxmMG1rMG9TWktKTmI4cXlrUFJabVBrRlJ3Rk9nOXI0RWJoWFBHLTdvTmV3eEpzNjZBTDBmc1o0eHljcUQ3VlBYU1pKR20xTE9QZDBLdGhnN0g0NnFMM0ZadUV5dnR5c2dqWDNWTEdlTFpydG5kM1JCTmd6M0FlTXRaeV9MSXhDamE2RUhjd3ZVUHN1aEU5QnhUa0FnY2kwbVdYaTl4ZGJJN2hFS1ZBOVpCeDJuWURObXp5Ylo?oc=5",
+   "lead": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage EL PAÍS English",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-19T04:00+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "EL PAÍS English",
+     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOG9vM0xla1RyRmZMelVWa2R5OVA1UlFhcThKdng4SWZnVnhYejdqZjBmYkJnQkxwX0lyaFJfTXozMWwtbURiN2gzODNISXJnSDNkZk1ySVR3akhhMWQ1M3ZvblJPaFFPZDJvZWlDOEhqazVrQmJneE1rOHk1TnVMQndmNHlnSUsyTUU5eUZKQjFCTDJqbnlxaWtPTVByX0ktekFZQmpjOWFYUGlYS0NpbHFhZ002QlNJWjNObkd4di01blRUaDhXSkR4M29YWExWeEQ3LV9KeXRBc3ZBdFQ5Z2JBQXRlLUZnVHZmSENVY3JLZEMwcU5TR2RWNnlfTTVfVzY2Z1hKdznSAZwCQVVfeXFMTlRCc1VNcUt0VExIUC02Z0N0TjZva05HUnhJNWZ6YU5rMzE5cXJPYlhwVTdTNkwzbVI4cXhwZ0c0cmhIQmpyalRoYWRadDhrWVB1XzR6QzFoSnFkVmVOR2doZXFsWW9TYmxmMG1rMG9TWktKTmI4cXlrUFJabVBrRlJ3Rk9nOXI0RWJoWFBHLTdvTmV3eEpzNjZBTDBmc1o0eHljcUQ3VlBYU1pKR20xTE9QZDBLdGhnN0g0NnFMM0ZadUV5dnR5c2dqWDNWTEdlTFpydG5kM1JCTmd6M0FlTXRaeV9MSXhDamE2RUhjd3ZVUHN1aEU5QnhUa0FnY2kwbVdYaTl4ZGJJN2hFS1ZBOVpCeDJuWURObXp5Ylo?oc=5"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Przywrócono działalność wszystkich 30 stacji „Orlen” na Litwie",
+   "link": "https://www.lrytas.lt/verslas/rinkos-pulsas/2026/12/19/news/atkurta-visu-30-orlen-degaliniu-lietuvoje-veikla-45434364",
+   "lead": "Po cyberataku na polski koncern energetyczny „Orlen” przywrócono działalność wszystkich 30 stacji paliw tej marki na Litwie, informuje przedstawicielka spółki „Orlen Baltics Retail” zarządzającej siecią stacji, Audinga Kubi…",
+   "jezyk": "lt",
+   "oryginal": "Atkurta visų 30 „Orlen“ degalinių Lietuvoje veikla",
+   "data": "2026-12-19T08:01+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "Lrytas.lt (Litwa)",
+     "https://www.lrytas.lt/verslas/rinkos-pulsas/2026/12/19/news/atkurta-visu-30-orlen-degaliniu-lietuvoje-veikla-45434364"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Russia vs Europe: is the Confrontation Escalating?",
+   "link": "https://www.kyivpost.com/post/93458",
+   "lead": "With hybrid attacks, drone strikes, and sanctions escalating, European media weigh the threat of Russia’s war spreading to NATO and EU territory, from Weekendavisen warning of a Kaliningrad wedge tactic and De Volkskrant backing ‘Operation Legoland’ cyberattacks to Latvijas Avīze urging European air",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-19T14:37+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "Kyiv Post",
+     "https://www.kyivpost.com/post/93458"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Kreml straszy Rosjan atakiem Europy. Gierasimow o 800 tys. żołnierzy na granicy",
+   "link": "https://www.polsatnews.pl/wiadomosc/2026-12-18/kreml-straszy-rosjan-atakiem-europy-gierasimow-o-800-tys-zolnierzy-na-granicy/",
+   "lead": "Szef Sztabu Generalnego Sił Zbrojnych Federacji Rosyjskiej gen. Walerij Gierasimow stwierdził, że nowy system gotowości bojowej NATO umożliwia zgrupowanie u granic Rosji 300 tys. żołnierzy w ciągu miesiąca i 800 tys. w ciągu pół roku. Według dowódcy działania podejmowane przez Sojusz są antyrosyjski",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-18T19:37+00:00",
+   "kategorie": [
+    "gotowosc"
+   ],
+   "ocena": 1.3,
+   "zrodla": [
+    [
+     "Polsat News Świat",
+     "https://www.polsatnews.pl/wiadomosc/2026-12-18/kreml-straszy-rosjan-atakiem-europy-gierasimow-o-800-tys-zolnierzy-na-granicy/"
+    ]
+   ],
+   "grup": 1
+  }
+ ],
+ "wlasne": [
+  {
+   "tytul": "W Wilnie grasowali podpalacze: w nocy spalony „Mercedes”, strata – 30 000 euro",
+   "link": "https://www.lrytas.lt/lietuvosdiena/kriminalai/2026/12/19/news/vilniuje-siautejo-padegejai-nakti-supleskintas-mercedes-nuostolis-30-000-euru-45433287",
+   "wydawca": "Lrytas.lt (Litwa)",
+   "data": "2026-12-19T06:51+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Podpalenie samochodu w Wilnie bez ustalonych sprawców i bez powiązania z Rosją; wygląda na pospolite przestępstwo, brak sygnału hybrydowego.",
+   "grup": 1
+  },
+  {
+   "tytul": "Państwa regionu wzywają do ograniczenia działalności rosyjskiej floty cieni",
+   "link": "https://www.tvnet.lv/8604436/regiona-valstis-aicina-ierobezot-krievijas-enu-flotes-darbibu",
+   "wydawca": "TVNET (Łotwa)",
+   "data": "2026-12-18T21:40+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Państwa regionu (bałtyckie, nordyckie, Niemcy, Polska) koordynują politykę sankcyjną wobec rosyjskiej floty cieni. To działanie strony własnej i sojuszniczej, administracyjno-polityczne, a nie sygnał ",
+   "grup": 1
+  },
+  {
+   "tytul": "Wywiad Estonii: Rosja nie planuje ataku na kraje NATO w najbliższym czasie",
+   "link": "https://rus.err.ee/1610229085/razvedka-jestonii-rossija-ne-planiruet-napadenie-na-strany-nato-v-blizhajshee-vremja",
+   "wydawca": "ERR (Estonia, po rosyjsku)",
+   "data": "2026-12-18T18:56+00:00",
+   "zdjete": [
+    "gotowosc"
+   ],
+   "zdjete_nazwy": [
+    "gotowość bojowa i mobilizacja"
+   ],
+   "powod": "Ocena szefa estońskiego wywiadu wojskowego (strona własna): Rosja nie planuje ataku na NATO w najbliższym czasie. To ocena uspokajająca, a nie sygnał zagrożenia. Wzmianka o możliwej rosyjskiej mobiliz",
+   "grup": 1
+  },
+  {
+   "tytul": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+   "link": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+   "wydawca": "Meduza (niezależne rosyjskie)",
+   "data": "2026-12-18T18:05+00:00",
+   "zdjete": [
+    "wojska_granica"
+   ],
+   "zdjete_nazwy": [
+    "koncentracja wojsk przy granicy"
+   ],
+   "powod": "Szef Sztabu Generalnego Rosji Gierasimow w wypowiedzi dla attaché wojskowych przedstawia NATO jako zagrożenie i mówi o blokadzie Kaliningradu. To retoryka przeciwnika, która może budować narrację pret",
+   "grup": 1
+  },
+  {
+   "tytul": "Ten most rowerowy łączy Niemcy i Francję – mieszkańcy pogranicza obawiają się powrotu historii",
+   "link": "https://yle.fi/a/74-20262246?origin=rss",
+   "wydawca": "Yle Uutiset (Finlandia)",
+   "data": "2026-12-18T10:28+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Artykuł o relacjach niemiecko-francuskich i wzroście partii nacjonalistycznych. Nie dotyczy działań Rosji ani sygnałów zagrożenia wojskowego, a kategoria 'retoryka' (ultimata Kremla) nie pasuje.",
+   "grup": 1
+  },
+  {
+   "tytul": "Estonian defense minister warns Kiev against drones entering Estonian airspace",
+   "link": "https://tass.com/world/2237595",
+   "wydawca": "TASS (EN)",
+   "data": "2026-12-18T09:55+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Estoński minister obrony ostrzega Kijów przed dronami wlatującymi w przestrzeń Estonii (źródło: TASS, kanał rosyjski). Dotyczy dronów ukraińskich, a nie rosyjskiej akcji hybrydowej. Naruszenia mają ch",
+   "grup": 1
+  },
+  {
+   "tytul": "Baltic Sea ministers urge faster intel sharing to thwart Russian sabotage",
+   "link": "https://news.err.ee/1610228536/baltic-sea-ministers-urge-faster-intel-sharing-to-thwart-russian-sabotage",
+   "wydawca": "ERR News (Estonia)",
+   "data": "2026-12-18T07:26+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Ministrowie spraw wewnętrznych państw Morza Bałtyckiego wzywają do szybszej wymiany danych wywiadowczych, żeby przeciwdziałać rosyjskiemu sabotażowi. To działanie obronne strony własnej. Sabotaż Rosji",
+   "grup": 2
+  },
+  {
+   "tytul": "Lotnisko Ryga ma plan na wypadek, gdyby airBaltic znacznie ograniczył lub całkowicie wstrzymał loty",
+   "link": "https://rus.lsm.lv/statja/novosti/ekonomika/18.12.2026-u-aeroporta-riga-est-plan-na-slucai-esli-airbaltic-silno-sokratit-ili-voobshhe-prekratit-polety.a676716/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "wydawca": "LSM (Łotwa, po rosyjsku)",
+   "data": "2026-12-18T05:07+00:00",
+   "zdjete": [
+    "przestrzen_transport"
+   ],
+   "zdjete_nazwy": [
+    "zamknięcia przestrzeni powietrznej i odwołane loty"
+   ],
+   "powod": "Komercyjny problem linii airBaltic i plan awaryjny lotniska w Rydze (strona łotewska); to kwestia biznesowa, nie zamknięcie przestrzeni powietrznej ani działanie przeciwnika.",
+   "grup": 1
+  }
+ ],
+ "intencja": {
+  "ocenione": 93,
+  "po_stronie": {
+   "neutralna": 18,
+   "przeciwnik": 37,
+   "wlasna": 29,
+   "sojusznicza": 9
+  },
+  "przyklady_wlasne": [
+   "How Estonia responded to a Russian sabotage attempt and why its decision is revolutionary",
+   "Brytyjski pułkownik rezerwy: NATO nie zamierza zajmować Kaliningradu, on sam się rozsypie",
+   "Poland scrambled its air force and activated its air defense systems in response to russian attack on Ukraine",
+   "WIDEO ⟩ Rinkēvičs o zamknięciu granicy z Rosją: decydująca może być ocena służb bezpieczeństwa",
+   "45 lat od wprowadzenia stanu wojennego. \"Dziś czcimy pamięć i odwagę\""
+  ]
+ },
+ "historia": [
+  {
+   "dzien": "2026-10-19",
+   "indeks": 4.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-20",
+   "indeks": 1.7,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-21",
+   "indeks": 3.2,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-22",
+   "indeks": 0.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-23",
+   "indeks": 2.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-25",
+   "indeks": 0.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-26",
+   "indeks": 3.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-27",
+   "indeks": 0.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-28",
+   "indeks": 6.1,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-29",
+   "indeks": 7.1,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-30",
+   "indeks": 3.4,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-31",
+   "indeks": 6.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-11-01",
+   "indeks": 1.8,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-11-02",
+   "indeks": 24.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-03",
+   "indeks": 29.6,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-04",
+   "indeks": 15.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-05",
+   "indeks": 14.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-06",
+   "indeks": 18.7,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-07",
+   "indeks": 7.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-08",
+   "indeks": 4.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-09",
+   "indeks": 15.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-10",
+   "indeks": 17.7,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-11",
+   "indeks": 14.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-12",
+   "indeks": 13.6,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-13",
+   "indeks": 11.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-14",
+   "indeks": 7.6,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-15",
+   "indeks": 13.0,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-16",
+   "indeks": 18.4,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-17",
+   "indeks": 16.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-18",
+   "indeks": 20.8,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-19",
+   "indeks": 22.6,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-20",
+   "indeks": 26.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-21",
+   "indeks": 15.9,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-22",
+   "indeks": 17.0,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-23",
+   "indeks": 26.9,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-24",
+   "indeks": 14.1,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-25",
+   "indeks": 11.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-26",
+   "indeks": 22.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-27",
+   "indeks": 21.5,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-28",
+   "indeks": 7.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-29",
+   "indeks": 9.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-30",
+   "indeks": 19.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-01",
+   "indeks": 23.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-02",
+   "indeks": 33.2,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-03",
+   "indeks": 14.8,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-04",
+   "indeks": 19.1,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-05",
+   "indeks": 9.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-06",
+   "indeks": 11.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-07",
+   "indeks": 17.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-08",
+   "indeks": 15.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-09",
+   "indeks": 19.4,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-10",
+   "indeks": 20.0,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-11",
+   "indeks": 21.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-12",
+   "indeks": 13.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-13",
+   "indeks": 9.7,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-14",
+   "indeks": 20.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-15",
+   "indeks": 18.4,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-16",
+   "indeks": 26.1,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-17",
+   "indeks": 24.2,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-18",
+   "indeks": 22.3,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-19",
+   "indeks": 21.8,
+   "alarm": 3,
+   "rek": false
+  }
+ ],
+ "skrot": [
+  "Poziom: spokojnie, współczynnik wpierdolu 22/100. Wobec tygodnia: bez zmian (+3); wobec miesiąca: wzrost +3.",
+  "Najsilniejsze sygnały: cyberataki na państwo i infrastrukturę (84% skali); ostrzeżenia wywiadu i sojuszników (39% skali); sabotaż, drony, naruszenia przestrzeni (76% skali).",
+  "Spiętrzenie zbieżnych komunikatów: alarm. Co najmniej 3 niezależne redakcje w 72 h w kategoriach: ostrzeżenia wywiadu i sojuszników, budowanie pretekstu i oskarżenia, retoryka i ultimata kremla, sabotaż, drony, naruszenia przestrzeni.",
+  "Sygnały deeskalacji obecne (59% skali), obniżają indeks.",
+  "Analogia do zimy 2021/22: 6 z 10 zdarzeń, które poprzedziły atak Rosji na Ukrainę 24.02.2022, ma dziś odpowiednik w wiadomościach o Polsce, Bałtach i krajach nordyckich (każde opisały co najmniej 2 niezależne redakcje w 30 dniach)."
+ ]
+}

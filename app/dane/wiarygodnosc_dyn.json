@@ -1,0 +1,400 @@
+{
+ "ts": "2026-12-14T07:30+00:00",
+ "zrodla": {
+  "osw-pl": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 1
+  },
+  "osw-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 1
+  },
+  "pap-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "defence24": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.758,
+   "trafien_30d": 33
+  },
+  "cyberdefence24": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "zbiam": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "tvn24-swiat": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.857,
+   "trafien_30d": 7
+  },
+  "rmf24-swiat": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.833,
+   "trafien_30d": 6
+  },
+  "rmf24-polska": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 7
+  },
+  "polsat-swiat": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.8,
+   "trafien_30d": 10
+  },
+  "polsat-polska": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 12
+  },
+  "rp": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.915,
+   "trafien_30d": 47
+  },
+  "oko-press": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.923,
+   "trafien_30d": 13
+  },
+  "notes-from-poland": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 2
+  },
+  "err-en": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.909,
+   "trafien_30d": 11
+  },
+  "lrt-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.8,
+   "trafien_30d": 5
+  },
+  "lsm-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 3
+  },
+  "delfi-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "bnn-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.5,
+   "trafien_30d": 8
+  },
+  "icds": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "yle": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.9,
+   "trafien_30d": 10
+  },
+  "yle-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.5,
+   "trafien_30d": 2
+  },
+  "svt-utrikes": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.667,
+   "trafien_30d": 3
+  },
+  "svt-inrikes": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.0,
+   "trafien_30d": 1
+  },
+  "sr-ekot": {
+   "mnoznik": 1.08,
+   "potwierdzalnosc": 0.6,
+   "trafien_30d": 10
+  },
+  "dn": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.571,
+   "trafien_30d": 7
+  },
+  "nrk-norge": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "nrk-urix": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "aftenposten": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.5,
+   "trafien_30d": 10
+  },
+  "dr-udland": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.333,
+   "trafien_30d": 3
+  },
+  "dr-indland": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "berlingske": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.8,
+   "trafien_30d": 10
+  },
+  "ruv-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "lsm-lv": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.778,
+   "trafien_30d": 9
+  },
+  "lsm-ru": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 3
+  },
+  "err-et": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.769,
+   "trafien_30d": 13
+  },
+  "err-ru": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.864,
+   "trafien_30d": 22
+  },
+  "lrt-lt": {
+   "mnoznik": 1.15,
+   "potwierdzalnosc": 0.688,
+   "trafien_30d": 48
+  },
+  "lrt-ru": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.875,
+   "trafien_30d": 16
+  },
+  "mod-lv": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "15min-lt": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.76,
+   "trafien_30d": 50
+  },
+  "lrytas-lt": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 11
+  },
+  "delfi-lt": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "tvnet-lv": {
+   "mnoznik": 1.15,
+   "potwierdzalnosc": 0.692,
+   "trafien_30d": 13
+  },
+  "diena-lv": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.875,
+   "trafien_30d": 8
+  },
+  "postimees-ee": {
+   "mnoznik": 1.19,
+   "potwierdzalnosc": 0.741,
+   "trafien_30d": 27
+  },
+  "postimees-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 2
+  },
+  "kyiv-independent": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.87,
+   "trafien_30d": 23
+  },
+  "pravda-ua": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.824,
+   "trafien_30d": 34
+  },
+  "kyiv-post": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.784,
+   "trafien_30d": 37
+  },
+  "bbc-europe": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 1
+  },
+  "bbc-russian": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.333,
+   "trafien_30d": 3
+  },
+  "guardian-ua": {
+   "mnoznik": 1.16,
+   "potwierdzalnosc": 0.7,
+   "trafien_30d": 10
+  },
+  "dw-eu": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "france24-eu": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.929,
+   "trafien_30d": 14
+  },
+  "rferl": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.667,
+   "trafien_30d": 6
+  },
+  "ft-europe": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 2
+  },
+  "economist-europe": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "aljazeera": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.923,
+   "trafien_30d": 13
+  },
+  "meduza": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.846,
+   "trafien_30d": 13
+  },
+  "moscow-times": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.714,
+   "trafien_30d": 7
+  },
+  "defense-news": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.5,
+   "trafien_30d": 2
+  },
+  "breaking-defense": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 1
+  },
+  "uk-defence-journal": {
+   "mnoznik": 0.96,
+   "potwierdzalnosc": 0.444,
+   "trafien_30d": 9
+  },
+  "uk-mod": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "war-on-the-rocks": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "csis": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "jamestown": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 1.0,
+   "trafien_30d": 1
+  },
+  "bellingcat": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "foreign-policy": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "euvsdisinfo": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "us-travel": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.0,
+   "trafien_30d": 1
+  },
+  "gn-granica": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.786,
+   "trafien_30d": 14
+  },
+  "gn-baltic-threat": {
+   "mnoznik": 1.2,
+   "potwierdzalnosc": 0.843,
+   "trafien_30d": 197
+  },
+  "kremlin-en": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "mid-ru": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "tass": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": 0.5,
+   "trafien_30d": 22
+  },
+  "rt": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  },
+  "sputnik": {
+   "mnoznik": 1.0,
+   "potwierdzalnosc": null,
+   "trafien_30d": 0
+  }
+ }
+}
