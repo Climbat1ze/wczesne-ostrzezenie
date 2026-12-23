@@ -1,5 +1,5 @@
 # Workflow publicznego repo „wczesne-ostrzezenie”.
-# Co 2 godziny: pobranie kanałów, tłumaczenie bałtyckich nagłówków (subskrypcja Claude), WW, alarmy mailem, strona na GitHub Pages.
+# Co 2 godziny: pobranie kanałów, tłumaczenie bałtyckich nagłówków (subskrypcja Claude), IZ, alarmy mailem, strona na GitHub Pages.
 # Raport tygodniowy mailem w poniedziałek o godzinie ze zmiennej STATUS_GODZINY (Warszawa, domyślnie 7).
 # Sekrety: SMTP_USER, SMTP_PASS (hasło aplikacji Gmail), MAIL_DO (odbiorcy po przecinku), CLAUDE_CODE_OAUTH_TOKEN.
 # Opcjonalnie: sekret MAIL_ADMIN; zmienne STATUS_GODZINY, STATUS_DNI, STATUS_FORMA, SITE_URL,

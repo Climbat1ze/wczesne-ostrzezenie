@@ -169,7 +169,7 @@ class Slownik:
         return kat
 
     def wlasne(self, tekst: str) -> list[str]:
-        """Kategorie zdjęte, bo działa strona własna (przygotowania własne: widoczne, nie podnoszą WW)."""
+        """Kategorie zdjęte, bo działa strona własna (przygotowania własne: widoczne, nie podnoszą IZ)."""
         kat = self._surowe(tekst)
         if not any(self.kat[k].get("tylko_przeciwnik") for k in kat):
             return []
@@ -590,7 +590,7 @@ def czytaj_wpisy_analizy(zrodla, slownik: Slownik) -> list[dict]:
 
 
 def przygotowania_wlasne(wpisy, koniec: dt.datetime, n: int = 8) -> list[dict]:
-    """Wpisy, w których działa strona własna lub sojusznicza (reguły albo model). Widoczne, nie podnoszą WW."""
+    """Wpisy, w których działa strona własna lub sojusznicza (reguły albo model). Widoczne, nie podnoszą IZ."""
     wynik = []
     nazwy = {k: v["nazwa"].lower() for k, v in Slownik().kat.items()}
     for kl in klastry([w for w in okno(wpisy, koniec, 72) if w.get("wlasne") or (w.get("intencja") or {}).get("zdjete")]):
@@ -678,7 +678,7 @@ def strzalka(teraz_v, ref):
 def skrot(w: dict, slownik: Slownik) -> list[str]:
     """Kilka zdań skrótu dnia, budowanych regułami (bez modelu językowego, w pełni sprawdzalne)."""
     t = w["trend"]
-    zd = [f"Poziom: {w['prog']['nazwa'].lower()}, współczynnik wpierdolu {w['indeks']:.0f}/100. "
+    zd = [f"Poziom: {w['prog']['nazwa'].lower()}, indeks zagrożenia {w['indeks']:.0f}/100. "
           f"Wobec tygodnia: {strzalka(w['indeks'], t['sr_7'])}; wobec miesiąca: {strzalka(w['indeks'], t['sr_30'])}."]
     top = sorted(((k, v) for k, v in w["natezenie"].items() if slownik.kat[k]["waga"] > 0 and v >= 0.25),
                  key=lambda kv: -kv[1] * slownik.kat[kv[0]]["waga"])[:3]
@@ -964,6 +964,7 @@ def cmd_uruchom(args):
     import strona  # noqa: E402
     strona.zbuduj(w, zrodla, slownik)
     zapisz_skrot_md(w, slownik)
+    ujednolic_nazwe_w_skrotach()
     kontrola_zdrowia(stan_pobrania, args.bez_powiadomien)
     if w.get("raport_admin"):
         import jakosc, samouczenie  # noqa: E402
@@ -1123,6 +1124,24 @@ def zapisz_skrot_md(w, slownik):
         linie.append(f"- [{n['tytul']}]({n['link']}) ({', '.join(z for z, _ in n['zrodla'][:3])}; "
                      f"{', '.join(slownik.kat[k]['nazwa'].lower() for k in n['kategorie'])})")
     p.write_text("\n".join(linie) + "\n", encoding="utf-8")
+
+
+# Od 2.1.2 główny wskaźnik nazywa się „indeks zagrożenia”. Dawne skróty dnia (gałąź `dane`) mają w pierwszym zdaniu
+# starą nazwę: przebieg podmienia ją w miejscu. Wzór łapie tylko to zdanie („Poziom: …, <stara nazwa> NN/100”),
+# więc po pierwszym przebiegu nie ma już czego zmieniać.
+_STARA_NAZWA_W_SKROCIE = re.compile(r"(Poziom: [^,\n]+, )współczynnik \w+ (?=\d)")
+
+
+def ujednolic_nazwe_w_skrotach() -> int:
+    """Podmienia starą nazwę wskaźnika w zapisanych skrótach dnia. Zwraca liczbę zmienionych plików."""
+    zmienione = 0
+    for p in sorted((DANE / "skroty").glob("*.md")):
+        tekst = p.read_text(encoding="utf-8")
+        nowy = _STARA_NAZWA_W_SKROCIE.sub(r"\1indeks zagrożenia ", tekst)
+        if nowy != tekst:
+            p.write_text(nowy, encoding="utf-8")
+            zmienione += 1
+    return zmienione
 
 
 def main(argv=None):

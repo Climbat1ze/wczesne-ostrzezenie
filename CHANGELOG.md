@@ -1,9 +1,17 @@
 # Historia zmian
 
 Format: [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/), wersje według [Semantic Versioning](https://semver.org/lang/pl/).
-Zasada numeracji w tej aplikacji: **MAJOR** = nowy moduł albo zmiana sposobu liczenia WW, **MINOR** = nowa funkcja bez zmiany
+Zasada numeracji w tej aplikacji: **MAJOR** = nowy moduł albo zmiana sposobu liczenia IZ, **MINOR** = nowa funkcja bez zmiany
 liczenia, **PATCH** = poprawka wzorca, tekstu albo błędu. Wersja żyje w `app/WERSJA`; test `tests/test_wersja.py` pilnuje,
 żeby pierwsza pozycja tego pliku była równa wersji. Zgłoszenia zmian (CR): `docs/change_requests.md`.
+
+## [2.1.2] - 2026-12-23
+
+### Zmienione
+- Nowa nazwa głównego wskaźnika: indeks zagrożenia (IZ), skala 0–100 (CR-015). Zmiana na pulpicie, w metodyce,
+  w mailach, na obrazku w mailu, w README i w dokumentacji; zegar zagłady bez zmian. Sposób liczenia, progi i klucze
+  danych (`indeks`) bez zmian, więc historia działa dalej. Przebieg podmienia nazwę w zapisanych skrótach dnia
+  na gałęzi `dane`.
 
 ## [2.1.1] - 2026-11-28
 
@@ -98,7 +106,7 @@ Zgłoszenia zmian: CR-001 do CR-008.
 - Archiwum wszystkich nagłówków z 7 dni (`dane/naglowki.jsonl` na gałęzi `dane`), także bez trafień wskaźników.
 
 ### Zmienione
-- Sposób liczenia WW: wpisy, w których działa strona własna lub sojusznicza, nie liczą się do koncentracji wojsk,
+- Sposób liczenia IZ: wpisy, w których działa strona własna lub sojusznicza, nie liczą się do koncentracji wojsk,
   gotowości bojowej i dużych ćwiczeń przeciwnika (na danych z 4.11: 5 z 457 wpisów, m.in. „Poland mobilizes police
   and army at the border with Kaliningrad”). Wagi i progi bez zmian.
 - Autoulepszanie czyta też lekcje z analizy wstecznej i werdykty modelu intencji.
@@ -139,4 +147,4 @@ Zgłoszenia zmian: CR-001 do CR-008.
 
 ## [1.0.0] - 2026-11-02
 ### Dodane
-- Pierwsza wersja w publicznym repo: źródła RSS z oceną A–F, słownik wskaźników, WW, alarmy mailem, strona na GitHub Pages.
+- Pierwsza wersja w publicznym repo: źródła RSS z oceną A–F, słownik wskaźników, IZ, alarmy mailem, strona na GitHub Pages.
