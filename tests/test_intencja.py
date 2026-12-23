@@ -1,4 +1,4 @@
-"""Kontrola strony i intencji (wersja 2.0): działania strony własnej nie podnoszą WW."""
+"""Kontrola strony i intencji (wersja 2.0): działania strony własnej nie podnoszą IZ."""
 import datetime as dt
 
 import pytest

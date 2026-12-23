@@ -38,7 +38,7 @@ Blokady kosztów:
 
 ## Etap 2: kontrola jakości (gałąź `etap2-kontrola-jakosci`, z etapu 1)
 1. Zdrowie przebiegu: po każdym przebiegu zapisz do `app/dane/zdrowie.json` liczbę pobranych kanałów, błędy tłumaczenia, czas odświeżenia `strona/dane.json`. Mail do MAIL_ADMIN, gdy przez 3 kolejne przebiegi pobrano mniej niż 80% aktywnych kanałów albo tłumaczenie zwraca błędy. Jeden mail na incydent, nie co godzinę.
-2. Testy regresji: katalog `tests/`, zestaw ok. 50 prawdziwych wpisów z `app/dane/wpisy.jsonl` zamrożonych w `tests/dane/` z oczekiwaną kategorią, udziałem w WW i poziomem alarmu (wygeneruj z obecnego zachowania, oznacz wyraźnie wpisy oczywiście błędne, np. nagłówki sportowe, jako „znana pomyłka”). Workflow `testy.yml` na push i PR.
+2. Testy regresji: katalog `tests/`, zestaw ok. 50 prawdziwych wpisów z `app/dane/wpisy.jsonl` zamrożonych w `tests/dane/` z oczekiwaną kategorią, udziałem w IZ i poziomem alarmu (wygeneruj z obecnego zachowania, oznacz wyraźnie wpisy oczywiście błędne, np. nagłówki sportowe, jako „znana pomyłka”). Workflow `testy.yml` na push i PR.
 3. Ocena trafności (poniedziałek, w ramach istniejącego przebiegu z przeglądem źródeł): losowa próbka 30 wpisów z 7 dni, Claude (haiku, `--tools ""`) ocenia każdy: czy dotyczy Polski/Bałtów, czy kategoria pasuje. Odsetek trafnych do `app/dane/jakosc.jsonl` i do poniedziałkowego maila (tylko do MAIL_ADMIN). Wywołania liczą się do budżetu z etapu 1.
 
 ## Etap 3: samouczenie się (gałąź `etap3-samouczenie`, z etapu 2)

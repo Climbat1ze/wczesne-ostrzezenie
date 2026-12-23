@@ -7,7 +7,7 @@ Dwie warstwy:
 1. Reguły (każdy przebieg, bez modelu): pierwszy aktor w zdaniu i czasownik zaraz po nim.
    „Polska / urzędnicy / NATO + wysyła, szkoli, ćwiczy, buduje, kupuje” = strona własna.
    Kategorie z flagą `tylko_przeciwnik` w wskazniki.yaml nie liczą wpisów strony własnej; trafiają one do
-   osobnej listy „przygotowania własne” (widoczne na pulpicie, nie podnoszą WW).
+   osobnej listy „przygotowania własne” (widoczne na pulpicie, nie podnoszą IZ).
 2. Model (Claude sonnet, bez narzędzi, najwyżej 1 zapytanie na przebieg, w dziennym budżecie): sprawdza tylko wpisy,
    które mogą podnieść spiętrzenie (72 h, flanka, kategoria alarmowa, źródło A–C). Odpowiedź z pewnością >= 0,7
    może zdjąć kategorię (np. ćwiczenia własne opisane jak zagrożenie). Nie dodaje kategorii i nie zdejmuje sygnałów

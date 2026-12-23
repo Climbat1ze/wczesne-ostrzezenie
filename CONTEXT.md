@@ -9,7 +9,7 @@ Publiczne repo: aplikacja w Pythonie (`app/`), statyczna strona (`strona/`), tes
 | Zmiana aplikacji (nowa funkcja, poprawka) | `docs/change_requests.md`, `CHANGELOG.md`, `app/WERSJA` | zgłoszenie zmiany (formularz issue) → decyzja właściciela → pull request | kod w `app/`, nowa wersja w `app/WERSJA`, wpis w `CHANGELOG.md` i w rejestrze zgłoszeń |
 | Wzorce dopasowania i wykluczenia kategorii | `app/wskazniki.yaml`, `tests/dane/przypadki.jsonl` | `app/wskazniki.yaml`; progi, wagi i flagi kategorii zmienia tylko właściciel (strażnik `app/straznik.py` zatrzymuje PR) | PR z wynikiem testów regresji |
 | Źródła RSS (dodanie, ocena, przegląd) | `app/zrodla.yaml`, `app/ostrzezenie.py zrodla` | `python ostrzezenie.py zrodla lista` (`testuj`, `dodaj`, `ocen`, `status`, `przeglad`) | `app/zrodla.yaml` (nowe źródło: 30 dni próby) |
-| Klasyfikacja i liczenie WW | `app/ostrzezenie.py`, `app/intencja.py`, `app/jakosc.py`, `app/samouczenie.py` | `app/` | testy w `tests/` |
+| Klasyfikacja i liczenie IZ | `app/ostrzezenie.py`, `app/intencja.py`, `app/jakosc.py`, `app/samouczenie.py` | `app/` | testy w `tests/` |
 | Tłumaczenie nagłówków, budżet wywołań Claude | `app/tlumacz.py`, `app/koszty.py`, `app/claude_cli.py` | `app/` | — |
 | Skan na żądanie i weryfikacja linku | `app/zgloszenia.py`, workflow `zgloszenia.yml` | issue `skan`; historia zgłoszeń na gałęzi `zgloszenia` | komentarz z werdyktem w issue |
 | Bezpieczeństwo linków | `app/linki.py`, `app/linki_wyjatki.yaml`, workflow `linki-virustotal.yml` | `app/` | `dane/linki_odrzucone.jsonl`, issue `bezpieczenstwo` |

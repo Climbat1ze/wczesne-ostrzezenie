@@ -1,4 +1,4 @@
-"""Obrazek do maila: licznik współczynnika wpierdolu (fuck-o-meter) i zegar zagłady jako PNG.
+"""Obrazek do maila: licznik indeksu zagrożenia i zegar zagłady jako PNG.
 
 Gmail nie pokazuje SVG ani stylów, ale pokazuje obrazki wklejone w treść (Content-ID).
 Rysowane Pillow w podwójnej rozdzielczości i zmniejszane (gładkie krawędzie). Bez plików z zewnątrz.
@@ -41,10 +41,10 @@ def licznik_png(indeks: float, progi: list[dict], sekundy: int, poziom: str) -> 
     s = SKALA
     d.rectangle([2 * s, 2 * s, (W - 3) * s, (H - 3) * s], outline=DIM, width=2 * s)
 
-    # licznik WW (lewa część)
+    # licznik IZ (lewa część)
     cx, cy, r = 205, 200, 140
-    _tekst(d, (cx, 24), "WSPÓŁCZYNNIK WPIERDOLU", 15, PH2)
-    _tekst(d, (cx, 42), "aka FUCK-O-METER", 11, DIM)
+    _tekst(d, (cx, 24), "INDEKS ZAGROŻENIA", 15, PH2)
+    _tekst(d, (cx, 42), "skala 0–100", 11, DIM)
     granice = [p["od"] for p in progi] + [100]
     box = [(cx - r) * s, (cy - r) * s, (cx + r) * s, (cy + r) * s]
     for i in range(len(progi)):

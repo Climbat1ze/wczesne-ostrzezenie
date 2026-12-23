@@ -47,7 +47,7 @@ def zbuduj(w: dict, slownik, rodzaj: str = "skrot") -> tuple[str, str, str]:
     if rodzaj == "alarm":
         temat = f"{zb['nazwa'].upper()}: spiętrzenie sygnałów wobec Polski i Bałtów ({kiedy})"
     else:
-        temat = (f"Skrót {kiedy}: {prog.get('luzno', prog['nazwa']).lower()}, WW {w['indeks']:.0f}"
+        temat = (f"Skrót {kiedy}: {prog.get('luzno', prog['nazwa']).lower()}, IZ {w['indeks']:.0f}"
                  f" ({_zmiana(w['indeks'], t['sr_7'])} wobec tygodnia)")
     url = os.environ.get("SITE_URL", "")
     news = w["najwazniejsze"][:8]
@@ -89,7 +89,7 @@ def _ramka(srodek: str, naglowek: str = "WCZESNE OSTRZEŻENIE · TERMINAL OBRONY
 
 
 METODYKA_SKROT = [
-    ("Co to jest WW", "Współczynnik wpierdolu 0–100. Co godzinę czytamy kanały RSS z ocenionych źródeł (media publiczne, agencje, "
+    ("Co to jest IZ", "Indeks zagrożenia 0–100. Co godzinę czytamy kanały RSS z ocenionych źródeł (media publiczne, agencje, "
                       "think tanki, rządy; bałtyckie nagłówki tłumaczymy) i szukamy {kat} rodzajów sygnałów, które w przeszłości "
                       "poprzedzały wojnę: koncentracja wojsk, ewakuacja dyplomatów, mobilizacja, sabotaż i inne."),
     ("Jak liczymy", "Wiadomość waży więcej, gdy pochodzi z lepszego źródła i dotyczy Polski lub Bałtów. To samo wydarzenie opisane "
@@ -97,8 +97,8 @@ METODYKA_SKROT = [
     ("Poziomy", "{poziomy}. Progi skalibrujemy po 30 dniach (2 grudnia)."),
     ("Alarmy", "Mail przychodzi osobno, gdy: 2 kategorie sygnałów naraz potwierdzi po 3 niezależne redakcje w 72 h; "
                "2 wiarygodne redakcje opiszą sygnał krytyczny (ewakuacja ambasady, mobilizacja, art. 4/5 NATO, zamknięcie nieba, atak); "
-               "albo WW rośnie powoli przez ponad tydzień (alarm trendu)."),
-    ("Zegar zagłady", "WW 0 to 15 minut do północy, WW 100 to północ. Żart z poważnym przelicznikiem."),
+               "albo IZ rośnie powoli przez ponad tydzień (alarm trendu)."),
+    ("Zegar zagłady", "IZ 0 to 15 minut do północy, IZ 100 to północ. Żart z poważnym przelicznikiem."),
     ("Rytm", "Odczyt co godzinę, skrót mailem codziennie ok. 6:47, przegląd źródeł w poniedziałki."),
     ("Czego nie umie", "Czyta słowa, nie sens, więc myli się w obie strony. Nie przewiduje dat. Nie jest komunikatem władz."),
 ]
@@ -179,7 +179,7 @@ def _sygnaly_html(w: dict, slownik) -> str:
         n = w["natezenie"].get(k, 0)
         g = zb["kategorie"].get(k, {}).get("grupy")
         swieci = g is not None and g >= 3
-        prawa = ("obniża WW" if v["waga"] < 0 else "tło") if g is None else f"{g} red./72 h"
+        prawa = ("obniża IZ" if v["waga"] < 0 else "tło") if g is None else f"{g} red./72 h"
         styl_prawa = f'background:{T["ph"]};color:{T["inv"]};padding:0 4px' if swieci else f'color:{T["ph2"]}'
         wiersze.append(
             f'<tr><td style="padding:3px 6px 3px 0;font-size:12px;width:46%">{e(v["nazwa"])}</td>'
@@ -224,11 +224,11 @@ def _skrot_html(w: dict, slownik, temat: str, news: list, url: str, rodzaj: str)
         import obraz  # noqa: E402
         _OBRAZY["licznik"] = obraz.licznik_png(w["indeks"], slownik.progi, s, prog.get("luzno", prog["nazwa"]))
         obrazek = (f'<img src="cid:licznik" width="600" style="width:100%;max-width:600px;height:auto;display:block;margin:6px auto 4px;border:0" '
-                   f'alt="Współczynnik wpierdolu {w["indeks"]:.0f}/100, {e(prog.get("luzno", prog["nazwa"]))}, {s // 60} min do północy">')
+                   f'alt="Indeks zagrożenia {w["indeks"]:.0f}/100, {e(prog.get("luzno", prog["nazwa"]))}, {s // 60} min do północy">')
     except Exception as ex:  # noqa: BLE001  — bez obrazka mail i tak wychodzi, z paskiem tekstowym
         print("Obrazek licznika: pominięty,", ex)
     licznik = (obrazek + f'<div style="color:{T["ph2"]}">{e(prog.get("luzno_opis", prog["opis"]))}</div>') if obrazek else (
-        f'<div style="font-size:12px;letter-spacing:2px;color:{T["ph2"]}">WSPÓŁCZYNNIK WPIERDOLU · AKA FUCK-O-METER</div>'
+        f'<div style="font-size:12px;letter-spacing:2px;color:{T["ph2"]}">INDEKS ZAGROŻENIA · SKALA 0–100</div>'
         f'<div style="font-size:44px;line-height:1.1;font-weight:bold">{w["indeks"]:.0f}<span style="font-size:18px;color:{T["ph2"]}">/100</span></div>'
         f'<div style="font-size:14px;white-space:nowrap;overflow:hidden">[{_miernik(w["indeks"])}]</div>'
         f'<div style="font-size:11px;color:{T["dim"]};letter-spacing:1px">0 PIJ KAWĘ · 30 SPRAWDŹ PLECAK · 50 ZATANKUJ · 70 DO SCHRONU</div>'
@@ -266,15 +266,15 @@ def _skrot_html(w: dict, slownik, temat: str, news: list, url: str, rodzaj: str)
 
 
 def zbuduj_tydzien(w: dict, slownik) -> tuple[str, str, str]:
-    """Tygodniowy mail kontrolny: system działa, gdzie jest WW, co było w tygodniu, link do strony."""
+    """Tygodniowy mail kontrolny: system działa, gdzie jest IZ, co było w tygodniu, link do strony."""
     prog, zb, t = w["prog"], w["zbieznosc"], w["trend"]
     d = dt.date.fromisoformat(w["dzien"])
     url = os.environ.get("SITE_URL", "")
     hist = [h for h in w["historia"] if not h.get("rek")][-7:] or [{"indeks": w["indeks"], "alarm": zb["poziom"]}]
     wart = [h["indeks"] for h in hist]
     dni_alarm = sum(1 for h in hist if h["alarm"] >= 2)
-    temat = f"Tydzień do {d.day} {MIESIACE[d.month - 1]}: WW {w['indeks']:.0f}, {prog.get('luzno', prog['nazwa']).lower()}. System działa."
-    linie = [f"Współczynnik wpierdolu teraz: {w['indeks']:.0f}/100 ({prog.get('luzno', prog['nazwa'])}).",
+    temat = f"Tydzień do {d.day} {MIESIACE[d.month - 1]}: IZ {w['indeks']:.0f}, {prog.get('luzno', prog['nazwa']).lower()}. System działa."
+    linie = [f"Indeks zagrożenia teraz: {w['indeks']:.0f}/100 ({prog.get('luzno', prog['nazwa'])}).",
              f"Ostatnie {len(wart)} dni: średnio {sum(wart) / len(wart):.0f}, najniżej {min(wart):.0f}, najwyżej {max(wart):.0f}; wobec 30 dni: {_zmiana(w['indeks'], t['sr_30'])}.",
              f"Dni z ostrzeżeniem lub alarmem spiętrzenia: {dni_alarm}. Dziś: {zb['nazwa'].lower()}.",
              f"Alarm trendu: {(w.get('trend_alarm') or {}).get('opis', '–')}",
@@ -289,7 +289,7 @@ def zbuduj_tydzien(w: dict, slownik) -> tuple[str, str, str]:
         import obraz  # noqa: E402
         _OBRAZY["licznik"] = obraz.licznik_png(w["indeks"], slownik.progi, s, prog.get("luzno", prog["nazwa"]))
         obrazek = (f'<img src="cid:licznik" width="600" style="width:100%;max-width:600px;height:auto;display:block;margin:6px auto 4px;border:0" '
-                   f'alt="Współczynnik wpierdolu {w["indeks"]:.0f}/100">')
+                   f'alt="Indeks zagrożenia {w["indeks"]:.0f}/100">')
     except Exception as ex:  # noqa: BLE001
         print("Obrazek licznika: pominięty,", ex)
     przycisk = (f'<a href="{e(url)}" style="display:inline-block;background:{T["ph"]};color:{T["inv"]};text-decoration:none;'

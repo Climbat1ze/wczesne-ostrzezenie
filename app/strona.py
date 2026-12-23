@@ -77,7 +77,7 @@ FONTY = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap">\n')
 
 CSS = r"""
-/* Układ: ekran terminala w obudowie; pasek zakładek u góry, licznik WW i zegar zagłady obok siebie, niżej panele. Jeden, celowo ciemny motyw. */
+/* Układ: ekran terminala w obudowie; pasek zakładek u góry, licznik IZ i zegar zagłady obok siebie, niżej panele. Jeden, celowo ciemny motyw. */
 :root {
   --bg: #030a05; --case: #0c140e; --screen: #071a0e; --ph: #4dff91; --ph-2: #33d673; --ph-dim: #1d8a4b;
   --ph-faint: #0f3d22; --ink-inv: #021007; --line: #15502e;
@@ -139,13 +139,13 @@ p { margin: 0; }
 .siatka { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 18px; }
 @media (max-width: 820px) { .siatka { grid-template-columns: 1fr; } }
 
-/* licznik WW */
-.ww { display: grid; gap: 6px; justify-items: center; text-align: center; }
-.ww > svg { width: 100%; max-width: 560px; height: auto; }
-.ww svg text { fill: var(--ph); font-family: var(--f-display); }
-.ww .poziom { font-family: var(--f-display); font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1; text-transform: uppercase; }
-.ww .opis { max-width: 46ch; }
-.l3 .ww .poziom { background: var(--ph); color: var(--ink-inv); padding: 0 .3em; text-shadow: none; }
+/* licznik IZ */
+.iz { display: grid; gap: 6px; justify-items: center; text-align: center; }
+.iz > svg { width: 100%; max-width: 560px; height: auto; }
+.iz svg text { fill: var(--ph); font-family: var(--f-display); }
+.iz .poziom { font-family: var(--f-display); font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1; text-transform: uppercase; }
+.iz .opis { max-width: 46ch; }
+.l3 .iz .poziom { background: var(--ph); color: var(--ink-inv); padding: 0 .3em; text-shadow: none; }
 
 /* zegar zagłady */
 .zz { display: grid; gap: 8px; justify-items: center; text-align: center; }
@@ -297,16 +297,16 @@ def data_pl(iso: str) -> str:
 
 
 def sekundy_do_polnocy(indeks: float) -> int:
-    """Zegar zagłady wersji warszawskiej: WW 0 = 15 minut do północy, WW 100 = północ."""
+    """Zegar zagłady wersji warszawskiej: IZ 0 = 15 minut do północy, IZ 100 = północ."""
     return round(900 * (1 - max(0.0, min(100.0, indeks)) / 100))
 
 
-def licznik_ww(indeks: float, progi: list[dict]) -> str:
+def licznik_iz(indeks: float, progi: list[dict]) -> str:
     cx, cy, r = 200, 190, 150
     def pkt(v, rr):
         a = math.radians(180 + 180 * v / 100)
         return cx + rr * math.cos(a), cy + rr * math.sin(a)
-    out = ['<svg viewBox="-45 0 490 232" role="img" aria-label="Licznik współczynnika wpierdolu: '
+    out = ['<svg viewBox="-45 0 490 232" role="img" aria-label="Licznik indeksu zagrożenia: '
            f'{indeks:.0f} na 100">']
     granice = [p["od"] for p in progi] + [100]
     for i, p in enumerate(progi):
@@ -376,7 +376,7 @@ def wykres(historia: list[dict], progi: list[dict]) -> str:
         return L + (pw * i / max(1, len(hist) - 1))
     def y(v):
         return T + ph * (1 - v / 100)
-    out = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Współczynnik wpierdolu w ostatnich {len(hist)} dniach">']
+    out = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Indeks zagrożenia w ostatnich {len(hist)} dniach">']
     granice = [p["od"] for p in progi] + [100]
     for v in range(0, 101, 10):
         out.append(f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="var(--ph-faint)" stroke-width="1"/>')
@@ -415,7 +415,7 @@ def naglowek(aktywna: str, wygenerowano: str) -> str:
             ("metodyka", "metodyka.html", "METODYKA")]
     linki = "".join(f'<a href="{h}" class="{"aktywna" if k == aktywna else ""}">{t}</a>' for k, h, t in zakl)
     return (f'<div class="belka"><div class="marka">{ikona_radiacja("ikona flicker")}'
-            f'<div><h1>WCZESNE OSTRZEŻENIE</h1><div class="sub">TERMINAL OBRONY CYWILNEJ · WARSZAWA · MODEL WW-3000</div></div></div>'
+            f'<div><h1>WCZESNE OSTRZEŻENIE</h1><div class="sub">TERMINAL OBRONY CYWILNEJ · WARSZAWA · MODEL IZ-3000</div></div></div>'
             f'<div class="zegar-sys num">OSTATNI ODCZYT: {e(data_pl(wygenerowano))}</div></div>'
             f'<nav class="zakladki" aria-label="Zakładki">{linki}</nav>')
 
@@ -465,7 +465,7 @@ def zbuduj(w: dict, zrodla: list[dict], slownik) -> None:
         n = w["natezenie"].get(k, 0)
         g = zb["kategorie"].get(k, {}).get("grupy")
         if g is None:
-            g_txt = '<span class="grupy dim">obniża WW</span>' if v["waga"] < 0 else '<span class="grupy dim">tło</span>'
+            g_txt = '<span class="grupy dim">obniża IZ</span>' if v["waga"] < 0 else '<span class="grupy dim">tło</span>'
         else:
             g_txt = f'<span class="grupy{" zb" if g >= 3 else ""}">{g} REDAKCJI / 72 H</span>'
         wiersze_kat.append(
@@ -540,9 +540,9 @@ def zbuduj(w: dict, zrodla: list[dict], slownik) -> None:
 {naglowek("pulpit", w["wygenerowano"])}
 
 <section id="stan" class="siatka {poz}">
-  <div class="panel ww">
-    <div class="tytul" style="width:100%"><h2>Współczynnik wpierdolu</h2><span class="etykieta">aka fuck-o-meter</span></div>
-    {licznik_ww(w["indeks"], slownik.progi)}
+  <div class="panel iz">
+    <div class="tytul" style="width:100%"><h2>Indeks zagrożenia</h2><span class="etykieta">skala 0–100</span></div>
+    {licznik_iz(w["indeks"], slownik.progi)}
     <div class="poziom">{e(prog.get("luzno", prog["nazwa"]))}</div>
     <p class="opis">{e(prog.get("luzno_opis", prog["opis"]))} <span class="dim">Oficjalnie: {e(prog["nazwa"].lower())}. {e(prog["opis"])}</span></p>
   </div>
@@ -551,7 +551,7 @@ def zbuduj(w: dict, zrodla: list[dict], slownik) -> None:
     {zegar_svg}
     <div class="czas num">{zegar_txt}</div>
     <p class="etykieta">do północy · wersja warszawska</p>
-    <p class="dim" style="font-size:.8rem">WW 0 to kwadrans do północy, WW 100 to północ. Przelicznik w <a href="metodyka.html#zegar">metodyce</a>.</p>
+    <p class="dim" style="font-size:.8rem">IZ 0 to kwadrans do północy, IZ 100 to północ. Przelicznik w <a href="metodyka.html#zegar">metodyce</a>.</p>
   </div>
 </section>
 
@@ -562,7 +562,7 @@ def zbuduj(w: dict, zrodla: list[dict], slownik) -> None:
 </section>
 
 <section class="panel wykres">
-  <div class="tytul"><h3>WW w czasie</h3><span class="etykieta">ostatnie {min(90, len(w["historia"]))} dni</span></div>
+  <div class="tytul"><h3>IZ w czasie</h3><span class="etykieta">ostatnie {min(90, len(w["historia"]))} dni</span></div>
   {wykres(w["historia"], slownik.progi)}
   <p class="dim" style="font-size:.8rem">Puste kółka: dni odtworzone z archiwum kanałów przy starcie (niepełne). Kwadrat: dzień z ostrzeżeniem lub alarmem spiętrzenia.</p>
 </section>
@@ -634,7 +634,7 @@ def zbuduj_metodyke(w: dict, zrodla: list[dict], slownik) -> None:
 <section class="panel"><div class="proza">
   <h2>Metodyka w 2 minuty</h2>
   <p>Aplikacja codziennie czyta wiadomości z {len(zrodla)} sprawdzonych źródeł i szuka w nich zdarzeń, które w przeszłości poprzedzały wojnę. Nie zgaduje przyszłości. Liczy, ile wiarygodnych, niezależnych redakcji mówi naraz o tych samych niepokojących rzeczach wobec Polski i krajów bałtyckich.</p>
-  <p>Wynik to <b>współczynnik wpierdolu (WW)</b> od 0 do 100. Im więcej różnych sygnałów naraz i im lepsze źródła, tym wyżej.</p>
+  <p>Wynik to <b>indeks zagrożenia (IZ)</b> od 0 do 100. Im więcej różnych sygnałów naraz i im lepsze źródła, tym wyżej.</p>
 </div></section>
 
 <section class="panel" id="telefon"><div class="proza">
@@ -643,7 +643,7 @@ def zbuduj_metodyke(w: dict, zrodla: list[dict], slownik) -> None:
   <p><b>Ikona na iPhonie.</b> Otwórz adres w Safari, stuknij „Udostępnij” (kwadrat ze strzałką) i wybierz „Do ekranu początkowego”.</p>
   <p><b>Maile.</b> Na listę dopisuje osoba, która przysłała Ci link. Mail przychodzi tylko w tych sytuacjach:</p>
   <ul>
-    <li><b>Raport tygodniowy</b> w poniedziałek ok. 7:00: poziom WW, co się działo w tygodniu. Przy okazji potwierdza, że system działa.</li>
+    <li><b>Raport tygodniowy</b> w poniedziałek ok. 7:00: poziom IZ, co się działo w tygodniu. Przy okazji potwierdza, że system działa.</li>
     <li><b>Ostrzeżenie</b> albo <b>Alarm</b>: kilka kategorii sygnałów naraz z wielu niezależnych redakcji (opis w punkcie 3).</li>
     <li><b>Sygnał krytyczny</b>: jedno bardzo konkretne zdarzenie, np. ewakuacja ambasad albo mobilizacja, potwierdzone przez min. 2 wiarygodne redakcje. Mail od razu.</li>
     <li><b>Alarm trendu</b>: powolne narastanie zagrożenia przez kilka tygodni.</li>
@@ -658,14 +658,14 @@ def zbuduj_metodyke(w: dict, zrodla: list[dict], slownik) -> None:
     <li><b>Szukamy sygnałów.</b> Każdą wiadomość sprawdzamy słownikiem {len(kat)} kategorii, np. „koncentracja wojsk przy granicy”, „ewakuacja dyplomatów”, „mobilizacja”. Słownik ma ok. {sum(len(v["wzorce"]) for v in kat.values())} wzorców w 3 językach.</li>
     <li><b>Ważymy.</b> Wiadomość liczy się mocniej, gdy pochodzi z lepszego źródła (ocena A–E) i dotyczy Polski, Bałtów, krajów nordyckich, Białorusi albo Kaliningradu. Wiadomość tylko o froncie w Ukrainie liczy się w 1/4.</li>
     <li><b>Nie dajemy się zakrzyczeć.</b> To samo wydarzenie opisane 20 razy liczy się jak jedno. Każda kategoria ma sufit: 4 mocne wiadomości to ok. 63% jej skali, więcej niewiele dodaje.</li>
-    <li><b>Sumujemy.</b> WW to ważona suma kategorii. Wiadomości o rozejmie i rozmowach pokojowych obniżają wynik o maksymalnie 30%.</li>
+    <li><b>Sumujemy.</b> IZ to ważona suma kategorii. Wiadomości o rozejmie i rozmowach pokojowych obniżają wynik o maksymalnie 30%.</li>
   </ol>
   <div class="tab-prosta"><table><thead><tr><th>Kategoria</th><th>Waga</th><th>Liczy się do alarmu</th></tr></thead><tbody>{wagi}</tbody></table></div>
 </div></section>
 
 <section class="panel" id="poziomy"><div class="proza">
-  <h3>2. Poziomy WW</h3>
-  <div class="tab-prosta"><table><thead><tr><th>WW</th><th>Na luzie</th><th>Oficjalnie</th><th>Co to znaczy</th></tr></thead><tbody>{progi}</tbody></table></div>
+  <h3>2. Poziomy IZ</h3>
+  <div class="tab-prosta"><table><thead><tr><th>IZ</th><th>Na luzie</th><th>Oficjalnie</th><th>Co to znaczy</th></tr></thead><tbody>{progi}</tbody></table></div>
   <p class="dim">Progi są tymczasowe. Tło 2025–2026 (drony, sabotaż, wojna w Ukrainie) jest stale podwyższone, więc skalibrujemy je po 30 dniach działania, 2 grudnia 2026.</p>
 </div></section>
 
@@ -675,7 +675,7 @@ def zbuduj_metodyke(w: dict, zrodla: list[dict], slownik) -> None:
   <ul>
     <li><b>Spiętrzenie sygnałów.</b> Kategoria „świeci”, gdy pisze o niej min. 3 niezależne redakcje (ocena A–C) w 72 h, wobec Polski lub Bałtów. Redakcje jednego właściciela liczą się jako jedna. 1 kategoria: Uwaga (bez maila). 2 kategorie: Ostrzeżenie (mail). 3 kategorie, w tym ewakuacja, ostrzeżenia wywiadu, mobilizacja albo zamknięcia nieba: Alarm (mail pilny).</li>
     <li><b>Sygnał krytyczny.</b> Pojedyncze, bardzo konkretne zdarzenie, które samo jest powodem do alarmu, opisane przez min. 2 niezależne redakcje z oceną A lub B w 24 h. Mail od razu. Lista:<ul>{kryt}</ul></li>
-    <li><b>Alarm trendu.</b> Łapie powolne narastanie, jak jesienią 2021. Codziennie sumujemy, o ile WW przekracza swoją normę z 30 dni sprzed tygodnia (metoda CUSUM). Mail, gdy suma z 14 dni przekroczy próg, a średnia z tygodnia jest min. 8 pkt nad normą. Działa po 21 dniach historii.</li>
+    <li><b>Alarm trendu.</b> Łapie powolne narastanie, jak jesienią 2021. Codziennie sumujemy, o ile IZ przekracza swoją normę z 30 dni sprzed tygodnia (metoda CUSUM). Mail, gdy suma z 14 dni przekroczy próg, a średnia z tygodnia jest min. 8 pkt nad normą. Działa po 21 dniach historii.</li>
     <li><b>Nagły skok kategorii.</b> Kategoria nagle 2 razy mocniejsza niż zwykle. Tylko wzmianka na pulpicie i w raporcie tygodniowym, bez osobnego maila.</li>
   </ul>
   <p>Ten sam sygnał krytyczny nie wraca w mailu przez 72 h, a alarm trendu przypomina się najwyżej raz w tygodniu.</p>
@@ -683,14 +683,14 @@ def zbuduj_metodyke(w: dict, zrodla: list[dict], slownik) -> None:
 
 <section class="panel" id="zegar"><div class="proza">
   <h3>4. Zegar zagłady</h3>
-  <p>To żart z poważnym przelicznikiem: WW 0 to 15 minut do północy, WW 100 to północ. Każdy punkt WW zabiera 9 sekund. Dziś WW {w["indeks"]:.0f}, czyli {sekundy_do_polnocy(w["indeks"]) // 60} min {sekundy_do_polnocy(w["indeks"]) % 60} s. Prawdziwy Zegar Zagłady prowadzi Bulletin of the Atomic Scientists i liczy go inaczej.</p>
+  <p>To żart z poważnym przelicznikiem: IZ 0 to 15 minut do północy, IZ 100 to północ. Każdy punkt IZ zabiera 9 sekund. Dziś IZ {w["indeks"]:.0f}, czyli {sekundy_do_polnocy(w["indeks"]) // 60} min {sekundy_do_polnocy(w["indeks"]) % 60} s. Prawdziwy Zegar Zagłady prowadzi Bulletin of the Atomic Scientists i liczy go inaczej.</p>
 </div></section>
 
 <section class="panel" id="zrodla"><div class="proza">
   <h3>5. Skąd dane i jak oceniamy źródła</h3>
   <ul>
     <li><b>Rejestr źródeł:</b> {len(zrodla)} pozycji, {n_akt} aktywnych, języki: {e(", ".join(jezyki))}. Każde źródło ma ocenę według skali wywiadu NATO: A zawsze wiarygodne, B zwykle, C dość, D zwykle niewiarygodne, E niewiarygodne, F nie da się ocenić.</li>
-    <li><b>Nowe źródło</b> przechodzi 30 dni próby: jest czytane i widoczne, ale nie liczy się do WW. Po próbie automat awansuje je albo blokuje według dwóch liczb: krzykliwości (ponad 15% sensacyjnych tytułów to blokada) i potwierdzalności (mniej niż 30% alarmów potwierdzonych przez inne redakcje to blokada).</li>
+    <li><b>Nowe źródło</b> przechodzi 30 dni próby: jest czytane i widoczne, ale nie liczy się do IZ. Po próbie automat awansuje je albo blokuje według dwóch liczb: krzykliwości (ponad 15% sensacyjnych tytułów to blokada) i potwierdzalności (mniej niż 30% alarmów potwierdzonych przez inne redakcje to blokada).</li>
     <li><b>Martwe kanały</b> automat sprawdza w każdy poniedziałek, szuka nowego adresu w tej samej redakcji, a bez zastępstwa po 30 dniach blokuje.</li>
     <li><b>Kreml na podsłuchu.</b> Rosyjskie źródła państwowe (kremlin.ru, MSZ, TASS) czytamy tylko jako sygnał retoryki i budowania pretekstu. Nigdy nie potwierdzają faktów. RT i Sputnik są zablokowane.</li>
     <li><b>Ocen A–E automat nie zmienia sam.</b> To decyzja człowieka.</li>
@@ -700,7 +700,7 @@ def zbuduj_metodyke(w: dict, zrodla: list[dict], slownik) -> None:
 <section class="panel" id="aktualizacja"><div class="proza">
   <h3>6. Jak często się aktualizuje</h3>
   <ul>
-    <li><b>Co godzinę</b>: pobranie wiadomości, tłumaczenie, przeliczenie WW, kontrola alarmów. Gdy GitHub opuści przebieg, zapasowy uruchamia się po 30 minutach.</li>
+    <li><b>Co godzinę</b>: pobranie wiadomości, tłumaczenie, przeliczenie IZ, kontrola alarmów. Gdy GitHub opuści przebieg, zapasowy uruchamia się po 30 minutach.</li>
     <li><b>W poniedziałek ok. 7:00</b>: raport tygodniowy mailem.</li>
     <li><b>W poniedziałek rano</b>: przegląd źródeł (martwe kanały, koniec prób) i sprawdzenie domen linków w VirusTotal (punkt 7).</li>
     <li><b>Strona</b>: obraz z ostatniego przeliczenia, godzina w prawym górnym rogu.</li>
@@ -971,7 +971,7 @@ def sekcje_v2(w: dict, repo: str) -> str:
 <section id="jakosc" class="panel">
   <div class="tytul"><h3>Kontrola jakości</h3><span class="etykieta">czy aplikacja się myli i jak bardzo</span></div>
   <div class="kafle">{kafle}</div>
-  <div><div class="etykieta" style="margin:10px 0 6px">Zdjęte przez kontrolę strony i intencji, 72 h (nie podnoszą WW)</div>
+  <div><div class="etykieta" style="margin:10px 0 6px">Zdjęte przez kontrolę strony i intencji, 72 h (nie podnoszą IZ)</div>
   <p class="dim" style="font-size:.8rem">Głównie wiadomości, w których działa Polska, Bałtowie, kraje nordyckie albo NATO: wysyłają wojsko, ćwiczą, szkolą się. To reakcja obronna, nie wskaźnik ataku przeciwnika. Tu trafiają też wpisy, które model uznał za niezwiązane z zagrożeniem (z pewnością co najmniej 70%). Pod każdym powód.</p>
   <ul class="lista">{lista_wl}</ul></div>
 </section>
