@@ -1,0 +1,1167 @@
+{
+ "wygenerowano": "2026-12-26T10:28+00:00",
+ "dzien": "2026-12-26",
+ "indeks": 14.6,
+ "natezenie": {
+  "wojska_granica": 0.086,
+  "gotowosc": 0.037,
+  "ewakuacja": 0.0,
+  "ostrzezenia_sojusznikow": 0.084,
+  "pretekst": 0.506,
+  "retoryka": 0.23,
+  "hybryda": 0.982,
+  "cyber": 0.619,
+  "granica_migracja": 0.0,
+  "przestrzen_transport": 0.044,
+  "cwiczenia": 0.0,
+  "deeskalacja": 0.987
+ },
+ "sila": {
+  "wojska_granica": 0.36,
+  "gotowosc": 0.15,
+  "ewakuacja": 0.0,
+  "ostrzezenia_sojusznikow": 0.35,
+  "pretekst": 2.82,
+  "retoryka": 1.04,
+  "hybryda": 16.03,
+  "cyber": 3.86,
+  "granica_migracja": 0.0,
+  "przestrzen_transport": 0.18,
+  "cwiczenia": 0.0,
+  "deeskalacja": 17.25
+ },
+ "wpisow_24h": 139,
+ "prog": {
+  "od": 0,
+  "nazwa": "Spokojnie",
+  "kolor": "zielony",
+  "opis": "Tło informacyjne bez wyraźnych sygnałów wobec Polski i Bałtów.",
+  "luzno": "Pij kawę",
+  "luzno_opis": "Świat jak zwykle wariuje, ale nie celuje w nas."
+ },
+ "trend": {
+  "wczoraj": 15.8,
+  "sr_7": 16.2,
+  "sr_30": 17.9,
+  "dni_historii": 67
+ },
+ "zbieznosc": {
+  "poziom": 2,
+  "nazwa": "Ostrzeżenie",
+  "kategorie": {
+   "wojska_granica": {
+    "grupy": 0,
+    "przyklady": []
+   },
+   "gotowosc": {
+    "grupy": 0,
+    "przyklady": []
+   },
+   "ewakuacja": {
+    "grupy": 0,
+    "przyklady": []
+   },
+   "ostrzezenia_sojusznikow": {
+    "grupy": 2,
+    "przyklady": [
+     {
+      "tytul": "Norweski urząd ds. komunikacji podnosi poziom gotowości: – Obserwujemy poważny rozwój sytuacji",
+      "link": "https://www.aftenposten.no/norge/i/Oy3JQb/nasjonal-kommunikasjonsmyndighet-hever-beredskapsnivaaet-vi-ser-en-alvorlig-utvikling?utm_medium=rss",
+      "wydawca": "Aftenposten (Norwegia)"
+     },
+     {
+      "tytul": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
+      "link": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
+      "wydawca": "LRT English (Litwa)"
+     }
+    ]
+   },
+   "pretekst": {
+    "grupy": 4,
+    "przyklady": [
+     {
+      "tytul": "Russia to respond if Lithuania interferes with transit to Kaliningrad Region — diplomat",
+      "link": "https://tass.com/politics/2240701",
+      "wydawca": "TASS (EN)"
+     },
+     {
+      "tytul": "Rosyjskie uderzenia na Ukrainę blisko Polski. Czego chce Moskwa?",
+      "link": "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/rosyjskie-uderzenia-na-ukraine-blisko-polski-czego-chce-moskwa",
+      "wydawca": "Defence24"
+     },
+     {
+      "tytul": "Kaja Kallas o rosyjskiej rakiecie w Finlandii: kolejna nieodpowiedzialna prowokacja Moskwy",
+      "link": "https://rus.err.ee/1610233714/kaja-kallas-o-rossijskoj-rakete-v-finljandii-ewe-odna-bezotvetstvennaja-provokacija-moskvy",
+      "wydawca": "ERR (Estonia, po rosyjsku)"
+     },
+     {
+      "tytul": "Po zestrzeleniu rakiety i naruszeniu przestrzeni powietrznej: „Bałtyk stał się hotspotem”",
+      "link": "https://www.svt.se/nyheter/utrikes/efter-robotnedskjutning-och-flygkrankning-ostersjon-har-blivit-en-hotspot",
+      "wydawca": "SVT Nyheter Utrikes (Szwecja)"
+     }
+    ]
+   },
+   "retoryka": {
+    "grupy": 1,
+    "przyklady": [
+     {
+      "tytul": "Russia can block Baltic Sea to certain NATO countries — parliamentarian",
+      "link": "https://tass.com/politics/2240683",
+      "wydawca": "TASS (EN)"
+     }
+    ]
+   },
+   "hybryda": {
+    "grupy": 28,
+    "przyklady": [
+     {
+      "tytul": "Rutte Urges Stronger Support for Ukraine, Warns Against Falling Into Putin’s ‘Trap’",
+      "link": "https://www.kyivpost.com/post/93751",
+      "wydawca": "Kyiv Post"
+     },
+     {
+      "tytul": "Finlandia przechwyciła domniemanego drona w fińskiej przestrzeni powietrznej",
+      "link": "https://www.aftenposten.no/verden/i/53nlaW/finland-har-avskaaret-antatt-drone-i-finsk-luftrom?utm_medium=rss",
+      "wydawca": "Aftenposten (Norwegia)"
+     },
+     {
+      "tytul": "Finlandia zestrzeliła drona nad Ostrobotnią",
+      "link": "https://www.sverigesradio.se/artikel/9370892",
+      "wydawca": "Sveriges Radio Ekot (Szwecja)"
+     },
+     {
+      "tytul": "Fiński myśliwiec zestrzelił dron, który wleciał w przestrzeń powietrzną kraju",
+      "link": "https://www.err.ee/1610232787/soome-havitaja-tulistas-alla-riigi-ohuruumi-sisenenud-drooni",
+      "wydawca": "ERR (Estonia, po estońsku)"
+     }
+    ]
+   },
+   "przestrzen_transport": {
+    "grupy": 0,
+    "przyklady": []
+   }
+  },
+  "zbiezne": [
+   "pretekst",
+   "hybryda"
+  ]
+ },
+ "analogia": [
+  {
+   "kategoria": "wojska_granica",
+   "kiedy": "XI 2021",
+   "co": "Zdjęcia satelitarne i dokument wywiadu USA: ok. 175 tys. żołnierzy przy granicy Ukrainy (Washington Post, 3.12.2021).",
+   "odpowiednik": "Rosja lub Białoruś gromadzi albo przerzuca własne wojska, sprzęt lub rakiety w pobliże Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": true,
+   "grup": 19,
+   "odrzucone": 16,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcDhXcF9yRW04cU56VUtSQlBYbUZkTDBiVm5kbFdvbmxOUTdHVE5uUHQxaGFDNUYxRHViNDROMW1VRTVrWXBQaXNPSkdFV3A4TGVlc3VMeWdYQ3pVekZKcnU1blVMYlFUTnZDai1kbFZZbHRub01ES3JoTDJWOExRYXRJX2tvWjJ5X3FHNlhHOW05aEROckgtS2tMOU8xNlp1dG1CVktGc2J6cGJOZnowME1Kdk1XelpRYzFnSXZHVjE3LUhB?oc=5",
+     "wydawca": "WFIW",
+     "powod": "Nagłówek mówi o rosyjskich wojskach rozmieszczonych w Kaliningradzie (tuż przy Polsce i Litwie) – to konkretne działanie Rosji i przerzut własnych sił w pobliże Polski/Bałtów. Słabsze, bo ICBM w silos"
+    },
+    {
+     "tytul": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQnlfS2NkT2xvTnExRFozZGtaMXJzVUw2RWFfdVJqcmlSQ2Y0N21YYWN5bEhrakdIZFpCbml0MEhPanpQZHJxMmxJNkdRbHMyUng1bU4yNm9ybmJmZmU5NWs0WU9nUnhmYmVwVDJINHFoOHRqQW5LLXFSNUJxbUgtNUQ4bnFHdw?oc=5",
+     "wydawca": "AOL.co.uk",
+     "powod": "Rosja przerzuca własne siły (żołnierze w Kaliningradzie, ICBM) w pobliże Polski i Litwy; to konkretne zdarzenie, choć element ICBM jest bardziej sygnałem nuklearnym niż gromadzeniem wojsk."
+    }
+   ]
+  },
+  {
+   "kategoria": "ostrzezenia_sojusznikow",
+   "kiedy": "XI–XII 2021",
+   "co": "USA i Wielka Brytania publicznie ostrzegają, że Rosja może zaatakować; odtajniają wywiad.",
+   "odpowiednik": "Rząd, wywiad albo dowództwo USA, Wielkiej Brytanii, NATO lub państwa regionu publicznie ostrzega, że Rosja lub Białoruś może zaatakować Polskę, Bałtów lub kraje nordyckie, albo ujawnia wywiad o takich planach. Rosyjskie oskarżenia, że to Polska lub NATO szykuje atak, NIE są odpowiednikiem (to pretekst).",
+   "trafienie": true,
+   "grup": 9,
+   "odrzucone": 33,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Poland builds anti-tank defenses near Kaliningrad as NATO officials warn of a possible Russian attack",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQk0yYkNvLWsyMTdhd1JjeWYzTHIzVjdHZF9JdUF1NVdIZEFWbmZFLU9mNG56NGtCMjFKTzF3VzFfZmotZmRtZF9jNWhSYmNwRXloMnBqbGl3RlIzVXp1b3o4ekxoQWpDNFBCTnBHSkVxTkRpWFdnejdJTE1ISWlqMmFrUXQ?oc=5",
+     "wydawca": "International Business Times",
+     "powod": "Urzędnicy NATO ostrzegają przed możliwym rosyjskim atakiem, a Polska buduje umocnienia przy Kaliningradzie. Dotyczy Polski i jest to konkretne ostrzeżenie strony zachodniej."
+    },
+    {
+     "tytul": "European officials fear Russia could attack NATO within weeks. Putin calls the warnings ‘nonsense,’ while NATO says it sees no signs of an impending attack.",
+     "link": "https://meduza.io/en/feature/2026/12/21/european-officials-fear-russia-could-attack-nato-within-weeks-putin-calls-the-warnings-nonsense-while-nato-says-it-sees-no-signs-of-an-impending-attack",
+     "wydawca": "Meduza (niezależne rosyjskie)",
+     "powod": "Europejscy urzędnicy publicznie obawiają się rosyjskiego ataku na NATO w ciągu tygodni. Mimo że NATO mówi o braku oznak ataku, a Putin zaprzecza, samo ostrzeżenie jest. Brakuje jednak wskazania Polski"
+    }
+   ]
+  },
+  {
+   "kategoria": "retoryka",
+   "kiedy": "17.12.2021",
+   "co": "Rosja publikuje projekty traktatów z NATO i USA: żądanie gwarancji bezpieczeństwa i wycofania NATO.",
+   "odpowiednik": "Rosja stawia NATO, Polsce lub Bałtom formalne żądania albo ultimatum dotyczące bezpieczeństwa (wycofanie wojsk, gwarancje, strefy wpływów).",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 58,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "cyber",
+   "kiedy": "14.01.2022",
+   "co": "Atak na ukraińskie strony rządowe i złośliwe oprogramowanie WhisperGate.",
+   "odpowiednik": "Poważny cyberatak na instytucje państwowe lub infrastrukturę Polski, Bałtów albo krajów nordyckich, przypisywany Rosji lub Białorusi.",
+   "trafienie": true,
+   "grup": 13,
+   "odrzucone": 84,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Operator sieci elektroenergetycznej w Polsce padł ofiarą cyberataku, trzeba było wyłączyć stronę",
+     "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/lenkijos-elektros-tinklu-operatorius-patyre-kibernetine-ataka-teko-isjungti-svetaine-57-2834360?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+     "wydawca": "15min.lt (Litwa)",
+     "powod": "Cyberatak na PSE, operatora krajowej sieci energetycznej w Polsce, to infrastruktura krytyczna. W nagłówku i leadzie brak jednak przypisania Rosji lub Białorusi, więc pewność jest umiarkowana."
+    },
+    {
+     "tytul": "Cyberattack on Poland's Orlen ‘almost certainly’ Russian retaliation for sanctions",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX3dCLTlodHBuOUZvSkJHQzJxVGVwUUp1ZElhaWdDTkhCRDVUNVRSN1JEWFozaGtKNFFlbFBUU2tGWExuZ1U3cDQtRmNPdWQwRFN2Mzc0YnYydzI3dm1CNXk3ZDU5XzE3V1pieXdSdV9RSjV5LXJnNWprWFZQZzBQQWtlSFM3Y040SGpvUUp4aGN3MHpyYldKNFdTelhERWly?oc=5",
+     "wydawca": "TVP World",
+     "powod": "Cyberatak na Orlen, polskiego koncernu państwowego i infrastrukturę energetyczną, przypisywany Rosji jako odwet za sankcje."
+    }
+   ]
+  },
+  {
+   "kategoria": "pretekst",
+   "kiedy": "14.01.2022",
+   "co": "USA ostrzegają, że Rosja przygotowuje operację pod fałszywą flagą jako pretekst.",
+   "odpowiednik": "Zachodnie służby lub rządy ostrzegają, że Rosja szykuje prowokację pod fałszywą flagą wobec Polski, Bałtów lub krajów nordyckich, albo Rosja oskarża te państwa o przygotowanie ataku i buduje w ten sposób pretekst.",
+   "trafienie": true,
+   "grup": 10,
+   "odrzucone": 36,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "West seeks to open second front in Kaliningrad — Belarusian president",
+     "link": "https://tass.com/world/2236681",
+     "wydawca": "TASS (EN)",
+     "powod": "Łukaszenka oskarża Zachód o chęć otwarcia drugiego frontu w Kaliningradzie i nazywa oskarżenia pod adresem Rosji pretekstem – rosyjska strona buduje narrację o agresji Zachodu. Jest to jednak wypowied"
+    },
+    {
+     "tytul": "K. Budrys: wykryto próby rosyjskiego wywiadu zorganizowania prowokacji z Kaliningradu",
+     "link": "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/16/news/k-budrys-fiksuojami-rusijos-zvalgybos-bandymai-rengti-provokacijas-is-kaliningrado-45393786",
+     "wydawca": "Lrytas.lt (Litwa)",
+     "powod": "Litewski minister (rząd regionu) ujawnia, że rosyjski wywiad próbował zorganizować prowokacje z Kaliningradu wobec sąsiadów jako pretekst – zgodne z ostrzeżeniem o fałszywej fladze."
+    }
+   ]
+  },
+  {
+   "kategoria": "gotowosc",
+   "kiedy": "I 2022",
+   "co": "Doniesienia o zapasach krwi i szpitalach polowych przy granicy.",
+   "odpowiednik": "Rosja lub Białoruś gromadzi zapasy krwi, rozwija szpitale polowe, mobilizuje rezerwistów albo podnosi gotowość bojową w pobliżu Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": true,
+   "grup": 2,
+   "odrzucone": 12,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Białoruś ćwiczy „pospolite ruszenie” 150 km od Polski. Jest nagranie cywilów z bronią",
+     "link": "https://defence24.pl/polityka-obronna/bialorus-cwiczy-pospolite-ruszenie-150-km-od-polski-jest-nagranie-cywilow-z-bronia",
+     "wydawca": "Defence24",
+     "powod": "Białoruś (na polecenie Łukaszenki) sprawdza gotowość bojową „pospolitego ruszenia” ok. 150 km od Polski, co jest konkretnym zdarzeniem podnoszącym gotowość w pobliżu Polski."
+    },
+    {
+     "tytul": "Rozkaz Łukaszenki dotarł do granicy z Litwą",
+     "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/lukasenkos-nurodymas-pasieke-lietuvos-pasieni-57-2817132?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+     "wydawca": "15min.lt (Litwa)",
+     "powod": "Rozkaz Łukaszenki o sprawdzeniu gotowości bojowej oddziałów ochotniczych dotarł do rejonów przy granicy z Litwą."
+    }
+   ]
+  },
+  {
+   "kategoria": "ewakuacja",
+   "kiedy": "23.01 i 11.02.2022",
+   "co": "USA ewakuują rodziny dyplomatów z Kijowa, potem wzywają obywateli do wyjazdu.",
+   "odpowiednik": "Państwa zachodnie ewakuują dyplomatów lub wzywają obywateli do opuszczenia Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 6,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "cwiczenia",
+   "kiedy": "10–20.02.2022",
+   "co": "Ćwiczenia Union Resolve na Białorusi; wojska rosyjskie nie wracają po ich końcu.",
+   "odpowiednik": "Duże ćwiczenia wojsk Rosji lub Białorusi blisko Polski, Bałtów lub krajów nordyckich, zwłaszcza gdy wojska nie wracają po ich końcu. Ćwiczenia NATO, Polski albo państw europejskich NIE są odpowiednikiem.",
+   "trafienie": false,
+   "grup": 1,
+   "odrzucone": 12,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Niepokojące ćwiczenia Rosji u granic Polski",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYld2b2NTdm1QeWk2Qm9MeWhka25UcHVOT0hoRVVSajQ2S19yVEhIUC1ITjhldGgwcHBsZkVpWF9BUGtkT0RxNnRsbFNlNlF0c2dubWFzcWJSb0xHZ01rUDdNamZaLU1YY1VVWEFqejgyUmdJbk1YdndJNVlkczNvQnRSaHNJbkdNNUM0WjRLcmVJdzQ5MmlsTGNiZlFFVUEwOUxCTmdqSFhhNWc1VWVDbTdvdFAxMTRLNDRaX3k2SktNREtzVURWTzFkLTZWbUoxM0pz?oc=5",
+     "wydawca": "Portal i.pl",
+     "powod": "Nagłówek mówi o ćwiczeniach Rosji u granic Polski, więc działa właściwa strona i właściwy cel. Brak szczegółów o skali i o tym, czy wojska pozostają po zakończeniu, obniża pewność."
+    }
+   ]
+  },
+  {
+   "kategoria": "przestrzen_transport",
+   "kiedy": "II 2022",
+   "co": "Ubezpieczyciele i linie lotnicze wycofują się z ukraińskiego nieba; 24.02 zamknięcie przestrzeni.",
+   "odpowiednik": "Ubezpieczyciele lub linie lotnicze wycofują się z lotów nad Polską, Bałtami lub krajami nordyckimi z powodu zagrożenia wojskowego, albo przestrzeń zostaje zamknięta.",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 8,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "hybryda",
+   "kiedy": "II 2022",
+   "co": "Incydenty i ostrzał w Donbasie przedstawiane przez Rosję jako ataki Ukrainy.",
+   "odpowiednik": "Incydenty, sabotaż, drony lub prowokacje na terytorium Polski, Bałtów lub krajów nordyckich, przypisywane Rosji lub Białorusi albo przedstawiane przez Rosję jako agresja tych państw.",
+   "trafienie": true,
+   "grup": 85,
+   "odrzucone": 177,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Europe to bolster air defences after Finland downs suspected Russian missile, reports new airspace violation",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmpxbUlXMlItaVNhYTlJOXJXNHBtM3BkSHE4ZWNBdHdFNTZ0dlpyRzZya0pHMTA0SUNnZklOdkplNGxjc25Ua3l1Y19CY1plMjhCdkg2eUlRbEQ5UnprQloyQnoyelhqU3ZJamlJNk1zcWVDdUdKWkNUcll1UlZhallxRTMyNmdWdFpSN01sWnptTGRFTWtOMWRzNDVxeTVTQ1ExYjJULUZkVlBCbUQ4aVpR?oc=5",
+     "wydawca": "Philenews",
+     "powod": "Finlandia zestrzeliła podejrzewaną rosyjską rakietę i zgłosiła kolejne naruszenie przestrzeni powietrznej. To konkretne incydenty na terytorium kraju nordyckiego przypisywane Rosji."
+    },
+    {
+     "tytul": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+     "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+     "wydawca": "The Guardian Ukraine",
+     "powod": "Odnosi się do konkretnego zdarzenia: podejrzewany rosyjski pocisk zestrzelony nad Finlandią. Nagłówek skupia się na reakcji NATO, ale incydent na terytorium kraju nordyckiego jest wskazany jednoznaczn"
+    }
+   ]
+  }
+ ],
+ "skoki": [],
+ "trend_alarm": {
+  "stan": "norma",
+  "opis": "średnia z 7 dni -3 pkt wobec normy 18 z poprzednich 30 dni; suma nadwyżek 0 przy progu 24.",
+  "norma": 18.5,
+  "sigma": 6.0,
+  "suma": 0.0,
+  "prog": 23.8,
+  "nadwyzka_7d": -3.0
+ },
+ "najwazniejsze": [
+  {
+   "tytul": "Finlandia podejrzewa naruszenie przestrzeni powietrznej w pobliżu Porvoo przez rosyjski samolot wojskowy",
+   "link": "https://www.err.ee/1610233807/soome-kahtlustab-porvoo-lahistel-ohuruumi-rikkumist-vene-sojalennuki-poolt",
+   "lead": "Według informacji fińskiego ministerstwa obrony podejrzewa się, że samolot sił zbrojnych Rosji w piątek wieczorem naruszył fińską przestrzeń powietrzną w pobliżu Porvoo, nad Zatoką Fińską.",
+   "jezyk": "et",
+   "oryginal": "Soome kahtlustab Porvoo lähistel õhuruumi rikkumist Vene sõjalennuki poolt",
+   "data": "2026-12-25T20:38+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 6.12,
+   "zrodla": [
+    [
+     "Berlingske (Dania)",
+     "https://www.berlingske.dk/internationalt/russisk-militaerfly-mistaenkt-for-at-kraenke-finsk-luftrum?referrer=RSS"
+    ],
+    [
+     "ERR (Estonia, po estońsku)",
+     "https://www.err.ee/1610233807/soome-kahtlustab-porvoo-lahistel-ohuruumi-rikkumist-vene-sojalennuki-poolt"
+    ],
+    [
+     "ERR (Estonia, po rosyjsku)",
+     "https://rus.err.ee/1610233975/finljandija-podozrevaet-voennyj-samolet-rf-v-narushenii-vozdushnogo-prostranstva"
+    ],
+    [
+     "LRT (Litwa, po litewsku)",
+     "https://www.lrt.lt/naujienos/pasaulyje/6/3155166/penktadieni-rusijos-karinis-orlaivis-itariamas-pazeides-suomijos-oro-erdve"
+    ],
+    [
+     "LSM (Łotwa, po łotewsku)",
+     "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-somija-tur-aizdomas-krievijas-militaro-lidmasinu-par-gaisa-telpas-parkapumu.a677618/?utm_source=rss&utm_campaign=rss&utm_medium=links"
+    ],
+    [
+     "TVNET (Łotwa)",
+     "https://www.tvnet.lv/8607473/somija-tur-aizdomas-krievijas-militaro-lidmasinu-par-gaisa-telpas-parkapumu"
+    ]
+   ],
+   "grup": 5
+  },
+  {
+   "tytul": "Po zestrzeleniu rakiety i naruszeniu przestrzeni powietrznej: „Bałtyk stał się hotspotem”",
+   "link": "https://www.svt.se/nyheter/utrikes/efter-robotnedskjutning-och-flygkrankning-ostersjon-har-blivit-en-hotspot",
+   "lead": "Niezależna dziennikarka Liselott Lindström mówi, że wiele osób w Finlandii interpretuje incydent z pociskiem manewrującym jako rosyjską prowokację, mającą na celu sprawdzenie NATO.",
+   "jezyk": "sv",
+   "oryginal": "Efter robotnedskjutning och flygkränkning: ”Östersjön har blivit en hotspot”",
+   "data": "2026-12-26T09:53+00:00",
+   "kategorie": [
+    "hybryda",
+    "pretekst"
+   ],
+   "ocena": 4.25,
+   "zrodla": [
+    [
+     "SVT Nyheter Utrikes (Szwecja)",
+     "https://www.svt.se/nyheter/utrikes/efter-robotnedskjutning-och-flygkrankning-ostersjon-har-blivit-en-hotspot"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
+   "link": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+   "lead": "Russian military plane seen over Gulf of Finland, Helsinki says, hours after reporting object it downed earlier was probably Russian missile. What we know on day 1,767 Finland said it detected a new suspected airspace violation by a Russian military plane on Friday , hours after declaring that an ob",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-26T03:14+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 3.4,
+   "zrodla": [
+    [
+     "Kyiv Post",
+     "https://www.kyivpost.com/post/93989"
+    ],
+    [
+     "Philenews",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmpxbUlXMlItaVNhYTlJOXJXNHBtM3BkSHE4ZWNBdHdFNTZ0dlpyRzZya0pHMTA0SUNnZklOdkplNGxjc25Ua3l1Y19CY1plMjhCdkg2eUlRbEQ5UnprQloyQnoyelhqU3ZJamlJNk1zcWVDdUdKWkNUcll1UlZhallxRTMyNmdWdFpSN01sWnptTGRFTWtOMWRzNDVxeTVTQ1ExYjJULUZkVlBCbUQ4aVpR?oc=5"
+    ],
+    [
+     "The Guardian Ukraine",
+     "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation"
+    ]
+   ],
+   "grup": 3
+  },
+  {
+   "tytul": "Kaja Kallas o rosyjskiej rakiecie w Finlandii: kolejna nieodpowiedzialna prowokacja Moskwy",
+   "link": "https://rus.err.ee/1610233714/kaja-kallas-o-rossijskoj-rakete-v-finljandii-ewe-odna-bezotvetstvennaja-provokacija-moskvy",
+   "lead": "Wysoka przedstawicielka UE ds. zagranicznych i polityki bezpieczeństwa Kaja Kallas wyraziła solidarność z Finlandią po naruszeniu jej przestrzeni powietrznej 23 grudnia. Jak donoszono, obiekt, który naruszył przestrzeń pow",
+   "jezyk": "ru",
+   "oryginal": "Кая Каллас о российской ракете в Финляндии: еще одна безответственная провокация Москвы",
+   "data": "2026-12-25T14:35+00:00",
+   "kategorie": [
+    "pretekst"
+   ],
+   "ocena": 3.06,
+   "zrodla": [
+    [
+     "ERR (Estonia, po rosyjsku)",
+     "https://rus.err.ee/1610233714/kaja-kallas-o-rossijskoj-rakete-v-finljandii-ewe-odna-bezotvetstvennaja-provokacija-moskvy"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Finland says downed object was probably a Russian cruise missile",
+   "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+   "lead": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-25T22:54+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 3.0,
+   "zrodla": [
+    [
+     "Financial Times Europe",
+     "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+    ],
+    [
+     "Kyiv Post",
+     "https://www.kyivpost.com/post/93947"
+    ]
+   ],
+   "grup": 2
+  },
+  {
+   "tytul": "Rosyjskie uderzenia na Ukrainę blisko Polski. Czego chce Moskwa?",
+   "link": "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/rosyjskie-uderzenia-na-ukraine-blisko-polski-czego-chce-moskwa",
+   "lead": "We wrześniu 2026 roku rosyjski dron uszkodził lokomotywę pociągu z Kijowa do Warszawy zaledwie dwa kilometry od polskiej granicy. W ocenie ppłk. rez. Macieja Korowaja jednym z celów rosyjskich prowokacji może być skłonienie NATO do reakcji, która dałaby Moskwie pretekst do szantażu nuklearnego – pis",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-25T12:00+00:00",
+   "kategorie": [
+    "pretekst"
+   ],
+   "ocena": 2.86,
+   "zrodla": [
+    [
+     "Defence24",
+     "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/rosyjskie-uderzenia-na-ukraine-blisko-polski-czego-chce-moskwa"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Prezydent Finlandii: obiekt zestrzelony nad Finlandią był najprawdopodobniej rosyjskim pociskiem manewrującym H-101",
+   "link": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-somijas-prezidents-virs-somijas-notriektais-objekts-visticamak-bija-krievijas-sparnota-rakete-h-101.a677594/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "lead": "Obiekt latający, który w środę zestrzelono nad Finlandią, najprawdopodobniej był rosyjskim pociskiem manewrującym H-101, a znajdowały się w nim materiały wybuchowe – poinformował w piątek prezydent Finlandii Aleksander Stubb. Podkreślił również, że „nie ma powodu”",
+   "jezyk": "lv",
+   "oryginal": "Somijas prezidents: Virs Somijas notriektais objekts, visticamāk, bija Krievijas spārnotā raķete H-101",
+   "data": "2026-12-25T12:19+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 2.04,
+   "zrodla": [
+    [
+     "LSM (Łotwa, po łotewsku)",
+     "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-somijas-prezidents-virs-somijas-notriektais-objekts-visticamak-bija-krievijas-sparnota-rakete-h-101.a677594/?utm_source=rss&utm_campaign=rss&utm_medium=links"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Wigilijny atak hakerski na parafie. Zagrożone dane o sakramentach i intencjach mszalnych",
+   "link": "https://www.rp.pl/spoleczenstwo/art45682921-wigilijny-atak-hakerski-na-parafie-zagrozone-dane-o-sakramentach-i-intencjach-mszalnych",
+   "lead": "Kilkadziesiąt stron internetowych polskich parafii zostało zaatakowanych w Wigilię – poinformował portal Niebezpiecznik. Sprawcy twierdzą, że przejęli dane wiernych, duchownych i bazy systemu eParafia. Za odblokowanie wszystkich witryn domagają się okupu w wysokości 0,5 bitcoina.",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-25T15:13+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 2.01,
+   "zrodla": [
+    [
+     "Rzeczpospolita",
+     "https://www.rp.pl/spoleczenstwo/art45682921-wigilijny-atak-hakerski-na-parafie-zagrozone-dane-o-sakramentach-i-intencjach-mszalnych"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Zagrożenie sabotażem rośnie: Europa podejmuje działania",
+   "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/europa-griebiasi-veiksmu-kaip-apsisaugoti-nuo-netiketu-gresmiu-57-2836350?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "lead": "NATO i Unia Europejska (UE) pilnie wzmacniają europejską infrastrukturę energetyczną, ponieważ rośnie zagrożenie rosyjskim sabotażem i cyberatakami – informuje dziennik „The Wall Street Journal”.",
+   "jezyk": "lt",
+   "oryginal": "Sabotažo grėsmė vis auga: Europa imasi veiksmų",
+   "data": "2026-12-25T13:47+00:00",
+   "kategorie": [
+    "cyber",
+    "hybryda"
+   ],
+   "ocena": 1.73,
+   "zrodla": [
+    [
+     "15min.lt (Litwa)",
+     "https://www.15min.lt/naujiena/aktualu/pasaulis/europa-griebiasi-veiksmu-kaip-apsisaugoti-nuo-netiketu-gresmiu-57-2836350?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Wigilijny atak hakerski na polskie parafie. Sprawca żąda okupu",
+   "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wigilijny-atak-hakerski-na-polskie-parafie-sprawca-zada-okupu",
+   "lead": "W Wigilię doszło do cyberataku na strony polskich parafii. Sprawca zażądał okupu, twierdząc, że zaszyfrował dane będące w ich bazach.",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2026-12-25T11:32+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.7,
+   "zrodla": [
+    [
+     "CyberDefence24",
+     "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wigilijny-atak-hakerski-na-polskie-parafie-sprawca-zada-okupu"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Daniel Alling: Incydent z rakietą w Finlandii – sprawa delikatna",
+   "link": "https://www.sverigesradio.se/artikel/9371556",
+   "lead": "Po naruszeniu przestrzeni powietrznej Finlandii przez rakietę NATO ma wzmocnić obronę powietrzną wzdłuż swojej wschodniej granicy, według sekretarza generalnego Marka Rutte. Prezydent Finlandii Alexander Stubb na razie ocenia naruszenie jako…",
+   "jezyk": "sv",
+   "oryginal": "Daniel Alling: Robotincidenten i Finland – en känslig fråga",
+   "data": "2026-12-25T16:10+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.7,
+   "zrodla": [
+    [
+     "Sveriges Radio Ekot (Szwecja)",
+     "https://www.sverigesradio.se/artikel/9371556"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Nastroje w Finlandii: niewielu wierzy, że naruszenie przestrzeni powietrznej było pomyłką",
+   "link": "https://www.svt.se/nyheter/utrikes/kanslan-i-finland-fa-som-tror-att-luftrumskrankning-var-ett-misstag",
+   "lead": "W pierwszy dzień świąt prezydent Finlandii Alexander Stubb potwierdził, że najprawdopodobniej nad Ostrobotnią Północną zestrzelono rosyjski pocisk manewrujący. Nastroje w Finlandii są takie, że nie był to wypadek, opisuje fr",
+   "jezyk": "sv",
+   "oryginal": "Känslan i Finland: Få som tror att luftrumskränkning var ett misstag",
+   "data": "2026-12-25T20:17+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.7,
+   "zrodla": [
+    [
+     "SVT Nyheter Utrikes (Szwecja)",
+     "https://www.svt.se/nyheter/utrikes/kanslan-i-finland-fa-som-tror-att-luftrumskrankning-var-ett-misstag"
+    ]
+   ],
+   "grup": 1
+  }
+ ],
+ "wlasne": [
+  {
+   "tytul": "Incydent w Wilnie: zatrzymany przez policję kierowca podpalił fotel samochodu, grozi podpaleniem auta",
+   "link": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/sostineje-policijos-sustabdytas-vairuotojas-padege-automobilio-sedyne-grasino-padegti-masina-59-2836566?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "wydawca": "15min.lt (Litwa)",
+   "data": "2026-12-26T07:49+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Zwykły incydent kryminalno-policyjny w Wilnie (kierowca podpalił fotel). Brak związku z Rosją, sabotażem czy zagrożeniem wojskowym; fałszywe trafienie reguły.",
+   "grup": 1
+  },
+  {
+   "tytul": "Kierowca bez prawa jazdy w centrum Wilna podpalił swój samochód na oczach funkcjonariuszy – trafił do izby zatrzymań",
+   "link": "https://www.lrytas.lt/lietuvosdiena/kriminalai/2026/12/26/news/beteisis-vairuotojas-vilniaus-centre-pareigunu-akivaizdoje-padege-savo-automobili-atsidure-arestineje-45543347",
+   "wydawca": "Lrytas.lt (Litwa)",
+   "data": "2026-12-26T07:48+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Zwykły incydent kryminalny: kierowca bez prawa jazdy podpalił własny samochód. Brak wskazań na działanie przeciwnika; fałszywe trafienie reguły „hybryda”.",
+   "grup": 1
+  },
+  {
+   "tytul": "Przywódcy krajów nordyckich i bałtyckich wyrażają solidarność z Finlandią po naruszeniu przestrzeni powietrznej w środę",
+   "link": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma",
+   "wydawca": "TVNET (Łotwa)",
+   "data": "2026-12-25T11:30+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Nagłówek opisuje deklaracje solidarności przywódców nordyckich i bałtyckich, czyli reakcję strony własnej na incydent. Sama solidarność nie jest sygnałem zagrożenia ze strony przeciwnika; sygnał hybry",
+   "grup": 1
+  },
+  {
+   "tytul": "Lithuanian MPs call Trump envoy's ultimatum over deal with Russia blackmail",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069411/",
+   "wydawca": "Ukrainska Pravda EN",
+   "data": "2026-12-25T11:25+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Ultimatum dotyczy wysłannika USA (Kushner), a litewscy posłowie je krytykują. To nie jest ultimatum Kremla, więc kategoria 'retoryka' nie pasuje. Sprawa dotyczy dyplomacji w obrębie sojuszników, nie z",
+   "grup": 1
+  },
+  {
+   "tytul": "Air forces of four NATO countries gearing up for ‘deep strike’ against Russia — expert",
+   "link": "https://tass.com/world/2241001",
+   "wydawca": "TASS (EN)",
+   "data": "2026-12-25T07:47+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Tekst TASS (rosyjska agencja państwowa) cytuje eksperta o rzekomym przygotowaniu przez lotnictwo czterech państw NATO (Szwecja jako lider) uderzeń w głąb Rosji. To narracja propagandowa o działaniach ",
+   "grup": 1
+  },
+  {
+   "tytul": "Finland believes drone shot down over its territory was Ukrainian — newspaper",
+   "link": "https://tass.com/world/2240529",
+   "wydawca": "TASS (EN)",
+   "data": "2026-12-24T11:03+00:00",
+   "zdjete": [
+    "hybryda"
+   ],
+   "zdjete_nazwy": [
+    "sabotaż, drony, naruszenia przestrzeni"
+   ],
+   "powod": "Dron nad Finlandią według źródła był prawdopodobnie ukraiński, więc to nie jest rosyjski sygnał ataku; sprawa w początkowej fazie wyjaśniania, źródło to TASS.",
+   "grup": 1
+  },
+  {
+   "tytul": "Kilku polityków krytykuje maczanie chleba w garnku: „Rozmiękły chleb”",
+   "link": "https://www.svt.se/nyheter/inrikes/flera-politiker-kritiserar-dopp-i-grytan-uppblott-brod",
+   "wydawca": "SVT Nyheter Inrikes (Szwecja)",
+   "data": "2026-12-24T05:26+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Szwedzka polityka wewnętrzna i świąteczny żart o jedzeniu; „czerwone linie” dotyczą sporów partyjnych, a nie retoryki Kremla. Brak sygnału zagrożenia.",
+   "grup": 1
+  },
+  {
+   "tytul": "Wielkie osobowości, wielkie emocje, wielkie tematy. Jak minął rok 2026 w łotewskich teatrach?",
+   "link": "https://www.lsm.lv/raksts/kultura/teatris-un-deja/23.12.2026-lielas-personibas-lielas-emocijas-lielas-temas-ka-2026-gads-aizvadits-latvijas-teatros.a677497/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "wydawca": "LSM (Łotwa, po łotewsku)",
+   "data": "2026-12-23T17:31+00:00",
+   "zdjete": [
+    "pretekst"
+   ],
+   "zdjete_nazwy": [
+    "budowanie pretekstu i oskarżenia"
+   ],
+   "powod": "Podsumowanie roku w łotewskich teatrach; kategoria 'pretekst' to fałszywe dopasowanie słownikowe, brak związku z zagrożeniem.",
+   "grup": 1
+  }
+ ],
+ "intencja": {
+  "ocenione": 205,
+  "po_stronie": {
+   "przeciwnik": 103,
+   "wlasna": 38,
+   "neutralna": 48,
+   "sojusznicza": 16
+  },
+  "przyklady_wlasne": [
+   "Polska i dziewięć państw łączą siły przeciw Rosji. Jest wspólne stanowisko",
+   "Poland lifts air security alert following Russian attacks on Ukraine",
+   "Poland has mobilized its military air force in response to Russia's attack on Ukraine",
+   "SGB wspólnie z polskimi kolegami zatrzymała podpalaczy budynku stowarzyszenia Tavi draugi",
+   "Poland foils Russian-ordered arson plot in Gdansk"
+  ]
+ },
+ "historia": [
+  {
+   "dzien": "2026-10-19",
+   "indeks": 4.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-20",
+   "indeks": 1.7,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-21",
+   "indeks": 3.2,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-22",
+   "indeks": 0.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-23",
+   "indeks": 2.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-25",
+   "indeks": 0.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-26",
+   "indeks": 3.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-27",
+   "indeks": 0.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-28",
+   "indeks": 6.1,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-29",
+   "indeks": 7.1,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-30",
+   "indeks": 3.4,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-31",
+   "indeks": 6.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-11-01",
+   "indeks": 1.8,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-11-02",
+   "indeks": 24.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-03",
+   "indeks": 29.6,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-04",
+   "indeks": 15.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-05",
+   "indeks": 14.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-06",
+   "indeks": 18.7,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-07",
+   "indeks": 7.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-08",
+   "indeks": 4.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-09",
+   "indeks": 15.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-10",
+   "indeks": 17.7,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-11",
+   "indeks": 14.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-12",
+   "indeks": 13.6,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-13",
+   "indeks": 11.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-14",
+   "indeks": 7.6,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-15",
+   "indeks": 13.0,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-16",
+   "indeks": 18.4,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-17",
+   "indeks": 16.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-18",
+   "indeks": 20.8,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-19",
+   "indeks": 22.6,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-20",
+   "indeks": 26.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-21",
+   "indeks": 15.9,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-22",
+   "indeks": 17.0,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-23",
+   "indeks": 26.9,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-24",
+   "indeks": 14.1,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-25",
+   "indeks": 11.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-26",
+   "indeks": 22.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-27",
+   "indeks": 21.5,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-28",
+   "indeks": 7.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-29",
+   "indeks": 9.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-30",
+   "indeks": 19.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-01",
+   "indeks": 23.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-02",
+   "indeks": 33.2,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-03",
+   "indeks": 14.8,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-04",
+   "indeks": 19.1,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-05",
+   "indeks": 9.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-06",
+   "indeks": 11.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-07",
+   "indeks": 17.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-08",
+   "indeks": 15.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-09",
+   "indeks": 19.4,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-10",
+   "indeks": 20.0,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-11",
+   "indeks": 21.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-12",
+   "indeks": 13.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-13",
+   "indeks": 9.7,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-14",
+   "indeks": 20.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-15",
+   "indeks": 18.4,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-16",
+   "indeks": 26.1,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-17",
+   "indeks": 24.2,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-18",
+   "indeks": 22.3,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-19",
+   "indeks": 19.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-20",
+   "indeks": 12.4,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-21",
+   "indeks": 19.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-22",
+   "indeks": 20.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-23",
+   "indeks": 17.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-24",
+   "indeks": 9.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-25",
+   "indeks": 15.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-26",
+   "indeks": 14.6,
+   "alarm": 2,
+   "rek": false
+  }
+ ],
+ "skrot": [
+  "Poziom: spokojnie, indeks zagrożenia 15/100. Wobec tygodnia: bez zmian (-2); wobec miesiąca: spadek -3.",
+  "Najsilniejsze sygnały: sabotaż, drony, naruszenia przestrzeni (98% skali); budowanie pretekstu i oskarżenia (51% skali); cyberataki na państwo i infrastrukturę (62% skali).",
+  "Spiętrzenie zbieżnych komunikatów: ostrzeżenie. Co najmniej 3 niezależne redakcje w 72 h w kategoriach: budowanie pretekstu i oskarżenia, sabotaż, drony, naruszenia przestrzeni.",
+  "Sygnały deeskalacji obecne (99% skali), obniżają indeks.",
+  "Analogia do zimy 2021/22: 6 z 10 zdarzeń, które poprzedziły atak Rosji na Ukrainę 24.02.2022, ma dziś odpowiednik w wiadomościach o Polsce, Bałtach i krajach nordyckich (każde opisały co najmniej 2 niezależne redakcje w 30 dniach)."
+ ]
+}
