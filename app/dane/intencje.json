@@ -1,0 +1,3896 @@
+{
+"0a5a3263bf678734": {
+"ts": "2026-12-19T19:43+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Wspólne oświadczenie Polski i dziewięciu państw europejskich w Tallinnie o przeciwdziałaniu rosyjskim zagrożeniom hybrydowym. To działanie obronne i koordynacyjne strony własnej i sojuszników, a nie n",
+"tytul": "Polska i dziewięć państw łączą siły przeciw Rosji. Jest wspólne stanowisko"
+},
+"c5601b013a012c5a": {
+"ts": "2026-12-19T21:44+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Polska oskarża Rosję o zlecanie aktów wandalizmu (graffiti) na pomnikach – działanie hybrydowe/dywersyjne niskiej intensywności, nie atak zbrojny. Etykieta krytyczna „Atak zbrojny na terytorium NATO” ",
+"tytul": "Poland Says Russia Directed Graffiti Attacks on Monuments"
+},
+"b4d55cdbc49aac59": {
+"ts": "2026-12-20T03:42+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda",
+"pretekst"
+],
+"pewnosc": 0.6,
+"powod": "Polska oskarża Rosję o kierowanie aktami wandalizmu (graffiti) na pomnikach wojennych – operacja hybrydowa/dywersyjna niskiego szczebla. Kategoria „pretekst” pasuje tylko częściowo: to oskarżenie stro",
+"tytul": "Poland Accuses Russia of Directing Graffiti Attacks on War Memorials"
+},
+"255d0b424d6a4db2": {
+"ts": "2026-12-20T03:42+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Ta sama sprawa co poz. 0 (doniesienie powtórzone): zarzut finansowania przez Rosję aktów wandalizmu na pomnikach – działanie hybrydowe. Flaga „atak zbrojny na terytorium NATO” nietrafna.",
+"tytul": "Poland Accuses Russia of Funding Graffiti Attacks on War Memorials"
+},
+"6de945bd0d292df6": {
+"ts": "2026-12-20T03:42+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"przestrzen_transport"
+],
+"pewnosc": 0.55,
+"powod": "Polska odwołała alarm lotniczy po rosyjskich atakach na Ukrainę – to środek obronny strony własnej, a atak dotyczył Ukrainy, nie terytorium NATO. Kategoria przestrzeń/transport pasuje tylko słabo (ogr",
+"tytul": "Poland lifts air security alert following Russian attacks on Ukraine"
+},
+"2b91176a76228d8d": {
+"ts": "2026-12-20T03:42+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"cyber"
+],
+"pewnosc": 0.8,
+"powod": "Cyberatak na Orlen przypisywany Rosji jako odwet za sankcje – realny sygnał zagrożenia dla infrastruktury krytycznej. „Retoryka” nie pasuje: to ocena atrybucji, nie ultimatum Kremla.",
+"tytul": "Cyberattack on Poland's Orlen ‘almost certainly’ Russian retaliation for sanctions"
+},
+"b8ec81959ba03666": {
+"ts": "2026-12-20T03:42+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Polska poderwała lotnictwo w reakcji na rosyjski atak na Ukrainę – standardowa postawa obronna strony własnej, nie wskaźnik ataku przeciwnika. „Retoryka” nietrafna, a flaga „atak zbrojny na terytorium",
+"tytul": "Poland has mobilized its military air force in response to Russia's attack on Ukraine"
+},
+"83855413c22129df": {
+"ts": "2026-12-20T05:43+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"pretekst",
+"retoryka"
+],
+"pewnosc": 0.85,
+"powod": "Gierasimow publicznie oskarża NATO o przygotowania do ataku i zdolność zgromadzenia 800 tys. żołnierzy przy granicach Rosji. To budowanie narracji i pretekstu przez rosyjskie dowództwo, czyli sygnał r",
+"tytul": "Rosja oskarża NATO o przygotowania do ataku. Generał Putina zabrał głos"
+},
+"22066fa0d105b961": {
+"ts": "2026-12-20T07:44+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Nagłówek opisuje rosyjską dywersję i sabotaż w Polsce z użyciem jednorazowych agentów. Ujawnia to polski minister koordynator służb (strona własna), ale sygnał zagrożenia pochodzi od przeciwnika, więc",
+"tytul": "Rosja wykorzystuje \"jednorazowych agentów\". Siemoniak ujawnia skalę dywersji w Polsce"
+},
+"e93dbd60064749f1": {
+"ts": "2026-12-20T12:00+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Minister strony własnej opisuje rosyjskie sabotaże w Polsce z użyciem „jednorazowych agentów”. To działanie przeciwnika, a kategoria hybryda pasuje. Nagłówek jest relacją o działaniach Rosji, nie nowy",
+"tytul": "Russia using 'disposable agents' to carry out sabotage in Poland: Minister"
+},
+"0f707db5cffbbff7": {
+"ts": "2026-12-20T12:00+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Sondaż opinii publicznej o ocenie reakcji NATO na rosyjskie naruszenia przestrzeni powietrznej. Nie jest to nowy incydent ani działanie przeciwnika. Wspomniane naruszenia to tło, więc hybryda nie opis",
+"tytul": "NATO reaguje zbyt słabo na rosyjskie rakiety i drony? Sondaż: Tak uważa 58,5 proc. badanych"
+},
+"79a2385c456c2d9a": {
+"ts": "2026-12-20T14:00+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Polski minister opisuje rosyjskie wykorzystywanie jednorazowych agentów do sabotażu w Polsce. To relacja o działaniach przeciwnika, a nie o ich przygotowaniu przez stronę własną. Źródłem jest wypowied",
+"tytul": "Russia using 'disposable agents' to carry out sabotage in Poland: Minister"
+},
+"705f1a20862454b6": {
+"ts": "2026-12-20T14:00+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Ta sama wypowiedź polskiego ministra, przekazana przez czarnogórski portal vijesti.me (kontekst: Baric). Opisuje rosyjski sabotaż przy użyciu tanich, jednorazowych agentów. Jest to wtórna relacja tej ",
+"tytul": "Polish minister on Baric: Russia uses cheap disposable agents for sabotage"
+},
+"baa7652a7d34fa2d": {
+"ts": "2026-12-20T16:41+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rosyjskie służby werbują jednorazowych agentów do sabotażu w Polsce (wg ministra); to działanie hybrydowe przeciwnika. Źródło to wypowiedź polskiego ministra przekazana przez media, więc sygnał jest p",
+"tytul": "Russia recruits 'disposable agents' for sabotage operations in Poland, minister says"
+},
+"e8a41a6784056056": {
+"ts": "2026-12-20T18:41+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Polski minister mówi o wykorzystywaniu przez Rosję 'jednorazowych agentów' do sabotażu w Polsce. Opisuje to działania przeciwnika w ramach wojny hybrydowej, więc kategoria 'hybryda' pasuje. Źródłem je",
+"tytul": "Russia using 'disposable agents' to carry out sabotage in Poland: Minister"
+},
+"56f369a7fc0305bd": {
+"ts": "2026-12-21T00:11+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Artykuł łotewskich mediów publicznych analizuje grupę sabotażową 'Black Russian', która według ekspertów jest prawdopodobnie przykrywką (front), co wskazuje na możliwe powiązania z rosyjskimi służbami",
+"tytul": "'Black Russian' sabotage group is probably a front, experts suggest / Article"
+},
+"534b37687250663c": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Podpalenie organizacji pomagającej Ukrainie na Łotwie, według VDD zlecone przez GRU – sabotaż hybrydowy.",
+"tytul": "Attack on Ukraine aid organisation in Latvia – State Security Service reveals suspected Russian intelligence involvement"
+},
+"dff4abb14e1c08a9": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Ta sama sprawa: podpalenie na zlecenie GRU, zatrzymani obywatele Włoch i Polski. Sygnał sabotażu, choć zatrzymania to działanie służb łotewskich.",
+"tytul": "Za podpalenie budynku stowarzyszenia pomagającego Ukrainie na zlecenie GRU zatrzymano obywateli Włoch i Polski"
+},
+"500463242a2fa5aa": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Nieletni Ukrainiec planujący dywersję. Brak wskazania na rosyjskie zlecenie w nagłówku, więc nie wiadomo, czy to sygnał przeciwnika.",
+"tytul": "Nieletni Ukrainiec zatrzymany przez polską policję. Planował dywersję i terroryzm"
+},
+"35c4765b191a3e77": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Nagłówek opisuje zatrzymanie podpalaczy przez SGB i polskie służby (działanie kontrwywiadowcze). Pośrednio dotyczy sabotażu zleconego przez GRU.",
+"tytul": "SGB wspólnie z polskimi kolegami zatrzymała podpalaczy budynku stowarzyszenia Tavi draugi"
+},
+"ea11e99a77cc602f": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Polskie służby udaremniły podpalenie zlecone przez Rosję. Działanie strony własnej, ale potwierdza rosyjski plan sabotażu.",
+"tytul": "Poland foils Russian-ordered arson plot in Gdansk"
+},
+"1c4ba7954f834199": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Zatrzymanie podejrzanych o podpalenie magazynu pomocy dla Ukrainy. Nagłówek nie wskazuje zleceniodawcy, ale kontekst sprawy to wskazuje.",
+"tytul": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland"
+},
+"865cf3329f79f4af": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Podejrzenie zlecenia przez rosyjskie służby. Podpalenie w ramach kampanii sabotażowej, a zatrzymania to reakcja służb.",
+"tytul": "W Polsce i na Łotwie zatrzymano podpalaczy budynku stowarzyszenia „Tavi draugi”; podejrzenia o zlecenie rosyjskich służb"
+},
+"e59ed79e3350f673": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rzekomy sabotaż wspierany przez Rosję wymierzony w magazyn pomocy dla Ukrainy. Udaremniony przez polskie służby.",
+"tytul": "Poland busts alleged Russia-backed sabotage plot targeting Ukraine aid warehouse"
+},
+"87ef828a1dc272e7": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Zlecenia z GRU przekazywane przez pośrednika z Włoch polskiej grupie. Plan sabotażu udaremniony przez ABW.",
+"tytul": "Siemoniak: ABW zapobiegło podpaleniu magazynu w Gdańsku"
+},
+"194baedc0dbd980a": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Sondaż opinii publicznej o reakcji NATO na naruszenia przestrzeni powietrznej. Sam nie jest sygnałem działania przeciwnika.",
+"tytul": "NATO za słabo reaguje na rosyjskie naruszenia przestrzeni powietrznej? Jednoznaczny sondaż"
+},
+"bbdd54e5d7550549": {
+"ts": "2026-12-21T09:45+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Komentarz polskiego generała w wywiadzie o rosyjskiej broni jądrowej. To nie jest wypowiedź Kremla ani ultimatum, więc nie jest to sygnał retoryki przeciwnika.",
+"tytul": "Gen. Roman Polko: Rosyjskie rakiety nuklearne typu Sarmat są wycelowane w Amerykanów"
+},
+"3af71a81510b68ee": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rosyjskie zlecenie podpalenia i sieć sabotażowa wymierzona w pomoc dla Ukrainy; Polska tylko udaremniła (działanie własnych służb), ale sygnałem zagrożenia jest rosyjska operacja sabotażowa.",
+"tytul": "Poland foils Russian-ordered arson plot, uncovers sabotage network targeting aid to Ukraine"
+},
+"1ce2fccc7cd3a818": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "neutralna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.97,
+"powod": "Komentarz o estońskim systemie opieki zdrowotnej, brak związku z zagrożeniem wojskowym; 'retoryka' to fałszywe dopasowanie.",
+"tytul": "Eero Merilind: Two possible paths for Estonia's healthcare system"
+},
+"5f5b3c0e0317c0e9": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Zatrzymany 17-latek podejrzany o szpiegostwo i przygotowywanie dywersji i terroryzmu w Polsce (operacja 'Proxy Break'); sygnał działań hybrydowych, choć powiązanie ze służbami rosyjskimi wynika z kont",
+"tytul": "Dywersja i szpiegostwo w Polsce. Zatrzymany 17-latek z Ukrainy"
+},
+"2c423ce107b54ab1": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.88,
+"powod": "Rosyjskie zlecenie podpalenia w Gdańsku, udaremnione przez ABW; zagrożenie pochodzi od rosyjskich służb, a ABW działa obronnie.",
+"tytul": "Poland Foils Russian-Ordered Arson Plot in Gdansk"
+},
+"bc40c6911e359cb7": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Sabotaż powiązany z Rosją wymierzony w dostawy wojskowe dla Ukrainy; udaremniony przez Polskę.",
+"tytul": "Poland Foils Russian-Linked Sabotage Plot Targeting Military Supplies for Ukraine - Oj"
+},
+"8650adbc325b9f69": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.82,
+"powod": "Rzekomy rosyjski spisek sabotażowy przeciw zaopatrzeniu armii ukraińskiej; udaremniony.",
+"tytul": "Poland foils alleged Russian sabotage plot targeting supplies for Ukrainian army"
+},
+"4c6a48c258750319": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Czterech zatrzymanych w Polsce za sabotaż zlecony przez Rosję.",
+"tytul": "Four suspected of Russia-ordered sabotage detained in Poland — RMF24"
+},
+"a3f3dfb46f57dbc1": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Podpalenie magazynu pomocy dla Ukrainy w Gdańsku zlecone przez GRU, udaremnione przez ABW.",
+"tytul": "Poland’s security agency foils Russian GRU arson plot against Ukrainian aid warehouse in Gdańsk"
+},
+"8b2b611cfe0ee559": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Dywersja na zlecenie GRU (magazyn opon dla armii ukraińskiej) udaremniona; 4 osoby zatrzymane.",
+"tytul": "Polska udaremniła akt dywersji na zlecenie rosyjskiego wywiadu wojskowego, zatrzymano 4 osoby"
+},
+"e1f8a6499a2a4086": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.88,
+"powod": "Planowane rosyjskie podpalenie w Polsce, dwóch zatrzymanych podejrzanych także o podpalenie na Łotwie; wzorzec kampanii sabotażowej.",
+"tytul": "Poland says it has foiled planned Russian arson attack on Ukrainian supply store"
+},
+"756e1391cd54bf2e": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Udaremniony rosyjski zamach podpalenia; sabotaż hybrydowy. Reguła 'Atak zbrojny na terytorium NATO' jest nietrafna: podpalenie przez agentów zleconych nie jest atakiem zbrojnym, a atak nie nastąpił.",
+"tytul": "Poland says it has foiled planned Russian arson attack on Ukrainian supply store"
+},
+"233a1f7cd074fd9c": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.82,
+"powod": "Próba podpalenia magazynu opon dla Ukrainy, możliwie zorganizowana przez GRU; udaremniona przez ABW.",
+"tytul": "Polska służba specjalna udaremniła podpalenie magazynu opon dla ukraińskiej armii"
+},
+"ae487e46ce8d4bf8": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Czterech Polaków działało na polecenie GRU i przygotowywało dywersję, płatność w kryptowalucie. To sabotaż hybrydowy, a nie ostrzeżenie wywiadu sojuszników; kategoria 'ostrzezenia_sojusznikow' nie pas",
+"tytul": "Wykonywał polecenie GRU w Polsce: za starannie zaplanowaną operację obiecano zapłatę w kryptowalucie"
+},
+"46ee5e059ffd7d76": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Czterech zatrzymanych, dwóch za podpalenie na zlecenie Rosji.",
+"tytul": "Czterech zatrzymanych w Polsce – mają stać za podpaleniem na zlecenie Rosji"
+},
+"96a5a944a1780a81": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Zlecone przez Rosję podpalenie magazynu w Gdańsku udaremnione przez ABW.",
+"tytul": "Polska udaremniła podpalenie zlecone przez Rosję w Gdańsku"
+},
+"906a70e962481bcd": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.88,
+"powod": "Rosyjskie zlecenie podpalenia w Gdańsku udaremnione; sygnałem zagrożenia jest operacja Rosji, nie działanie Polski.",
+"tytul": "Poland foils Russian-ordered arson plot in Gdansk"
+},
+"9841a2015120bcda": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Zatrzymano czterech mężczyzn oskarżonych o szpiegostwo po udaremnieniu rosyjskiego podpalenia w Gdańsku, powiązanego z podpaleniem w Rydze.",
+"tytul": "Poland detains men who planned to set fire to warehouse storing tyres for Ukrainian forces"
+},
+"2d8b808b40cfa372": {
+"ts": "2026-12-21T11:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Udaremniony spisek sabotażowy rosyjskiego wywiadu wojskowego w Polsce.",
+"tytul": "Poland foils sabotage plot by Russian military intelligence"
+},
+"9df393c86e91f121": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Zatrzymanie podejrzanego przez polskie służby to działanie kontrwywiadowcze strony własnej. Brak przypisania do Rosji w nagłówku, więc to nie jest potwierdzony sygnał zagrożenia przeciwnika.",
+"tytul": "Polska zatrzymała 17-letniego Ukraińca podejrzanego o przygotowywanie dywersji i aktów terroru"
+},
+"70e63d38f9731f9c": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Duplikat pozycji 0: zatrzymanie przez polskie służby, bez wskazania zleceniodawcy. Brak potwierdzonego sygnału ze strony przeciwnika.",
+"tytul": "Poruszenie w Polsce: zatrzymany 17-letni Ukrainiec podejrzany o przygotowywanie dywersji i aktów terroru"
+},
+"926c4f6d96e87b58": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "neutralna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Wyrok sądowy w Danii za podpalenie o charakterze terrorystycznym wobec osoby prywatnej. Brak powiązania z Rosją czy sabotażem wojskowym.",
+"tytul": "23-latek dostaje 14 lat więzienia i zostanie wydalony za terror wobec żydowskiej kobiety"
+},
+"5ba8169a67495128": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Raport IISS o zagrożeniu sabotażem wobec firm zbrojeniowych i szczególnej podatności Polski. Wzmocnienie ochrony to działanie obronne firm, ale sam raport opisuje realne zagrożenie hybrydowe. Sygnał p",
+"tytul": "Firmy zbrojeniowe w Europie zwiększają ochronę. Raport: Polska szczególnie narażona na sabotaż"
+},
+"a6327e6b3cd0050e": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "neutralna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Wyrok sądowy w Danii (duplikat pozycji 2). Brak powiązania z działaniami państwa przeciwnika.",
+"tytul": "23-latek skazany na 14 lat więzienia za podpalenie o charakterze terrorystycznym"
+},
+"a3ef1a87cec6dc88": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Próba podpalenia magazynu dla armii ukraińskiej w Gdańsku na zlecenie rosyjskiego wywiadu wojskowego (GRU) według polskiego ministra. Udaremniona, ale to przykład sabotażu zleconego przez Rosję.",
+"tytul": "W Polsce udaremniono próbę podpalenia magazynu opon dla armii ukraińskiej"
+},
+"726f98c5e1de0e13": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Zatrzymanie nastolatka w sprawie sabotażu (ujęcie 'proxy'). Działanie służb polskich jest obronne, ale sama sprawa dotyczy sabotażu przez zastępców, prawdopodobnie rosyjskich. Źródło mało wiarygodne, ",
+"tytul": "Poland Detains Ukrainian Teenager in ‘Proxy Break’ Sabotage Probe"
+},
+"022dc80711a5e6e9": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Udaremniony rosyjski plan podpalenia magazynu zaopatrującego Ukrainę. Sabotaż ze strony Rosji, wykryty przez Polskę.",
+"tytul": "Poland foils Russian arson plot on warehouse supplying Ukraine"
+},
+"8458cab13fea728c": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Aresztowanie czterech osób podejrzanych o sabotaż na zlecenie Rosji, w tym podpalenie obiektu wspierającego Ukrainę. Zlecona akcja hybrydowa przeciwnika, wykryta przez polskie służby.",
+"tytul": "Polish authorities arrest four for alleged sabotage on behalf of Russia"
+},
+"afcca8c45e20ef4a": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Duplikat pozycji 8: aresztowania za sabotaż na zlecenie Rosji.",
+"tytul": "Polish authorities arrest four for alleged sabotage on behalf of Russia"
+},
+"9e3d616b07453cb0": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Obywatele Polski i Włoch podejrzani o sabotaż na Łotwie. Brak w nagłówku wskazania zleceniodawcy. Możliwy wątek rosyjski, ale niepotwierdzony w treści.",
+"tytul": "Citizens of Poland and Italy are suspected of sabotage in Latvia | Ukrainian News"
+},
+"c68c25a670e4f6e2": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "neutralna",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Wykryto plany sabotażu magazynu opon dla armii ukraińskiej w Polsce. Zleceniodawca nie jest wskazany w nagłówku, ale to ten sam incydent co w pozycjach 5 i 7 (zlecenie rosyjskie).",
+"tytul": "Plans for a sabotage attack on a tire warehouse for the Ukrainian army were uncovered in Poland"
+},
+"3600bcd50e9bc7dc": {
+"ts": "2026-12-21T15:49+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Polska powstrzymała zlecone przez Rosję podpalenie zaopatrzenia dla armii ukraińskiej. Działającym przeciwnikiem jest zleceniodawca (Rosja), a nie polskie służby, mimo że reguły przypisały stronę włas",
+"tytul": "Ambush in Gdansk: Poland Stops Russian-Ordered Arson Targeting Ukraine’s Army Supplies"
+},
+"7a679fea68aad62e": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.97,
+"powod": "Zakłócenia lotów w Islandii spowodowane pogodą (śnieg), bez związku z zagrożeniem wojskowym.",
+"tytul": "Heavy snowfall disrupts air travel in Iceland"
+},
+"532a14de3096caeb": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Komentarz analityczny o ryzyku wojny w regionie bałtyckim; spekulacja, nie konkretny sygnał działania przeciwnika. Brak przypisanych kategorii, wzmianka o Kremlu nie jest ultimatum.",
+"tytul": "Realism about Baltic war risk"
+},
+"ed65d1bbfba7395b": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Polskie służby udaremniły rosyjski plan podpalenia magazynu; sygnał działań hybrydowych przeciwnika, choć sama akcja jest obronna.",
+"tytul": "Poland says it foiled a Russian-ordered arson plot on a Ukrainian army tire warehouse"
+},
+"825827019cc3528f": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"ostrzezenia_sojusznikow"
+],
+"pewnosc": 0.75,
+"powod": "Europejskie ostrzeżenia o możliwym ataku Rosji; Putin odrzuca je jako nonsens, NATO nie widzi oznak ataku. Brak budowania pretekstu przez Rosję, więc 'pretekst' nie pasuje.",
+"tytul": "European officials fear Russia could attack NATO within weeks. Putin calls the warnings ‘nonsense,’ while NATO says it sees no signs of an i"
+},
+"20187a7efe11b2d0": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Zbiorczy przegląd dnia wojny; jedyny istotny wątek to udaremniony rosyjski sabotaż w Polsce.",
+"tytul": "Day 1762 How much territory Vivaldi has recovered. Russians cross to Crimea by ferry after the bridge was hit. Zaluzhny approaches Zelenskiy"
+},
+"a8b52f0e31bc8e2b": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Zatrzymanie na Łotwie w sprawie podpalenia i możliwej koordynacji sabotażu w Gdańsku; służby działają obronnie, wskaźnik sabotażu, ale atrybucja Rosji w nagłówku niepotwierdzona.",
+"tytul": "Zatrzymany w sprawie podpalenia budynku stowarzyszenia „Tavi draugi” Włoch powiązany też z planami w Gdańsku"
+},
+"78040563c72f76b9": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Polska zatrzymała ukraińskiego nastolatka podejrzanego o przygotowywanie sabotażu i ataków; brak wskazania zleceniodawcy, ale wzorzec werbunku przez rosyjskie służby jest możliwy.",
+"tytul": "Poland detains Ukrainian teen suspected of preparing sabotage, terrorist attacks"
+},
+"a180939d7ec72131": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Polska udaremniła rosyjski plan podpalenia magazynu zaopatrującego Ukrainę; działanie przeciwnika to sabotaż, reakcja własna jest obronna.",
+"tytul": "Poland foils Russian arson plot on warehouse supplying Ukraine"
+},
+"1bf234dae3fb95ac": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Polskie służby zatrzymały cztery osoby podejrzane o dywersję na rzecz Rosji; sygnał działań hybrydowych przeciwnika, zatrzymanie jest działaniem obronnym.",
+"tytul": "W Polsce zatrzymano czterech osób podejrzanych o dywersję na rzecz Rosji"
+},
+"ea78aa513c887279": {
+"ts": "2026-12-21T17:52+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Polska ostrzega przed rosyjskim werbunkiem młodzieży do sabotażu; ostrzeżenie strony własnej, ale opisuje realną metodę działań hybrydowych przeciwnika.",
+"tytul": "Poland raises alarm: Russia is recruiting young people for acts of sabotage and destabilization"
+},
+"c367af6d7762242c": {
+"ts": "2026-12-21T19:53+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Udaremniony rosyjski plan sabotażu w Polsce to sygnał hybrydowy przeciwnika; budowa 'muru' to reakcja obronna strony własnej i nie jest wskaźnikiem zagrożenia.",
+"tytul": "Poland Foils Russian Sabotage Plot, Races To Build 'Wall' Against Putin's NATO War Threat"
+},
+"d25fae945e42d8ab": {
+"ts": "2026-12-21T19:53+00:00",
+"strona": "neutralna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Przegląd wydarzeń wojny na Ukrainie: decyzja ministra ws. weteranów i zapowiedź wzmocnienia obrony powietrznej; brak sygnału ataku na NATO, reguła 'krytyczne' trafiła fałszywie.",
+"tytul": "Ukraine war latest: Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation"
+},
+"093657ac4d35bb89": {
+"ts": "2026-12-21T19:53+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"ostrzezenia_sojusznikow"
+],
+"pewnosc": 0.6,
+"powod": "Polskie umocnienia przeciwpancerne to działanie obronne. Ostrzeżenia urzędników NATO o możliwym ataku pasują do kategorii ostrzeżeń sojuszników, ale to ocena, a nie konkretny wskaźnik przygotowań Rosj",
+"tytul": "Poland builds anti-tank defenses near Kaliningrad as NATO officials warn of a possible Russian attack"
+},
+"cd25410acf3725ea": {
+"ts": "2026-12-21T19:53+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Zatrzymanie czterech osób w sprawie rzekomego rosyjskiego podpalenia to sabotaż hybrydowy; zarzut rosyjskiego zlecenia jest jeszcze 'rzekomy'. Działania polskich służb są po stronie własnej.",
+"tytul": "Poland Arrests Four Over Alleged Russian Arson Plot"
+},
+"182d614fed532eb8": {
+"ts": "2026-12-21T19:53+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Dywersanci z Gdańska, według Warszawy działający na zlecenie GRU, planowali podpalić magazyn ze sprzętem dla Ukrainy. Wypowiedź Kallas to reakcja sojusznicza i retoryka, nie sygnał przeciwnika.",
+"tytul": "Kallas o próbie podpalenia magazynu w Polsce: żaden z takich ataków nie pozostanie bez odpowiedzi"
+},
+"b31aacd4557a0b6a": {
+"ts": "2026-12-21T19:53+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rzekomy rosyjski spisek sabotażowy w Polsce, z dwoma podejrzanymi powiązanymi z atakiem na Łotwie, wskazuje na skoordynowaną kampanię hybrydową. Sukces służb jest po stronie własnej.",
+"tytul": "Poland Foils Alleged Russian Sabotage Plot On NATO Soil. Two Suspects Are Also Linked To An Attack In Latvia."
+},
+"5218c70e4c7875c0": {
+"ts": "2026-12-21T21:53+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjski sabotaż wymierzony w Polskę (działanie przeciwnika); zatrzymania przez polskie służby to reakcja strony własnej, ale sam nagłówek opisuje faktyczną aktywność hybrydową Rosji.",
+"tytul": "Poland arrests four over Russian sabotage"
+},
+"c3640beac30050e7": {
+"ts": "2026-12-21T23:54+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Opisany spisek sabotażu przypisywany Rosji na terytorium Polski (NATO); to sygnał działań hybrydowych przeciwnika. Polskie służby udaremniły plan, co jest działaniem obronnym strony własnej, ale sam w",
+"tytul": "Poland Foils Alleged Russian Sabotage Plot on NATO Territory"
+},
+"b9078564cc6b5b12": {
+"ts": "2026-12-22T02:22+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Podejrzani o podpalenie magazynu z pomocą dla Ukrainy, powiązani z Rosją, to klasyczny sabotaż hybrydowy. Działanie przeciwnika jest ofensywne, a polskie służby je udaremniły (zatrzymanie to działanie",
+"tytul": "Poland detains four suspected of Russia-linked arson plots"
+},
+"4a2eaa8481d6ddc6": {
+"ts": "2026-12-22T04:23+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Zatrzymanie czterech osób podejrzanych o podpalenia powiązane z Rosją to działanie polskich służb (strona własna), ale sygnał dotyczy kampanii sabotażowej przeciwnika, więc kategoria hybryda pasuje. P",
+"tytul": "Poland Detains Four Suspected of Russia-Linked Arson Plots: how 7 outlets framed it"
+},
+"62c758aeff2b3255": {
+"ts": "2026-12-22T06:25+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Zwykłe podpalenie samochodu przez mężczyznę w Rudaminie, bez wskazań na związek z Rosją czy sabotażem państwowym; to przestępstwo pospolite, a nie sygnał hybrydowy.",
+"tytul": "W rejonie wileńskim mężczyzna podpalił samochód, płomienie uszkodziły także budynek mieszkalny"
+},
+"3c4615960d159652": {
+"ts": "2026-12-22T06:25+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Polskie służby zatrzymały podejrzanych o podpalenia powiązane z Rosją. Działanie zatrzymujących jest obronne, ale sama sprawa dotyczy rosyjskiej kampanii sabotażowej (hybryda), więc kategoria pasuje j",
+"tytul": "Poland detains four suspected of Russia-linked arson plots"
+},
+"293ce039705ff516": {
+"ts": "2026-12-22T08:53+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Zatrzymany/udaremniony rosyjski plan sabotażu wymierzony w wsparcie dla Ukrainy. Działanie przeciwnika o charakterze ofensywnym (sabotaż), choć udaremnione przez Polskę.",
+"tytul": "Poland Foils Suspected Russian Sabotage Plot Targeting Support for Ukraine"
+},
+"7b7acd5f550a7ee7": {
+"ts": "2026-12-22T08:53+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Łotewska służba VDD ostrzega obywateli przed podróżami do Rosji i na Białoruś z powodu ryzyka wywiadu i werbunku. To działanie administracyjne/prewencyjne strony własnej, nie budowanie pretekstu przez",
+"tytul": "VDD zdecydowanie zaleca, by na przełomie roku nie jeździć do Rosji i na Białoruś"
+},
+"19c8d729eb68553b": {
+"ts": "2026-12-22T08:53+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Duplikat poprzedniej pozycji: zalecenie łotewskiej VDD dla obywateli, by nie jechać do Rosji i na Białoruś. Ostrzeżenie kontrwywiadowcze strony własnej, a nie pretekst przeciwnika.",
+"tytul": "VDD stanowczo zaleca, by w nadchodzące święta noworoczne nie podróżować do Rosji ani Białorusi"
+},
+"454c3099d11c1fa9": {
+"ts": "2026-12-22T08:53+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Wypowiedź przedstawiciela USA (Kushner) o gwarancjach bezpieczeństwa dla Ukrainy i stanowisku Europy. To dyskusja między sojusznikami, a nie ultimatum Kremla.",
+"tytul": "US issues ultimatum to Europe over security guarantees for Ukraine – Politico"
+},
+"db54e40b7eced142": {
+"ts": "2026-12-22T10:55+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Polska (strona własna) ocenia, że Rosja rekrutuje wykwalifikowanych sabotażystów do ataków hybrydowych. Sam sygnał pochodzi od polskich służb, ale dotyczy działań przeciwnika i pasuje do hybrydy. Nie ",
+"tytul": "Poland Sees Russia Hiring Skilled Saboteurs For Hybrid Attacks"
+},
+"f6672cbf667bcd2c": {
+"ts": "2026-12-22T12:57+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.5,
+"powod": "Zatrzymanie dwóch Łotyszy w Niemczech za planowany podpalenie fabryki zbrojeniowej. To działanie organów ścigania strony sojuszniczej. Nagłówek nie wskazuje na zlecenie rosyjskie, więc nie ma podstaw,",
+"tytul": "W Niemczech zatrzymano dwóch obywateli Łotwy za plan podpalenia fabryki uzbrojenia"
+},
+"9b2824e385987034": {
+"ts": "2026-12-22T12:57+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.5,
+"powod": "Duplikat pozycji 0 (inne źródło). Brak potwierdzonego związku z Rosją, zleceniodawca nieznany.",
+"tytul": "W Niemczech zatrzymano dwóch obywateli Łotwy za plan podpalenia fabryki uzbrojenia"
+},
+"de1dff5a12b0be8f": {
+"ts": "2026-12-22T12:57+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Wypowiedź estońskiego ministra, czyli strony własnej, odrzucająca ingerencję Putina w decyzje NATO. To nie jest retoryka ani ultimatum Kremla. Wzmianka o ultimatum dotyczy komentarza do Kushnera, któr",
+"tytul": "Tsahkna: o tym, gdzie znajduje się NATO, decyduje sam NATO, a nie Putin"
+},
+"bb9326adad09114c": {
+"ts": "2026-12-22T12:57+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.92,
+"powod": "Polskie służby ustaliły, że podpalenia na Łotwie i plan w Gdańsku zlecił rosyjski wywiad GRU, a wykonawcami byli płatni kryminaliści. To jasny sygnał sabotażu hybrydowego ze strony przeciwnika.",
+"tytul": "Polscy przestępcy podpalali na zlecenie GRU. Moskwa płaci kryminalistom [Pod progiem wojny]"
+},
+"f42e789132a33c04": {
+"ts": "2026-12-22T12:57+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Stanowisko szefa litewskiej dyplomacji, czyli strony własnej, o kolejności pokoju w Ukrainie i rozmów z Rosją. To nie jest retoryka Kremla, więc kategoria nie pasuje.",
+"tytul": "Lithuanian FM insists Ukraine peace must come before talks on Europe’s ties with Russia"
+},
+"f219ce88ac762d29": {
+"ts": "2026-12-22T15:00+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Komentarz o rosyjskim sabotażu w Serbii z ostrzeżeniem, że Polska może być następna. Opisuje działania hybrydowe Rosji, ale jako ocenę i ostrzeżenie prasowe, bez konkretnego incydentu w Polsce.",
+"tytul": "Russia’s sabotage in Serbia is clear. Poland may be next"
+},
+"4ae27d46d8f0782e": {
+"ts": "2026-12-22T15:00+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.5,
+"powod": "Zatrzymanie dwóch Łotyszy w Niemczech pod zarzutem planowania podpalenia zakładu produkującego części do dronów. Nagłówek ani lead nie wskazują na rosyjskie zlecenie, więc nie ma podstaw, by uznać to ",
+"tytul": "W Niemczech zatrzymano dwóch Łotyszy w związku z podejrzeniem planu podpalenia"
+},
+"a17d4d5b75cfeaf7": {
+"ts": "2026-12-22T15:00+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Ta sama sprawa co w poz. 1, ale lead mówi, że śledczy nie wykluczają rosyjskich zleceniodawców. To możliwy sabotaż hybrydowy wobec przemysłu zbrojeniowego, nie potwierdzony. Kategoria „ostrzezenia_soj",
+"tytul": "Niemcy udaremniły atak na firmę zbrojeniową. Dwóch mężczyzn w areszcie"
+},
+"caa23aff8926044c": {
+"ts": "2026-12-22T15:02+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rosyjskie służby werbują w sieci osoby do sabotażu i wywiadu w Polsce; to działanie hybrydowe przeciwnika. ABW tylko ujawnia mechanizm (obronna reakcja), ale sygnałem zagrożenia jest sama werbunkowa k",
+"tytul": "Rosyjskie służby werbują agentów w Polsce. ABW ujawnia mechanizm"
+},
+"c60ecb8daf8d1218": {
+"ts": "2026-12-22T15:02+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Wypowiedź Tuska (strona własna) opisuje werbunek przestępców do dywersji przez rosyjskie służby. Źródłem sygnału jest działanie przeciwnika, komentarz premiera ma charakter ostrzegawczy.",
+"tytul": "Tusk: rosyjskie służby werbują polskich przestępców do dywersji – kolejny sygnał alarmowy"
+},
+"cce12573470eb7cc": {
+"ts": "2026-12-22T15:02+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.45,
+"powod": "Zatrzymanie dwóch Łotyszy w Niemczech pod zarzutem planowania podpalenia fabryki broni. Brak informacji o zleceniodawcy, więc powiązanie z Rosją jest niepotwierdzone; jeśli śledztwo wykaże zlecenie ro",
+"tytul": "W Niemczech zatrzymano dwóch Łotyszy podejrzanych o zamiar podpalenia fabryki broni"
+},
+"5275e2e4e92ad0b3": {
+"ts": "2026-12-22T17:05+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Podejrzenie planowanego podpalenia fabryki zbrojeniowej w Niemczech, możliwe zlecenie z Rosji; to sygnał sabotażu hybrydowego, choć powiązanie z Rosją jest tylko hipotezą śledczych.",
+"tytul": "Pod podejrzeniem planowania zamachu w Niemczech zatrzymano Łotyszy"
+},
+"29e753ac7719ebe4": {
+"ts": "2026-12-22T17:05+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.6,
+"powod": "Łukaszenka łączy gwarancje bezpieczeństwa dla Rosji z uwzględnieniem Białorusi; to retoryka polityczna bez ultimatum i bez konkretnej groźby.",
+"tytul": "Łukaszenka oświadczył, że gwarancje bezpieczeństwa dla Rosji są niemożliwe bez uwzględnienia Białorusi"
+},
+"4de236d852cdefc7": {
+"ts": "2026-12-22T17:05+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Ta sama sprawa co pozycja 0 (zatrzymani Łotysze, planowane podpalenie fabryki uzbrojenia); możliwy rosyjski zleceniodawca, niepotwierdzony. Duplikat.",
+"tytul": "W Niemczech zatrzymano dwóch obywateli Łotwy za możliwe planowanie aktu terroru"
+},
+"13a5e1f27d166bae": {
+"ts": "2026-12-22T17:05+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Ta sama sprawa; dodaje, że celem była firma produkująca części do dronów dla Ukrainy, co pasuje do wzorca sabotażu wymierzonego w łańcuch dostaw pomocy. Sprawcy to obywatele Łotwy, zleceniodawca nieus",
+"tytul": "German defence company targeted in arson plot makes drone parts for Ukraine"
+},
+"e7d7719f9f7640e9": {
+"ts": "2026-12-22T17:05+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Wypowiedź szefa MSZ Estonii o presji na Rosję to stanowisko strony własnej, a nie retoryka ani ultimatum Kremla.",
+"tytul": "Estonia wskazała, jakiego kroku oczekuje od Moskwy: „Rosja musi to zrozumieć”"
+},
+"b7676f00c99e2434": {
+"ts": "2026-12-22T17:05+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Analiza dziennikarska o rzekomym sabotażu na Bałtyku, który się nie potwierdził (tytuł: „that wasn't”); nie jest sygnałem aktualnego zagrożenia.",
+"tytul": "The Baltic Sea Sabotage That Wasn’t"
+},
+"6611ac52e22574c8": {
+"ts": "2026-12-22T19:05+00:00",
+"strona": "sojusznicza",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Niemcy (sojusznik) aresztowali dwóch Łotyszy podejrzanych o planowanie podpalenia zakładu obronnego. Sam zamiar ataku (koktajle Mołotowa na obiekt przemysłu obronnego) pasuje do sabotażu, ale w nagłów",
+"tytul": "Germany arrests 2 Latvian nationals on suspicion of planning arson attack on defense company"
+},
+"f2c21917acd696b6": {
+"ts": "2026-12-22T20:52+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Premier Polski informuje, że rosyjskie służby po raz pierwszy zwerbowały polskich przestępców do sabotażu. To działanie przeciwnika w sferze hybrydowej, a sama wypowiedź Tuska ma charakter informacyjn",
+"tytul": "Tusk: Russian services hired Polish criminals for sabotage for the first time"
+},
+"e7b4d5644630b6ec": {
+"ts": "2026-12-22T20:52+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Polska udaremniła rzekomy rosyjski plan sabotażu wymierzony w pomoc wojskową dla Ukrainy. Sygnał zagrożenia pochodzi od przeciwnika (sabotaż), a działanie polskich służb ma charakter obronny. Słowo 'r",
+"tytul": "Poland disrupts alleged Russian sabotage plot targeting military aid for Ukraine"
+},
+"703f3b1a18dee53e": {
+"ts": "2026-12-22T22:51+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rosyjskie służby werbują obywateli do szpiegostwa i planowanego podpalenia w Polsce, co jest typowym działaniem hybrydowym (sabotaż). Zatrzymanie przez polskie służby to reakcja obronna, ale sygnałem ",
+"tytul": "Poland Detains Four Citizens Charged With Spying for Russia and Plotting Arson Attack"
+},
+"a11b18d1638ae3c3": {
+"ts": "2026-12-23T00:54+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Artykuł prasowy z analizą/ostrzeżeniem o możliwych rosyjskich dywersjach, w tym wobec Polski. Brak konkretnego działania przeciwnika, to ocena medialna (powołanie się na Telegraph) o potencjalnym celu",
+"tytul": "„The Telegraph”: po wybuchu w Serbii kolejnym celem Rosji może być Polska"
+},
+"7917006ee6b33c83": {
+"ts": "2026-12-23T00:54+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.55,
+"powod": "Zatrzymanie dwóch Łotyszy w Niemczech pod zarzutem planowania podpalenia zakładu produkującego części do dronów. Działanie policji niemieckiej (strona sojusznicza) wobec podejrzanych o terroryzm, bez ",
+"tytul": "W związku z planowanym podpaleniem zakładu zbrojeniowego w Niemczech zatrzymano dwóch Łotyszy"
+},
+"410ad6b1677cb442": {
+"ts": "2026-12-23T07:12+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Niemcy aresztowali dwóch Łotyszy za rzekomy plan podpalenia firmy produkującej części do dronów dla Ukrainy. To wygląda na typowy sabotaż zlecany w Europie, ale w nagłówku brak wskazania sprawcy zlece",
+"tytul": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm"
+},
+"80098b1ae540c3ef": {
+"ts": "2026-12-23T09:41+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Premier Polski wizytuje Straż Graniczną; to działanie strony własnej, a liczba prób przekroczenia granicy jest mniejsza niż w poprzednich latach, więc nie ma tu nowego sygnału zagrożenia hybrydowego.",
+"tytul": "Tusk na granicy z Białorusią o bezpieczeństwie Polski. „Nigdzie nie ma stuprocentowej gwarancji”"
+},
+"43652e8f7b29f40d": {
+"ts": "2026-12-23T09:41+00:00",
+"strona": "sojusznicza",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.55,
+"powod": "Łotewska VDD i niemieckie służby prowadzą śledztwo w sprawie planowanego podpalenia fabryki uzbrojenia. Działanie służb jest obronne. Sama sprawa może wskazywać na sabotaż, ale w nagłówku nie ma przyp",
+"tytul": "VDD współpracuje z Niemcami w sprawie zaangażowania obywateli Łotwy w planowanie podpalenia fabryki uzbrojenia"
+},
+"c9abbb9f52a128cd": {
+"ts": "2026-12-23T11:44+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Fińskie myśliwce zestrzeliły drona w fińskiej przestrzeni powietrznej. Działanie obronne strony własnej. Sprawca nieznany, ale naruszenie przestrzeni przez nieznany dron może być sygnałem hybrydowym.",
+"tytul": "Finlandia zestrzeliła drona nad Ostrobotnią"
+},
+"76250d42146ff3e6": {
+"ts": "2026-12-23T11:44+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Fińskie siły powietrzne wykryły i przechwyciły domniemanego drona. Reakcja obronna strony własnej. Pochodzenie obiektu nieustalone, więc sygnał hybrydowy jest możliwy, ale niepotwierdzony.",
+"tytul": "Finlandia przechwyciła domniemanego drona w fińskiej przestrzeni powietrznej"
+},
+"c81efe38953f6696": {
+"ts": "2026-12-23T11:44+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Szef NATO wzywa do większego wsparcia dla Ukrainy. Wypowiedź sojusznika jest retoryczna. Wskazuje jednak na rosyjski sabotaż, podpalenia i zamachy w Europie, więc kategoria hybryda ma uzasadnienie w t",
+"tytul": "Rutte Urges Stronger Support for Ukraine, Warns Against Falling Into Putin’s ‘Trap’"
+},
+"a9dc230bc9c7b147": {
+"ts": "2026-12-23T11:44+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Premier Polski oskarża Rosję o wynajmowanie przestępców do sabotażu. Wypowiada się strona własna, ale treść opisuje rosyjską działalność hybrydową, więc kategoria pasuje.",
+"tytul": "Polish PM says Russia hired criminals for sabotage"
+},
+"d5037960536a9dc0": {
+"ts": "2026-12-23T11:44+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Tytuł sugeruje, że sabotaż na Bałtyku nie miał miejsca. Analiza publicystyczna podważa tezę o sabotażu, więc nie jest to sygnał zagrożenia ze strony przeciwnika.",
+"tytul": "The Baltic Sea Sabotage That Wasn’t"
+},
+"4f76f28bdbd508df": {
+"ts": "2026-12-23T11:44+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Łotewskie służby aresztowały Włocha podejrzanego o rosyjski sabotaż. Działanie kontrwywiadowcze strony własnej. Sprawa wskazuje na rosyjską kampanię hybrydową i uzasadnia kategorię hybryda.",
+"tytul": "Russian acts of sabotage in Europe: here is the Italian man arrested by the Latvian security services"
+},
+"a59086253ddbc736": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Norweski regulator podnosi gotowość i ostrzega przed atakami na dane; to działanie strony własnej. Nie wskazano sprawcy ani Rosji, więc nie jest to potwierdzony sygnał przeciwnika. Kategoria ostrzeżeń",
+"tytul": "Norweski urząd ds. komunikacji podnosi poziom gotowości: – Obserwujemy poważny rozwój sytuacji"
+},
+"41d93adb5140e9d7": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Dron naruszył fińską przestrzeń powietrzną i został zestrzelony. Sprawca nie jest wskazany, więc atrybucja do Rosji jest niepotwierdzona. Naruszenie przestrzeni to jednak sygnał z kategorii hybrydowej",
+"tytul": "Siły Powietrzne Finlandii zestrzeliły dron, który wleciał do kraju"
+},
+"829f5b6caffdf560": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Ten sam incydent z dronem nad Finlandią. Zgoda ministra na użycie broni i informowanie sojuszników to reakcja własna. Pochodzenie drona jest nieznane.",
+"tytul": "Bezzałogowy statek nad Finlandią. Minister \"wydał zgodę na użycie broni\""
+},
+"e481b59def6cdb32": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Komentarz podcastu o oszustce znieważającej Litwę. Nie ma tu działań wojskowych ani informacji o budowaniu pretekstu przez Rosję. Hasło „fałszywa flaga” dotyczy sprawy obyczajowej.",
+"tytul": "„Operacja fałszywej flagi”: Jamajczanka znieważająca Litwę dostała ripostę"
+},
+"d19f3935de5f9b12": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Ten sam incydent z dronem nad Finlandią. Obiekt jest tylko prawdopodobnie dronem, a sprawca nieznany. Pasuje do kategorii hybrydowej, ale z niską pewnością.",
+"tytul": "Zagrożenie w przestrzeni powietrznej Finlandii: myśliwce zestrzeliły podejrzany dron"
+},
+"258df8535c8f316b": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Ten sam incydent. Naruszenie przestrzeni powietrznej Finlandii przez prawdopodobnie bezzałogowy obiekt, bez wskazania sprawcy. Myśliwce wysłane przez Finlandię to reakcja obronna.",
+"tytul": "Finlandia zestrzeliła obiekt, który naruszył jej przestrzeń powietrzną. Wysłano myśliwce"
+},
+"48cc285b30f99afe": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Ten sam incydent. F/A-18 zestrzelił dron w pobliżu Pihtipudas w środkowej Finlandii. Sprawca i cel lotu są nieznane.",
+"tytul": "Fiński myśliwiec zestrzelił dron, który wtargnął w przestrzeń powietrzną kraju"
+},
+"7ba6b49bce4d7ed8": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Ten sam incydent. Dron był śledzony i zestrzelony, a ekspert mówi o zdarzeniu niezwykle rzadkim. Pochodzenie nie jest podane, ale rzadkość wzmacnia wagę sygnału.",
+"tytul": "Finlandia zestrzeliła podejrzanego drona"
+},
+"8cd42c93e6405bd3": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "sojusznicza",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Chodzi o koszty stałej bazy USA w Polsce i oczekiwanie na zgodę Waszyngtonu. To wzmocnienie sojusznicze i sprawa administracyjna, a nie retoryka Kremla.",
+"tytul": "Poland Would Pay Up to $3.6B for US Base as Warsaw Awaits Washington’s Approval"
+},
+"46ad0a15878b0dce": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Duplikat incydentu z Pihtipudas. Naruszenie przestrzeni przez dron o nieustalonym pochodzeniu, a zestrzelenie to reakcja obronna.",
+"tytul": "Fiński myśliwiec zestrzelił dron, który wleciał w przestrzeń powietrzną kraju"
+},
+"80d865f6c1a57582": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Ten sam incydent. Fińskie siły zestrzeliły podejrzanego drona nad centralną Finlandią, a sprawca nie jest wskazany.",
+"tytul": "Finlandia zestrzeliła podejrzanego drona w fińskiej przestrzeni powietrznej"
+},
+"79659b3a7e8d43bd": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Polska zatrzymała cztery osoby w sprawie podpaleń w Gdańsku i Rydze, które miała kierować Rosja. To sabotaż inspirowany przez przeciwnika, a zatrzymanie to reakcja własnych służb. Źródło jest agregato",
+"tytul": "Poland detains four over alleged Russian-directed arson plots in Gdansk and Riga"
+},
+"56f52f2758f20072": {
+"ts": "2026-12-23T13:45+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.45,
+"powod": "Polska chce deportować 17-letniego Ukraińca podejrzanego o przygotowywanie sabotażu. Nie wskazano zleceniodawcy ani związku z Rosją, więc nie ma podstaw do uznania tego za sygnał przeciwnika. Kategori",
+"tytul": "Poland plans to deport a 17-year-old Ukrainian detained on suspicion of preparing sabotage"
+},
+"c6e563df2c4e8ca1": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Dron wleciał przez wschodnią granicę Finlandii i został zestrzelony przez siły fińskie. Sprawca i cel nie są ustalone, ale naruszenie przestrzeni powietrznej jest sygnałem hybrydowym. Zestrzelenie to ",
+"tytul": "Finlandia zestrzeliła podejrzewanego drona: „Oczywiście, że człowiek się martwi”"
+},
+"e385ad29fd1f99b5": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.5,
+"powod": "Zatrzymany cudzoziemiec podejrzany o przygotowania do sabotażu w Karlskodze. Brak ustalonego zleceniodawcy i związku z Rosją, więc nie ma podstaw do przypisania wskaźnika. Działanie Säpo jest obronne.",
+"tytul": "Cudzoziemiec aresztowany – miał przygotowywać sabotaż"
+},
+"b53f2b2bb6ba6a43": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Łotwa i Niemcy badają możliwy plan podpalenia z udziałem łotewskich obywateli. Zleceniodawca nie jest wskazany. Śledztwo służb to działanie obronne, ale sama sprawa może wskazywać na sabotaż.",
+"tytul": "Łotwa wraz z Niemcami bada możliwy plan podpalenia: mogli brać udział łotewscy obywatele"
+},
+"5c512ac7fff4e21d": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Zestrzelenie obiektu, prawdopodobnie drona, nad Finlandią. Pochodzenie nie jest podane w nagłówku. Naruszenie przestrzeni powietrznej pasuje do hybrydy, reakcja Finlandii jest obronna.",
+"tytul": "Nad Finlandią zestrzelono drona"
+},
+"73a2b8a0b59c9b12": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Ta sama wiadomość co poz. 3 (duplikat z innego źródła). Naruszenie przestrzeni powietrznej przez drona, pochodzenie niepotwierdzone.",
+"tytul": "Nad Finlandią zestrzelono drona"
+},
+"86781f11d129e9b8": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Raport CSIS wskazuje Polskę jako najczęstszy cel rosyjskich dywersji w NATO. To ocena kampanii sabotażu, a nie pojedynczy incydent.",
+"tytul": "Polska – główny cel rosyjskich dywersji wśród państw NATO"
+},
+"4e6b5dae326120ad": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Dron naruszył fińską przestrzeń powietrzną, myśliwce go przechwyciły. Charakter obiektu (dron czy rakieta) i sprawca są niepewne. Reakcja Finlandii jest obronna.",
+"tytul": "Siły zbrojne: zestrzelony w Finlandii obiekt to dron czy rakieta"
+},
+"6d88106807803ae9": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "F/A-18 zestrzelił drona lub rakietę w pobliżu Pihtipudas. Naruszenie przestrzeni powietrznej pasuje do hybrydy, ale pochodzenie nie jest ustalone.",
+"tytul": "Fiński myśliwiec zestrzelił drona lub rakietę, które wleciały w przestrzeń powietrzną kraju"
+},
+"fc49cdf319da8982": {
+"ts": "2026-12-23T15:47+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Łotwa wiąże podpalenie organizacji pomagającej Ukrainie z rosyjskim wywiadem. To sabotaż przypisany przeciwnikowi, a dochodzenie jest działaniem obronnym.",
+"tytul": "Latvia links arson at Ukraine-aid organization to Russian intelligence - RBC-Ukraine"
+},
+"1a51247b5417be90": {
+"ts": "2026-12-23T15:50+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Aresztowania w Polsce za domniemany sabotaż na zlecenie Rosji wskazują na działania hybrydowe służb rosyjskich. Sama akcja polskich służb to działanie obronne, ale sygnałem zagrożenia jest sabotaż zle",
+"tytul": "Polish authorities arrest four for alleged sabotage on behalf of Russia"
+},
+"0a9bdaebd66a826a": {
+"ts": "2026-12-23T17:51+00:00",
+"strona": "neutralna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.97,
+"powod": "Podsumowanie roku w łotewskich teatrach; kategoria 'pretekst' to fałszywe dopasowanie słownikowe, brak związku z zagrożeniem.",
+"tytul": "Wielkie osobowości, wielkie emocje, wielkie tematy. Jak minął rok 2026 w łotewskich teatrach?"
+},
+"03b44f06410e1644": {
+"ts": "2026-12-23T17:51+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Fińskie myśliwce zestrzeliły obiekt, który według eksperta był prawdopodobnie ukraińskim dronem zbłąkanym z kursu. To reakcja obronna strony własnej, a nie działanie Rosji. Brak przesłanek o sabotażu ",
+"tytul": "Ekspert: wiele wskazuje na ukraińskiego drona"
+},
+"abdacb4a0994292b": {
+"ts": "2026-12-23T17:51+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Komentarz o wypowiedziach Trumpa i Kushnera (USA), w tym ultimatum wobec Europy. To nie jest retoryka Kremla, więc 'retoryka' nie pasuje. Tekst dotyczy relacji sojuszniczych, nie sygnału zagrożenia ze",
+"tytul": "Michał Szułdrzyński: Dwie złe dla Polski wiadomości z USA. Niepokojące słowa Trumpa i Kushnera"
+},
+"48f0dcef87668e7e": {
+"ts": "2026-12-23T17:51+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.55,
+"powod": "Opinia analityczna, która odnotowuje rosyjskie loty, ostrzeżenia i nuklearną retorykę wokół Kaliningradu, ale ocenia, że gotowej do ataku armii nie ma. 'ostrzezenia_sojusznikow' nie pasuje, bo to kome",
+"tytul": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion"
+},
+"9c0c33ed506cc286": {
+"ts": "2026-12-23T19:53+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.4,
+"powod": "Zbiorczy przegląd wiadomości dnia. Wzmiankuje zestrzelenie drona przez Finlandię i aresztowanie za sabotaż, ale bez szczegółów o sprawcy. Zestrzelenie to działanie obronne Finlandii, a ewentualny sygn",
+"tytul": "23 grudnia: oto dzisiejsze wiadomości"
+},
+"d8bd839be636daa1": {
+"ts": "2026-12-23T19:53+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Obiekt (dron lub rakieta) wleciał z Rosji w fińską przestrzeń powietrzną i został zestrzelony przez fińskie myśliwce. Naruszenie przestrzeni to sygnał hybrydowy, ale nie ustalono sprawcy ani ładunku, ",
+"tytul": "Finland Shoots Down Suspected Aerial Object Entering From Russia"
+},
+"b7aaf6b90dbf1c2a": {
+"ts": "2026-12-23T19:53+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rosyjskie służby werbowały obywateli UE do sabotażu na Łotwie. To klasyczne działanie hybrydowe przeciwnika. Zatrzymanie trzech podejrzanych to reakcja łotewskich służb, ale sam sygnał zagrożenia doty",
+"tytul": "Russian intelligence services recruited EU citizens to carry out sabotage in Latvia – three suspects detained"
+},
+"b83b631095ead8c1": {
+"ts": "2026-12-23T23:07+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Bezzałogowiec wleciał z Rosji do Finlandii i został zestrzelony przez fiński myśliwiec (reakcja obronna strony własnej). Naruszenie przestrzeni powietrznej pasuje do kategorii hybryda, ale pochodzenie",
+"tytul": "Siły Powietrzne Finlandii poinformowały o zestrzeleniu bezzałogowego obiektu, który wleciał z Rosji"
+},
+"bf3d91adc4c767b0": {
+"ts": "2026-12-24T03:43+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Tekst opinii o rosyjskim sabotażu w Serbii z przypuszczeniem, że Polska może być następna. Opisuje działania hybrydowe Rosji, więc kategoria pasuje, ale dotyczy Serbii, a wobec Polski to tylko spekula",
+"tytul": "Russia’s sabotage in Serbia is clear. Poland may be next"
+},
+"ba87a636165f11fb": {
+"ts": "2026-12-24T05:44+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.97,
+"powod": "Szwedzka polityka wewnętrzna i świąteczny żart o jedzeniu; „czerwone linie” dotyczą sporów partyjnych, a nie retoryki Kremla. Brak sygnału zagrożenia.",
+"tytul": "Kilku polityków krytykuje maczanie chleba w garnku: „Rozmiękły chleb”"
+},
+"53919108320c63ae": {
+"ts": "2026-12-24T05:44+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Fińskie służby zestrzeliły nieznany obiekt i wszczęły dochodzenie w sprawie podejrzenia naruszenia przestrzeni. Zestrzelenie to działanie obronne strony własnej. Sprawcy i intencji nie ustalono, więc ",
+"tytul": "Finland shoots down flying object, probes suspected airspace violation"
+},
+"ac067d9c9ca2ae03": {
+"ts": "2026-12-24T07:45+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Fińskie siły powietrzne zestrzeliły obiekt, prawdopodobnie ukraiński dron. Działanie obronne strony własnej, a nie sygnał ataku Rosji. Wskazanie na ukraińskie pochodzenie nie pasuje do sabotażu przeci",
+"tytul": "Prawdopodobnie ukraiński dron zestrzelony nad Finlandią"
+},
+"916fadc8dd6b2cdd": {
+"ts": "2026-12-24T07:45+00:00",
+"strona": "wlasna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Policja informuje o odnalezieniu zestrzelonego drona. To komunikat służb strony własnej, bez ustalonego sprawcy i bez dowodu na działanie przeciwnika. Hybryda niepotwierdzona.",
+"tytul": "Policja dla Yle: podejrzewany dron w Finlandii odnaleziony"
+},
+"66c7a36e7910d661": {
+"ts": "2026-12-24T07:45+00:00",
+"strona": "wlasna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Ten sam incydent co w pozycjach 0 i 1: policja odnalazła szczątki zestrzelonego obiektu w Ostrobotni. Pochodzenie nieustalone (wcześniejsze doniesienia wskazują na ukraiński dron), brak dowodu na dzia",
+"tytul": "Zestrzelony statek powietrzny został odnaleziony w Finlandii"
+},
+"257fc96370b89b49": {
+"ts": "2026-12-24T10:41+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Fińskie służby zapobiegły próbie sabotażu kabla podmorskiego. Działanie strony własnej jest obronne, ale sama próba sabotażu to sygnał hybrydowy. Sprawca nie jest wskazany w nagłówku, więc przypisanie",
+"tytul": "Media: Finlandia zapobiegła sabotażowi podmorskiego kabla na Bałtyku"
+},
+"061e66a5ec6621f3": {
+"ts": "2026-12-24T10:41+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Fińskie władze udaremniły próbę przecięcia kabla po otrzymaniu ostrzeżenia. Ten sam sygnał co w pozycji 0 (ta sama publikacja Foreign Policy). Sprawca nieznany, więc kategoria hybryda pasuje tylko war",
+"tytul": "Finland prevented cable cut attempt in Baltic Sea, magazine reports"
+},
+"af4a0ae0df2719d7": {
+"ts": "2026-12-24T12:41+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Podejrzenie sabotażu ze strony rosyjskiej floty cieni na Bałtyku; Finlandia udaremniła, ale sygnał działań hybrydowych przeciwnika jest realny.",
+"tytul": "Finland thwarted a suspected act of sabotage by Russia’s “shadow fleet” in the Baltic Sea"
+},
+"fc1f147ccbbe5b59": {
+"ts": "2026-12-24T12:41+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Raport think tanku podsumowuje dotychczasową rosyjską kampanię dywersji; opisuje trend, a nie nowe działanie, ale dotyczy zagrożenia hybrydowego ze strony Rosji.",
+"tytul": "Raport: Polska najczęstszym celem rosyjskich dywersji wśród państw NATO"
+},
+"9d03062d82f68d61": {
+"ts": "2026-12-24T12:41+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Dron nad Finlandią według źródła był prawdopodobnie ukraiński, więc to nie jest rosyjski sygnał ataku; sprawa w początkowej fazie wyjaśniania, źródło to TASS.",
+"tytul": "Finland believes drone shot down over its territory was Ukrainian — newspaper"
+},
+"b95e512bf5c8cf94": {
+"ts": "2026-12-24T12:41+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Doniesienie o udaremnionym planie sabotażu kabla na Bałtyku z użyciem tankowca; sprawca nie jest wprost wskazany w nagłówku, a informacja pochodzi z raportu opartego na wskazówce.",
+"tytul": "Did Finland stop a Baltic Sea cable sabotage? A report says a tip-off foiled a tanker plot"
+},
+"2a8c187c28a81e50": {
+"ts": "2026-12-24T12:41+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Omówienie raportu CSIS o rosyjskich dywersjach wymierzonych w Polskę; to analiza trendu, nie nowe zdarzenie, ale potwierdza utrzymujące się zagrożenie hybrydowe.",
+"tytul": "Celem rosyjskich dywersji najczęściej staje się Polska"
+},
+"bb2e1a47c108e490": {
+"ts": "2026-12-24T14:42+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Fińska obrona powietrzna zestrzeliła dron lub pocisk, a pochodzenie obiektu nie jest potwierdzone. Naruszenie przestrzeni może być sygnałem hybrydowym, ale bez atrybucji do Rosji to tylko wstępny sygn",
+"tytul": "Odnaleziono obiekt zestrzelony nad Finlandią. Są doniesienia o jego pochodzeniu"
+},
+"fdbc4b934fd6c915": {
+"ts": "2026-12-24T14:42+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Ocena byłego oficera CIA, który przypisuje sabotaż w Serbii GRU i zapowiada jego nasilenie. To komentarz analityczny, a nie nowy incydent w Polsce. Treść dotyczy jednak działań przeciwnika (sabotaż), ",
+"tytul": "Oficer CIA ostrzega: Rosja nasili sabotaż, Polska jest na linii frontu"
+},
+"914dc1ea1426cd93": {
+"ts": "2026-12-24T14:42+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Raport amerykańskiego think tanku CSIS o rosyjskiej kampanii dywersyjnej, w której Polska jest najczęstszym celem w NATO. Sam raport to analiza, ale opisuje realne działania hybrydowe przeciwnika.",
+"tytul": "Raport: Polska najczęstszym celem rosyjskich dywersji wśród krajów NATO"
+},
+"97915ab5fc5f4d00": {
+"ts": "2026-12-24T14:42+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Duplikat pozycji 2 w wersji rosyjskojęzycznej. Raport CSIS opisuje rosyjską kampanię dywersyjną wymierzoną w Polskę, więc hybryda pasuje.",
+"tytul": "Raport: wśród krajów NATO Polska najczęściej staje się celem rosyjskich dywersji"
+},
+"72ab99d08485c128": {
+"ts": "2026-12-24T14:42+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Fińska policja znalazła obiekt zestrzelony przez myśliwce 24 grudnia, a śledczy badają podejrzenie naruszenia przez drona lub pocisk. Sprawca nie jest ustalony, więc sygnał hybrydowy jest wstępny. To ",
+"tytul": "Object shot down by fighter jets the previous day found in Finland"
+},
+"6d2c1cb47adddee3": {
+"ts": "2026-12-24T14:42+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Komentarz think tanku FDD o rosyjskim sabotażu w Serbii i możliwym kolejnym celu w Polsce. To ocena analityczna, a nie zdarzenie. Dotyczy jednak działań hybrydowych przeciwnika, więc kategoria pasuje,",
+"tytul": "Russia’s sabotage in Serbia is clear. Poland may be next"
+},
+"3c6cceb229fa90b1": {
+"ts": "2026-12-24T16:32+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Podejrzewane plany sabotażu przeciw strefie przemysłowej firm zbrojeniowych w Szwecji, badane przez Säpo. Sprawca niepotwierdzony, ale cel (wsparcie dla Ukrainy) wskazuje na rosyjski wzorzec działań h",
+"tytul": "SOFF widzi wzrost zagrożenia dla przemysłu obronnego: chce utrudnić wsparcie dla Ukrainy"
+},
+"528712310a1f9c9b": {
+"ts": "2026-12-24T16:32+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"pretekst",
+"retoryka"
+],
+"pewnosc": 0.75,
+"powod": "Rzeczniczka MSZ Rosji oskarża Litwę o utrudnianie tranzytu do Kaliningradu i zapowiada odpowiedź. To klasyczne budowanie narracji pretekstowej, a zarazem groźba pod adresem Litwy. Kategoria „retoryka”",
+"tytul": "Russia to respond if Lithuania interferes with transit to Kaliningrad Region — diplomat"
+},
+"3545444f52566f1b": {
+"ts": "2026-12-24T16:32+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski parlamentarzysta grozi blokadą Bałtyku wobec państw NATO i mówi o „czerwonej linii” w związku z Kaliningradem. Jest to groźba słowna, bez wskazań na przygotowania operacyjne. Wypowiedź posels",
+"tytul": "Russia can block Baltic Sea to certain NATO countries — parliamentarian"
+},
+"bfd3d0d10406cd5a": {
+"ts": "2026-12-25T05:38+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Podejrzewana próba sabotażu kabla przez tankowiec floty cieni (powiązanej z Rosją) udaremniona przez Finlandię po zgłoszeniu marynarza. Działanie przeciwnika wobec infrastruktury krytycznej pasuje do ",
+"tytul": "Finland Thwarted Suspected Cable Sabotage by Shadow Fleet Tanker After Sailor's Tip, Report Says"
+},
+"e0429204d8a4bd92": {
+"ts": "2026-12-25T10:49+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Tekst TASS (rosyjska agencja państwowa) cytuje eksperta o rzekomym przygotowaniu przez lotnictwo czterech państw NATO (Szwecja jako lider) uderzeń w głąb Rosji. To narracja propagandowa o działaniach ",
+"tytul": "Air forces of four NATO countries gearing up for ‘deep strike’ against Russia — expert"
+},
+"bfcfada27cd1dfd0": {
+"ts": "2026-12-25T12:49+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Naruszenie fińskiej przestrzeni powietrznej przez Rosję to realny incydent hybrydowy; komentarz Kallas jest reakcją sojuszniczą, ale sam sygnał dotyczy działań Rosji.",
+"tytul": "Naruszenie fińskiej przestrzeni powietrznej UE nazywa lekkomyślną prowokacją Rosji"
+},
+"923eaf7d8ddc1a7e": {
+"ts": "2026-12-25T12:49+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Prezydent Finlandii wskazuje, że zestrzelony obiekt to prawdopodobnie rosyjski pocisk manewrujący Ch-101 z materiałami wybuchowymi. To poważne naruszenie przestrzeni, choć intencja (błąd, zbłąkanie cz",
+"tytul": "Prezydent Finlandii: obiekt zestrzelony nad Finlandią był najprawdopodobniej rosyjskim pociskiem manewrującym H-101"
+},
+"7dd8fe5255f677f5": {
+"ts": "2026-12-25T12:49+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda",
+"pretekst"
+],
+"pewnosc": 0.55,
+"powod": "Rosyjski dron uszkodził lokomotywę 2 km od polskiej granicy; to incydent hybrydowy przy granicy. Teza o prowokacji w celu wywołania reakcji Polski to ocena eksperta, więc 'pretekst' pasuje tylko częśc",
+"tytul": "Rosyjskie uderzenia na Ukrainę blisko Polski. Czego chce Moskwa?"
+},
+"7e454cb7bafe8454": {
+"ts": "2026-12-25T12:49+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Ta sama informacja co w pozycji 1 (Kyiv Post): zestrzelony nad Finlandią obiekt to prawdopodobnie rosyjski Ch-101 z ładunkiem wybuchowym. Intencja nieustalona, możliwy błąd nawigacji lub zboczenie z k",
+"tytul": "Finland Says Downed Unmanned Object Likely Russian Missile"
+},
+"b4170ea8f72a9509": {
+"ts": "2026-12-25T12:49+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Powtórzenie tego samego zdarzenia (zestrzelony rosyjski Ch-101 nad Finlandią) w przekazie łotewskim. Nie jest to osobny wskaźnik, a intencja pozostaje niejasna.",
+"tytul": "Obiekt latający zestrzelony w środę nad Finlandią najprawdopodobniej był rosyjską rakietą"
+},
+"b280ec1cad19ce43": {
+"ts": "2026-12-25T12:49+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.75,
+"powod": "Nagłówek opisuje deklaracje solidarności przywódców nordyckich i bałtyckich, czyli reakcję strony własnej na incydent. Sama solidarność nie jest sygnałem zagrożenia ze strony przeciwnika; sygnał hybry",
+"tytul": "Przywódcy krajów nordyckich i bałtyckich wyrażają solidarność z Finlandią po naruszeniu przestrzeni powietrznej w środę"
+},
+"c6d8a7d113864e09": {
+"ts": "2026-12-25T12:49+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Ultimatum dotyczy wysłannika USA (Kushner), a litewscy posłowie je krytykują. To nie jest ultimatum Kremla, więc kategoria 'retoryka' nie pasuje. Sprawa dotyczy dyplomacji w obrębie sojuszników, nie z",
+"tytul": "Lithuanian MPs call Trump envoy's ultimatum over deal with Russia blackmail"
+},
+"d290e521d8710b89": {
+"ts": "2026-12-25T14:50+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Rosyjski pocisk zestrzelony w przestrzeni powietrznej Finlandii to naruszenie przestrzeni przez stronę rosyjską. Intencja nie jest znana (błąd, zboczenie z kursu lub celowa prowokacja). Reakcja NATO i",
+"tytul": "Po informacji o zestrzeleniu rosyjskiego pocisku nad przestrzenią powietrzną Finlandii – potępiająca reakcja NATO i UE"
+},
+"1012351cdfe171d7": {
+"ts": "2026-12-25T14:50+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Ten sam incydent z pociskiem. Wezwanie ambasadora to reakcja dyplomatyczna Finlandii, a sygnałem zagrożenia jest samo naruszenie przestrzeni powietrznej. Słowo 'rzekomo' wskazuje, że pochodzenie pocis",
+"tytul": "Po naruszeniu przestrzeni powietrznej MSZ Finlandii wezwało rosyjskiego ambasadora"
+},
+"94aef26e4d3269b9": {
+"ts": "2026-12-25T14:50+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Finlandia udaremniła uszkodzenie kabli podmorskich przez tankowiec floty cieni. Działanie Finlandii jest obronne, ale sam incydent pasuje do sabotażu hybrydowego wiązanego z Rosją. Lead jest szczątkow",
+"tytul": "Finland Prevented Damage to Undersea Cables by Shadow Fleet Tanker"
+},
+"b8ec799ae0b72bd1": {
+"ts": "2026-12-25T16:37+00:00",
+"strona": "sojusznicza",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Główny sygnał to wzmocnienie obrony powietrznej NATO na wschodniej granicy, czyli działanie obronne sojuszników. Incydent z rakietą w Finlandii (naruszenie przestrzeni) może pasować do hybrydy, ale na",
+"tytul": "Daniel Alling: Incydent z rakietą w Finlandii – sprawa delikatna"
+},
+"9f26f97ef29ebcdc": {
+"ts": "2026-12-25T16:37+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Wypowiedź Kallas (UE) to solidarność z Finlandią i polityczna ocena, więc działanie sojusznicze o charakterze retorycznym. Opisywane naruszenie przestrzeni powietrznej przez rosyjską rakietę pasuje do",
+"tytul": "Kaja Kallas o rosyjskiej rakiecie w Finlandii: kolejna nieodpowiedzialna prowokacja Moskwy"
+},
+"027a7385ca60358a": {
+"ts": "2026-12-25T18:38+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski pocisk manewrujący H-101 zestrzelony nad Finlandią (wg prezydenta Stubba) to naruszenie przestrzeni powietrznej przez przeciwnika, więc kategoria hybryda pasuje. Intencja nieznana: może to by",
+"tytul": "Nad Finlandią w tym tygodniu najpewniej zestrzelono rosyjską rakietę"
+},
+"433dd6cb1bef9e4b": {
+"ts": "2026-12-25T20:39+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rosyjskie naruszenie fińskiej przestrzeni powietrznej nad Zatoką Fińską to klasyczny sygnał hybrydowy/prowokacyjny ze strony przeciwnika. Intencja (celowa prowokacja czy błąd nawigacyjny) nie jest ust",
+"tytul": "Finlandia: Rosyjskie naruszenie przestrzeni powietrznej nad Zatoką Fińską"
+},
+"826715da1942bf60": {
+"ts": "2026-12-25T20:39+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Zestrzelenie rosyjskiego pocisku manewrującego nad Ostrobotnią Północną potwierdzone przez prezydenta Finlandii to realne naruszenie przestrzeni powietrznej przez przeciwnika. Nastroje w Finlandii wsk",
+"tytul": "Nastroje w Finlandii: niewielu wierzy, że naruszenie przestrzeni powietrznej było pomyłką"
+},
+"b7d8611780345117": {
+"ts": "2026-12-25T20:39+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Zatrzymanie podejrzanych o podpalenia magazynów z pomocą dla Ukrainy na Łotwie i w Polsce to działanie służb strony własnej, ale sam incydent (sabotaż) może być wskaźnikiem hybrydowym. Brak w nagłówku",
+"tytul": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland / Article"
+},
+"2b5ac6d5944d1174": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Podejrzane naruszenie fińskiej przestrzeni powietrznej przez Rosję to sygnał hybrydowy. Wybuchy w Kijowie po wygaśnięciu rozejmu to kontynuacja wojny, nie kategoria 'deeskalacja'. Wygaśnięcie rozejmu ",
+"tytul": "Blasts Rock Kyiv As Truce Ends, While Finland Reports New Suspected Russian Airspace Violation"
+},
+"f345eca18a9a63b2": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "sojusznicza",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Główny sygnał to zestrzelenie podejrzanego rosyjskiego pocisku nad Finlandią, co pasuje do hybrydy (naruszenie przestrzeni). Wzmacnianie obrony NATO jest działaniem obronnym i nie jest wskaźnikiem ata",
+"tytul": "Nato to bolster defences after suspected Russian missile shot down over Finland"
+},
+"c98c7f093a49a7d2": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Rosyjski samolot wojskowy podejrzewany o naruszenie przestrzeni Finlandii nad Zatoką Fińską. Pasuje do naruszeń przestrzeni, intencja niejasna (możliwa prowokacja lub błąd nawigacyjny).",
+"tytul": "W piątek rosyjski samolot wojskowy podejrzewany o naruszenie przestrzeni powietrznej Finlandii"
+},
+"d3649d8ae842c069": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Podejrzenie naruszenia fińskiej przestrzeni przez rosyjski samolot wojskowy; reakcja Finlandii to tylko komentarz strony własnej.",
+"tytul": "Rosyjski samolot wojskowy podejrzewany o naruszenie fińskiej przestrzeni powietrznej"
+},
+"14f11b5f29f3c6ff": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Zestrzelony obiekt to z dużym prawdopodobieństwem rosyjski pocisk manewrujący, plus nowe naruszenie. To poważny incydent z użyciem środka bojowego, choć celowość (zbłąkany pocisk czy sygnał) pozostaje",
+"tytul": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation"
+},
+"2bcb10d0f5399d7e": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Rosyjski samolot wojskowy podejrzewany o naruszenie przestrzeni nad Zatoką Fińską; typowy incydent hybrydowy o niejasnej intencji.",
+"tytul": "Finlandia podejrzewa rosyjski samolot wojskowy o naruszenie przestrzeni powietrznej"
+},
+"9e72858ff7ad1977": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Ten sam incydent co wyżej (podejrzenie naruszenia przestrzeni Finlandii przez rosyjski samolot), doniesienie powtórzone przez inne medium.",
+"tytul": "Finlandia podejrzewa rosyjski samolot wojskowy o naruszenie przestrzeni powietrznej"
+},
+"2730ef129815e3ff": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Finlandia bada możliwe naruszenie przestrzeni przez rosyjski samolot wojskowy, dwa dni po zestrzeleniu rosyjskiego pocisku; seria incydentów podnosi wagę sygnału.",
+"tytul": "Finland Reports New Suspected Airspace Violation After Russian Missile Downing"
+},
+"0c6021ff0c86eb68": {
+"ts": "2026-12-25T23:24+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Podejrzenie naruszenia fińskiej przestrzeni przez rosyjski samolot w pobliżu Porvoo; ten sam incydent co w pozostałych doniesieniach.",
+"tytul": "Finlandia podejrzewa naruszenie przestrzeni powietrznej w pobliżu Porvoo przez rosyjski samolot wojskowy"
+},
+"78d93478e0da3b3e": {
+"ts": "2026-12-26T03:34+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Fiński komunikat o podejrzanym naruszeniu przestrzeni powietrznej przez rosyjski samolot wojskowy nad Zatoką Fińską oraz o obiekcie, który prawdopodobnie był rosyjskim pociskiem. Kategoria „hybryda” (",
+"tytul": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace"
+},
+"54017ea6b07a4a19": {
+"ts": "2026-12-26T07:35+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski samolot wojskowy, możliwe naruszenie fińskiej przestrzeni powietrznej, czyli sygnał hybrydowy ze strony przeciwnika. Nagłówek wspomina też o zestrzeleniu rakiety, ale nie wiadomo, kto ją wyst",
+"tytul": "Rosja testuje granice Finlandii: po zestrzeleniu rakiety – zarejestrowano samolot wojskowy"
+},
+"8f0240b3ff4ab992": {
+"ts": "2026-12-26T10:28+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Incydent z pociskiem manewrującym i naruszeniem przestrzeni nad Finlandią to sygnał hybrydowy/prowokacja wobec NATO. Interpretacja o prowokacji pochodzi jednak od dziennikarki, nie z oficjalnych ustal",
+"tytul": "Po zestrzeleniu rakiety i naruszeniu przestrzeni powietrznej: „Bałtyk stał się hotspotem”"
+},
+"bc0dbfeac1f17d58": {
+"ts": "2026-12-26T10:28+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Podejrzenie naruszenia fińskiej przestrzeni powietrznej przez rosyjski samolot wojskowy nad Zatoką Fińską. Zdarzenie nie jest potwierdzone, a intencja nieznana (może to być rutynowa lub przypadkowa op",
+"tytul": "Finlandia podejrzewa rosyjski samolot wojskowy o naruszenie przestrzeni powietrznej"
+},
+"efe835d26ea98daa": {
+"ts": "2026-12-26T10:28+00:00",
+"strona": "sojusznicza",
+"intencja": "obronna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Główny wątek to wzmocnienie obrony powietrznej w Europie (działanie obronne). Sygnał zagrożenia stanowi tylko wspomniane zestrzelenie podejrzanego rosyjskiego pocisku i nowe naruszenie przestrzeni, wi",
+"tytul": "Europe to bolster air defences after Finland downs suspected Russian missile, reports new airspace violation"
+},
+"0479f6e25d041323": {
+"ts": "2026-12-26T10:28+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.95,
+"powod": "Zwykły incydent kryminalno-policyjny w Wilnie (kierowca podpalił fotel). Brak związku z Rosją, sabotażem czy zagrożeniem wojskowym; fałszywe trafienie reguły.",
+"tytul": "Incydent w Wilnie: zatrzymany przez policję kierowca podpalił fotel samochodu, grozi podpaleniem auta"
+},
+"7efb6150d1717d58": {
+"ts": "2026-12-26T10:28+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.95,
+"powod": "Zwykły incydent kryminalny: kierowca bez prawa jazdy podpalił własny samochód. Brak wskazań na działanie przeciwnika; fałszywe trafienie reguły „hybryda”.",
+"tytul": "Kierowca bez prawa jazdy w centrum Wilna podpalił swój samochód na oczach funkcjonariuszy – trafił do izby zatrzymań"
+},
+"04ff0de66c88d2a0": {
+"ts": "2026-12-26T12:28+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Podejrzewane naruszenie fińskiej przestrzeni powietrznej przez rosyjski An-124, trwające ok. 2 minut. Kategoria 'hybryda' pasuje (naruszenie przestrzeni), ale intencja jest niejasna, bo mogło to być b",
+"tytul": "Finland determines how long Russian aircraft violated its airspace"
+},
+"b0b185880f2aee1d": {
+"ts": "2026-12-26T12:28+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Kolejne naruszenie przestrzeni Finlandii przez rosyjski samolot transportowy i wszczęcie śledztwa. Kategoria 'hybryda' pasuje. Wzmianka o zestrzeleniu rosyjskiej rakiety sugeruje szerszy kontekst eska",
+"tytul": "Rosyjski samolot naruszył przestrzeń powietrzną Finlandii. Wszczęto śledztwo"
+},
+"cdc8cd7541c76497": {
+"ts": "2026-12-26T14:29+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski Ił-20 lecący bez transpondera i planu lotu nad wodami międzynarodowymi Bałtyku to typowe działanie rozpoznawcze przeciwnika, na granicy naruszeń, które pasuje do 'hybryda' (prowokacja w przes",
+"tytul": "Polskie myśliwce przechwyciły rosyjski samolot nad Bałtykiem. Szef MON: Kolejna prowokacja"
+},
+"df491568846da88e": {
+"ts": "2026-12-26T17:06+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Podejrzenie naruszenia fińskiej przestrzeni powietrznej przez Rosję w Zatoce Fińskiej; sprawa w trakcie wyjaśniania, intencja niepotwierdzona, ale to typowy sygnał hybrydowy.",
+"tytul": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says"
+},
+"27a45661e3fc4358": {
+"ts": "2026-12-26T17:06+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski wojskowy transportowiec An-124 naruszył przestrzeń Finlandii na ok. 2 minuty; krótkie naruszenie, może być błędem nawigacyjnym lub prowokacją, więc intencja nieznana. Prawdopodobnie to to sam",
+"tytul": "Rosyjski samolot naruszył przestrzeń powietrzną Finlandii. To An-124"
+},
+"d631e66d674cb379": {
+"ts": "2026-12-26T17:06+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.45,
+"powod": "Raport o podejrzanym o sabotaż w Szwecji, który obierał za cel producenta haubic Archer. Sprawca i jego powiązania z Rosją nie są ustalone w nagłówku, więc nie można przypisać go przeciwnikowi. Jeśli ",
+"tytul": "Sweden Sabotage Suspect Targeted Archer Howitzer Maker: Report"
+},
+"dc9f25476439bde9": {
+"ts": "2026-12-26T19:07+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"przestrzen_transport"
+],
+"pewnosc": 0.55,
+"powod": "Alert RCB to działanie polskiej administracji, a wstrzymanie operacji lotniska w Rzeszowie to środek ostrożności. Sam nagłówek nie wskazuje konkretnego ataku, więc to reakcja obronna. Wstrzymanie lotó",
+"tytul": "Alert RCB dla województwa lubelskiego. Zagrożenie atakiem z powietrza"
+},
+"774c3bcc6ebf1528": {
+"ts": "2026-12-26T19:07+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Domniemany rosyjski pocisk manewrujący zestrzelony nad Finlandią to naruszenie przestrzeni powietrznej przez przeciwnika, więc pasuje do hybrydy. Intencja jest nieznana, bo może to być prowokacja, błą",
+"tytul": "Eksperci: Pocisk manewrujący w Finlandii ujawnia, że nikt do końca nie wie, gdzie przebiega czerwona linia NATO – a Rosja może to wykorzysta"
+},
+"4d31f9cf7e30d919": {
+"ts": "2026-12-26T19:07+00:00",
+"strona": "wlasna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Szwedzka Trafikverket publikuje analizę otoczenia i planowanie infrastruktury. To dokument administracyjny strony własnej, bez konkretnego zdarzenia ani działania przeciwnika. Wzmianki o hybrydzie i s",
+"tytul": "Nowe zagrożenia zmieniają wymagania wobec infrastruktury"
+},
+"474ff76ad7255222": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski dron naruszył polską przestrzeń; naruszenie realne, ale brak dowodów na celowość.",
+"tytul": "Według Polski rosyjski dron naruszył jej przestrzeń powietrzną"
+},
+"0bccbcf1ffc0a4f2": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Naruszenie przestrzeni przez rosyjskiego drona; zamknięcie lotniska w Rzeszowie to reakcja własna, nie sygnał przeciwnika.",
+"tytul": "Russian Drone Breaches Polish Airspace as Rzeszów Airport Goes Dark"
+},
+"596184b0fe52b762": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Dron wleciał prawdopodobnie wskutek ukraińskiej walki radioelektronicznej, więc to raczej incydent uboczny niż celowa prowokacja; kategoria formalnie pasuje, waga niska.",
+"tytul": "Russian drone violates Polish airspace before crashing, officials say"
+},
+"b38d5de7d61decb4": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Potwierdzone przez Dowództwo Operacyjne naruszenie przestrzeni przez rosyjskiego drona; intencja niewyjaśniona.",
+"tytul": "Rosyjski dron naruszył przestrzeń powietrzną Polski. Wojsko potwierdza"
+},
+"0202e770e1e3e677": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Naruszenie przy granicy z Ukrainą, wysłano zespoły poszukiwawcze; brak wskazań na celowość.",
+"tytul": "Polska: rosyjski dron naruszył polską przestrzeń powietrzną w pobliżu Ukrainy"
+},
+"c77bfd47f7eba71b": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.55,
+"powod": "Komentarz eksperta o wojnie hybrydowej po naruszeniach fińskiej przestrzeni; sam nie jest zdarzeniem, choć odnosi się do incydentów.",
+"tytul": "Ekspert: wojna hybrydowa budzi większy niepokój niż rakiety"
+},
+"24df2621b5ea2567": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Fińskie władze podejrzewają prowokację, ale to tylko hipoteza o pocisku; pretekst (oskarżenia ze strony Rosji) nie występuje. Właściwsza byłaby hybryda (naruszenie przestrzeni).",
+"tytul": "Rosyjski pocisk nad Finlandią. Helsinki podejrzewają prowokację Kremla"
+},
+"13b1adf6908da385": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Krótka informacja o naruszeniu polskiej przestrzeni przez rosyjskiego drona, bez szczegółów.",
+"tytul": "Rosyjski dron naruszył przestrzeń powietrzną Polski"
+},
+"43918795fdec77e4": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Oficjalne potwierdzenie naruszenia o 19.24 i znalezienie drona; intencja nieustalona.",
+"tytul": "Przestrzeń powietrzna Polski naruszona. Kosiniak-Kamysz: Znaleziono dron"
+},
+"2b7468e8d782c1c1": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Dron znaleziony 13 km od Hrubieszowa po ok. 2,5 min w polskiej przestrzeni; incydent realny, bez dowodów celowości.",
+"tytul": "Odnaleziono drona, który naruszył polską przestrzeń. Jest potwierdzenie szefa MON"
+},
+"c9eb5b9487a5da67": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Alarm i poderwanie obrony w Lubelskiem to działania własne wobec rosyjskich uderzeń na Ukrainę; to nie atak na NATO, więc krytyczna etykieta jest fałszywa. Najwyżej pośrednie ryzyko naruszeń przestrze",
+"tytul": "Poland issues air raid alert in Lublin Voivodeship and scrambles air defence amid Russian strikes"
+},
+"d8aad28a0ac383cc": {
+"ts": "2026-12-26T21:31+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Finlandia zgłasza kolejne podejrzenie naruszenia przestrzeni, wszczęto śledztwo; poprzednio zestrzelono podejrzany pocisk. Powtarzalność zwiększa wagę, intencja niepotwierdzona.",
+"tytul": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
+},
+"c3cc30d4bec9499b": {
+"ts": "2026-12-26T23:32+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjski dron naruszył polską przestrzeń podczas nalotu na Ukrainę; realne naruszenie przestrzeni przez przeciwnika, ale kontekst (nalot na Ukrainę) wskazuje raczej na efekt uboczny niż celowe uderzen",
+"tytul": "Rosyjski dron naruszył polską przestrzeń powietrzną koło Hrubieszowa"
+},
+"5da51b08ef27506c": {
+"ts": "2026-12-26T23:32+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Naruszenie przestrzeni przez rosyjski dron; polska armia dopuszcza, że było nieumyślne, więc sygnał słabszy, ale kategoria naruszeń przestrzeni pasuje.",
+"tytul": "Rosyjski dron wleciał w przestrzeń powietrzną Polski"
+},
+"b87fb1f27573e6ad": {
+"ts": "2026-12-26T23:32+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Zgłoszone naruszenia przestrzeni powietrznej Polski i Finlandii przez rosyjskie wojsko; pasuje do naruszeń przestrzeni, intencja niejasna, a nagłówek dodaje obawy o rozszerzenie wojny.",
+"tytul": "Poland and Finland report new Russian military airspace violations"
+},
+"8392b5acf323367a": {
+"ts": "2026-12-26T23:32+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Rosyjski dron naruszył polską przestrzeń i się rozbił; naruszenie przestrzeni przez przeciwnika, brak dowodów na celowość.",
+"tytul": "Russian drone violates Polish airspace before crashing, officials say"
+},
+"50fa2489f4bc538a": {
+"ts": "2026-12-27T01:32+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjski dron naruszył przestrzeń Polski i udaremniono spisek sabotażowy – klasyczny sygnał działań hybrydowych przeciwnika; źródło wtórne (agregator), więc nieco niższa pewność.",
+"tytul": "Poland Reports Russian Drone Incursion and Foils Sabotage Plot"
+},
+"6991a9d8149b5307": {
+"ts": "2026-12-27T01:32+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Udaremniony podpalenie powiązane z Rosją, wymierzone w dostawy dla Ukrainy – sabotaż hybrydowy; strona działająca to przeciwnik, Polska tylko go zatrzymała. Źródło wtórne.",
+"tytul": "Poland Foils Russian-Linked Arson Plot Targeting Ukraine Supplies"
+},
+"2a9ffb8d8a5209bc": {
+"ts": "2026-12-27T01:32+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Rosyjski dron rozbił się w pobliżu granicy z Ukrainą; nie wiadomo, czy to celowe naruszenie, czy skutek ataku na Ukrainę (zbłąkany dron). Nadal sygnał hybrydowy/ryzyka przestrzeni powietrznej, ale int",
+"tytul": "Poland Reports Russian Drone Crash Near Ukrainian Border"
+},
+"77c72e7ce39b3199": {
+"ts": "2026-12-27T01:32+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Wojsko Polskie potwierdza naruszenie przestrzeni powietrznej przez rosyjskiego drona; fakt naruszenia jest pewny, intencja (celowa prowokacja czy błąd) nieustalona.",
+"tytul": "Polish Army Says Airspace Breached By Russian Drone"
+},
+"5695ff767e972d00": {
+"ts": "2026-12-27T06:40+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Naruszenie polskiej przestrzeni przez dron, w nagłówku nie podano pochodzenia; prokuratura bada sprawę po odnalezieniu obiektu. Formalnie incydent pasuje do hybrydy, ale brak dowodu celowości.",
+"tytul": "Dron naruszył polską przestrzeń powietrzną. Nowe informacje prokuratury po odnalezieniu obiektu"
+},
+"034f8d8197b35417": {
+"ts": "2026-12-27T06:40+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Dron prawdopodobnie rosyjski spadł w Polsce (informacja ministra obrony). Pochodzenie niepotwierdzone, brak oznak celowego ataku, więc to słaby sygnał hybrydowy.",
+"tytul": "Dron spadł w południowo-wschodniej Polsce, prawdopodobnie rosyjski"
+},
+"63d62ae7cc1491a2": {
+"ts": "2026-12-27T06:40+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.45,
+"powod": "Rosyjski dron w polskiej przestrzeni, ale według źródła prawdopodobnie zboczył z kursu przez ukraińską walkę radioelektroniczną. Raczej incydent niecelowy niż działanie ofensywne; kategoria dopuszczal",
+"tytul": "Polska poinformowała o wtargnięciu rosyjskiego drona do jej przestrzeni powietrznej"
+},
+"ae00111a8d62adf4": {
+"ts": "2026-12-27T06:40+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "Zbiorczy przegląd dnia. Wątek drona to ten sam incydent co w pozostałych pozycjach (bez cech celowości). Zawieszenie broni na Ukrainie zakończyło się, więc to nie jest sygnał deeskalacji. Wzmianka o R",
+"tytul": "Pięć rzeczy, które warto dziś wiedzieć"
+},
+"deee908ef7a8cd02": {
+"ts": "2026-12-27T06:40+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.45,
+"powod": "Ten sam incydent: rosyjski dron, możliwa przyczyna to ukraińska walka radioelektroniczna, spadł koło Hrubieszowa. Naruszenie przestrzeni jest faktem, ale brak przesłanek celowego działania.",
+"tytul": "Poland reports violation of its airspace by Russian drone"
+},
+"dee21e9005f2a9b4": {
+"ts": "2026-12-27T08:41+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjski dron rozbił się w Polsce, co jest naruszeniem przestrzeni powietrznej i elementem działań hybrydowych. Ukraińska walka elektroniczna zakłóciła jego lot, ale to nie zmienia charakteru sygnału.",
+"tytul": "Flight of Russian drone that crashed in Poland disrupted by Ukrainian electronic warfare – Polish defence minister"
+},
+"9bb8e472f0de6da0": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Podpalenia szkół w Norwegii to przestępczość pospolita, bez związku z Rosją; regułowa kategoria 'hybryda' to fałszywy alarm.",
+"tytul": "Wzrost liczby pożarów szkół – 80 procent to podpalenia"
+},
+"6190a0581c1dbc88": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski dron wleciał w polską przestrzeń i spadł; naruszenie przestrzeni, ale intencja niejasna (prawdopodobnie efekt wojny w Ukrainie). Mołdawia: obiekty z Ukrainy, bez przypisania.",
+"tytul": "Russian Drone Crashes in Poland; Moldova Reports 2 Airspace Violations"
+},
+"ec2c71b6662efdc1": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Dron prawdopodobnie rosyjski, rozbił się w południowo-wschodniej Polsce; naruszenie przestrzeni o niejasnej intencji.",
+"tytul": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says"
+},
+"c03e211d57f4e547": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Naruszenie polskiej przestrzeni przez rosyjskiego drona, intencja niepotwierdzona.",
+"tytul": "Polish airspace breached by Russian drone, officials say"
+},
+"043fed87e6194444": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski dron pod Hrubieszowem; prokuratura wskazuje ślady możliwej eksplozji, ale brak dowodu celowego ataku.",
+"tytul": "Rosyjski dron w Polsce. „Mogło dojść do eksplozji”"
+},
+"1220d2c3c6b0f8ea": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski dron naruszył polską przestrzeń i spadł; intencja nieustalona.",
+"tytul": "Russian Drone Crashes After Entering Polish Airspace"
+},
+"acc9e97640e7bbb9": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Powtórzenie tego samego zdarzenia: naruszenie przestrzeni przez rosyjskiego drona.",
+"tytul": "Russian Drone Crashes in Poland After Airspace Violation"
+},
+"d9b0ae12a6e969c0": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "To samo zdarzenie w sensacyjnym ujęciu tabloidu; naruszenie przestrzeni potwierdzone, intencja niejasna.",
+"tytul": "Russia breaches Poland's airspace: Drone crashes in village amid growing fears of conflict on Nato territory"
+},
+"196084ca8b05f84c": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Wstępne ustalenia śledztwa: brak zagrożeń chemicznych, radiologicznych i pirotechnicznych; naruszenie przestrzeni bez oznak ataku.",
+"tytul": "Poland reveals initial findings from investigation at site where Russian drone crashed"
+},
+"ea22ef5dc563ef4c": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Analiza: prawdopodobnie Gierań-5 (dron/pocisk) naruszył polską przestrzeń; typ środka nie przesądza o intencji.",
+"tytul": "Rosyjski dron pod Hrubieszowem. Czym jest Gierań-5?"
+},
+"e36bc7e336e1cc22": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Wojsko Polskie wskazuje na zakłócenia ze strony Ukrainy jako przyczynę wlotu; raczej uboczny skutek wojny niż celowa prowokacja.",
+"tytul": "Russia-Ukraine War: Polish Army Says Russian Drone Breached Poland's Airspace, Blames Ukrainian Jamming, Weeks After Russian Missiles Crashe"
+},
+"aa0785678f531fa3": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.75,
+"powod": "Podniesienie gotowości obrony powietrznej przez Polskę to reakcja obronna strony własnej, nie wskaźnik ataku. Sam incydent z dronem opisują inne pozycje.",
+"tytul": "Poland puts air defences on alert after Russian drone crash"
+},
+"e17cac93ec1cde59": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Polska zamyka loty z Rzeszowa w reakcji na rosyjskie uderzenia na Ukrainę; to środek ostrożności strony własnej, a nie atak na NATO. Kategoria krytyczna jest fałszywa.",
+"tytul": "Poland Grounds Rzeszow Flights as Russia Resumes Strikes on Ukraine"
+},
+"e655b4ac878839f7": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Dron wleciał w polską przestrzeń i spadł pod Hrubieszowem; w tytule brak przypisania, ale to to samo zdarzenie co rosyjski dron.",
+"tytul": "Drone enters Polish airspace and crashes near Hrubieszów, Poland"
+},
+"86c06cc8ab03de2e": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Polska: rosyjski dron rozbił się na jej terytorium; naruszenie bez ustalonej intencji.",
+"tytul": "Poland says Russian drone crashed on its territory"
+},
+"3acdbd9e993bdc89": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski dron wleciał do Polski i spadł; to samo zdarzenie.",
+"tytul": "Russian drone crashes in Poland after entering the country's airspace | World News"
+},
+"b155c90402240544": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Polska i Finlandia zgłaszają kolejne naruszenia przestrzeni przez rosyjskie wojsko; powtarzalność wzmacnia sygnał, ale intencja niejasna.",
+"tytul": "Poland and Finland report new Russian military airspace violations"
+},
+"0af033b1a37011d4": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Wojsko Polskie: przestrzeń naruszył rosyjski dron; intencja nieustalona.",
+"tytul": "Polish Army Says Airspace Breached by Russian Drone"
+},
+"3bc97be176fa6bd7": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "To samo zdarzenie: naruszenie polskiej przestrzeni przez rosyjskiego drona.",
+"tytul": "Polish airspace breached by Russian drone, army says"
+},
+"4d8025978b33111d": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Polska podnosi gotowość obrony powietrznej podczas rosyjskiego ataku na Ukrainę; to działanie obronne, a atak dotyczy Ukrainy, nie NATO. Kategoria krytyczna jest fałszywa.",
+"tytul": "Poland puts air defenses on alert as Russia launches massive attack on Ukraine - RBC-Ukraine"
+},
+"a98d865a7ce226d7": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Polska: rosyjski dron rozbił się na jej terytorium; intencja nieustalona.",
+"tytul": "Poland says Russian drone crashed on its territory"
+},
+"d384c67f8af1f850": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Wojsko wskazuje, że wlot rosyjskiego drona najpewniej wynikał z działań ukraińskich (zakłócanie), czyli nie była to celowa akcja.",
+"tytul": "Polish military: Russian drone violated Polish airspace, most likely entered due to actions of Ukrainian forces"
+},
+"d40a6600e91c968b": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Zbiorczy serwis: rosyjski dron w Polsce i kolejne naruszenie w Finlandii; naruszenia przestrzeni bez jasnej intencji.",
+"tytul": "Latest news on the war in Ukraine. Poland: ‘Russian drone in our airspace’. Finland: another violation by Moscow"
+},
+"e147e036b8039243": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Kolejny wlot rosyjskiego drona; sformułowanie 'alert na wschodniej flance' jest medialne, a intencja nieustalona.",
+"tytul": "Fresh Russian Incursion Puts NATO's Eastern Flank On Alert As Drone Crashes In Poland"
+},
+"908bfb880511a55d": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Polska: rosyjski dron naruszył przestrzeń; to samo zdarzenie.",
+"tytul": "Ukraine-Russia war latest: Poland says Russian drone violated its airspace"
+},
+"26d59917dc3a6995": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Wojsko Polskie: naruszenie przestrzeni przez rosyjskiego drona; intencja nieustalona.",
+"tytul": "Polish army says airspace breached by Russian drone"
+},
+"311c2c4ef536f7e2": {
+"ts": "2026-12-27T12:05+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Finlandia zgłasza podejrzenie kolejnego naruszenia przestrzeni po zestrzeleniu rosyjskiego pocisku; sprawca niepotwierdzony, intencja niejasna.",
+"tytul": "Finland Reports New Suspected Airspace Violation After Russian Missile Downing"
+},
+"e9c2ee7afa76aa3a": {
+"ts": "2026-12-27T14:06+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Dron, który rozbił się w Polsce, według polskiego ministra prawdopodobnie rosyjski, więc to możliwe naruszenie przestrzeni powietrznej przez przeciwnika. Intencja niejasna (błąd, zagubienie, rozpoznan",
+"tytul": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says, World News"
+},
+"5c3155b6896e7287": {
+"ts": "2026-12-27T16:07+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Podejrzewany rosyjski dron rozbity w Polsce i zestrzelony pocisk manewrujący nad Finlandią to naruszenia przestrzeni NATO. Intencja (celowa prowokacja czy spillover z wojny w Ukrainie) nie jest ustalo",
+"tytul": "Kremlin’s war against Ukraine spills across Nato borders"
+},
+"a86be0d08e908c33": {
+"ts": "2026-12-27T16:07+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Fińska policja potwierdziła, że zestrzelony dron był rosyjski. To naruszenie przestrzeni powietrznej, ale brak informacji o celu lotu i o tym, czy było zamierzone.",
+"tytul": "Finlandia potwierdza: rosyjski dron zestrzelony"
+},
+"f295b1dd4b6d6fc9": {
+"ts": "2026-12-27T16:07+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Prokuratura podaje szczegóły dotyczące podejrzewanego rosyjskiego drona, który rozbił się w Polsce. Sprawa dotyczy naruszenia przestrzeni, a pochodzenie i intencja nie są jeszcze potwierdzone.",
+"tytul": "Prosecutors release new details after suspected Russian drone crashes in Poland"
+},
+"d7e41431cce977df": {
+"ts": "2026-12-27T16:07+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.4,
+"powod": "Zgłoszenie sygnalisty o rzekomym planie sabotażu kabli podmorskich przez rosyjski tankowiec cieni. Jest to niezweryfikowane, a statek został monitorowany przez Finlandię i sojuszników i opuścił region",
+"tytul": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the A"
+},
+"c3b602ec1d3121b0": {
+"ts": "2026-12-27T16:07+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Polski minister uznaje, że dron, który rozbił się w południowo-wschodniej Polsce, był prawdopodobnie rosyjski. To naruszenie przestrzeni, ale atrybucja jest wstępna i intencja nieustalona.",
+"tytul": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says"
+},
+"ab7a1779585eda50": {
+"ts": "2026-12-27T18:55+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Komentarz medialny o możliwych prowokacjach i naruszeniach przestrzeni powietrznej (dron w Polsce, Finlandia); sygnał hybrydowy pośredni, intencja Rosji niepotwierdzona, głównie spekulacja.",
+"tytul": "Media: Czy prowokacje na Boże Narodzenie pozwolą Putinowi sprawdzić gotowość do rozszerzenia wojny poza granice Ukrainy"
+},
+"8254dc7e405cb1f3": {
+"ts": "2026-12-27T18:55+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Uzbrojony rosyjski dron Geran-5 rozbił się na Lubelszczyźnie; to naruszenie przestrzeni, a nie budowanie pretekstu. Kategoria 'pretekst' nie pasuje, bo tekst to relacja ze śledztwa, a intencja (przypa",
+"tytul": "Rosyjski dron nad Polską: przypadek czy prowokacja? Śledczy badają miejsce upadku"
+},
+"3c57f138e9dd4bd8": {
+"ts": "2026-12-27T18:55+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.65,
+"powod": "Urzędnicy wskazują na odrzutowy dron Geran-5 jako obiekt, który spadł w Polsce; naruszenie przestrzeni, ale brak dowodów na celowość.",
+"tytul": "Urzędnicy: spadły w Polsce latający obiekt to najprawdopodobniej odrzutowy dron „Geran-5”"
+},
+"f6ae7699aa858c1e": {
+"ts": "2026-12-27T18:55+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Alarm lotniczy w Polsce w reakcji na rosyjski atak na zachodnią Ukrainę; to ostrożnościowy środek strony własnej, a nie atak na terytorium NATO. Ataki są wymierzone w Ukrainę, więc krytyczna etykieta ",
+"tytul": "Poland Issues Second Air Alert as Russia Attacks Western Ukraine"
+},
+"02f2fdfd243a56be": {
+"ts": "2026-12-27T18:55+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Prokuratura wiąże szczątki pod Hrubieszowem z dronem Geran-5 zakłóconym przez ukraińską walkę radioelektroniczną; wskazuje to raczej na zboczenie z kursu w trakcie ataku na Ukrainę niż na celowy atak,",
+"tytul": "Polish prosecutor's office believes Geran-5 drone crashed near Hrubieszów"
+},
+"f7879c9cffe7a258": {
+"ts": "2026-12-27T18:55+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Polska poderwała lotnictwo i uruchomiła obronę powietrzną w reakcji na rosyjskie uderzenia na Ukrainę; to działanie obronne strony własnej, nie wskaźnik ataku przeciwnika. Etykieta 'atak zbrojny na NA",
+"tytul": "Poland deployed air defenses and scrambled aircraft because of Russian strikes on Ukraine"
+},
+"d994e06322f2f285": {
+"ts": "2026-12-27T20:56+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Naruszenia przestrzeni powietrznej przez rosyjskie drony w kilku krajach, w tym prawdopodobny upadek drona w Polsce i naruszenie w Finlandii, to sygnał hybrydowy. FT ocenia, że Putin może testować rea",
+"tytul": "„Financial Times”: Putin może świadomie testować gotowość NATO do reakcji"
+},
+"e48768545a6994e3": {
+"ts": "2026-12-27T20:56+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Estonia umacnia własną granicę z Rosją betonowymi blokami i drutem kolczastym w obawie przed sabotażem. To działanie obronne strony własnej, a nie działanie przeciwnika. Wzmianka o obawach przed sabot",
+"tytul": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears"
+},
+"7f392bd15a610aaa": {
+"ts": "2026-12-27T23:14+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjskie uderzenia na Ukrainę; drony rozbiły się na terytorium Polski i Mołdawii. Naruszenie przestrzeni sojuszniczej to sygnał hybrydowy, choć nie jest jasne, czy było celowe, czy to efekt uboczny a",
+"tytul": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions"
+},
+"6516418d8584ed69": {
+"ts": "2026-12-27T23:14+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"wojska_granica"
+],
+"pewnosc": 0.5,
+"powod": "Białoruś wysłała wojska do granicy z Ukrainą. Dotyczy to granicy ukraińskiej, nie polskiej ani bałtyckiej, więc waga dla regionu jest ograniczona. Tytuł jest pytaniem, bez potwierdzonej intencji ataku",
+"tytul": "Is Belarus preparing to attack Ukraine? Why Minsk has sent troops to the border"
+},
+"efd3dfb8a73f08b9": {
+"ts": "2026-12-28T05:30+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Felieton opiniotwórczy o nastrojach i polityce; brak konkretnego sygnału zagrożenia ze strony Rosji ani ostrzeżenia wywiadu.",
+"tytul": "Marek A. Cichocki: Jak nie zwariować od nadmiaru pesymizmu w 2027 roku"
+},
+"b5a6a319e7419e25": {
+"ts": "2026-12-28T05:30+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.75,
+"powod": "Debata w Danii o prywatnej ochronie infrastruktury krytycznej to działanie obronne strony własnej. Sabotaż jest tylko tłem, nie opisuje konkretnego incydentu przeciwnika.",
+"tytul": "Czy potrzebujemy prywatnych, uzbrojonych ochroniarzy w Danii?"
+},
+"74562e29e4d93331": {
+"ts": "2026-12-28T05:30+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rosyjski dron wleciał w polską przestrzeń powietrzną, a to naruszenie jest sygnałem hybrydowym. Aktywacja systemu wczesnego ostrzegania to reakcja obronna Polski. Intencja drona nie jest znana (celowa",
+"tytul": "Early warning system was activated before Russian drone entered Polish airspace, governor says"
+},
+"5107ac3b308b9753": {
+"ts": "2026-12-28T05:30+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Podejrzewany rosyjski dron rozbił się w Polsce, a prokuratura ujawnia szczegóły śledztwa. Incydent pasuje do hybrydy, ale przypisanie i intencja nie są potwierdzone.",
+"tytul": "Prosecutors release new details after suspected Russian drone crashes in Poland"
+},
+"d6866198d17d5ec2": {
+"ts": "2026-12-28T07:33+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Prokuratura wskazuje, że dron, który spadł w południowo-wschodniej Polsce, to prawdopodobnie rosyjski Geran-5 z napędem odrzutowym. Oznacza to naruszenie przestrzeni powietrznej Polski przez rosyjski ",
+"tytul": "UAV that crashed in southeastern Poland was likely Russian Geran-5 jet-powered drone, prosecutors say"
+},
+"a5e9688e16ccddce": {
+"ts": "2026-12-28T10:42+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.85,
+"powod": "Rosyjski dron naruszył polską przestrzeń powietrzną – to sygnał hybrydowy ze strony przeciwnika. Zapowiedź odpowiedzi Sikorskiego jest reakcją strony własnej, ale samo naruszenie pasuje do kategorii.",
+"tytul": "MSZ Polski: naruszenie przestrzeni powietrznej Polski nie pozostanie bez odpowiedzi"
+},
+"f68551998c42ae10": {
+"ts": "2026-12-28T10:42+00:00",
+"strona": "neutralna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Ograniczenia FAA dotyczą lotów na Kubę po ataku USA; nie dotyczą przestrzeni nad Polską ani państw bałtyckich i nie są sygnałem zagrożenia ze strony Rosji.",
+"tytul": "Ograniczenia lotów na Kubę po ataku USA. Co z wycieczkami polskich turystów?"
+},
+"4123bdd1deebce14": {
+"ts": "2026-12-28T10:42+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Roczne podsumowanie wydarzeń na Łatgalii. Wzmianka o dronach to tło retrospektywne, bez konkretnego, aktualnego incydentu przypisanego przeciwnikowi.",
+"tytul": "Jaki był rok 2026 na Łatgalii? Dziennikarze przypominają wydarzenia minionego roku"
+},
+"a9c40b13051b324f": {
+"ts": "2026-12-28T10:42+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Najnowsze wtargnięcie rosyjskiego drona w polską przestrzeń to incydent hybrydowy. Reakcja Warszawy i wezwanie do wzmocnienia obrony powietrznej to działania strony własnej, nie wskaźnik ataku.",
+"tytul": "Sikorski: Polska reaguje na najnowsze wtargnięcie rosyjskiego drona w jej przestrzeń powietrzną"
+},
+"ce18158769e21c3f": {
+"ts": "2026-12-28T12:45+00:00",
+"strona": "neutralna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.97,
+"powod": "Sprawa administracyjna dotycząca litewskich bezrobotnych pracujących za granicą. Nie ma związku z zagrożeniem wojskowym, więc przypisanie 'retoryka' to fałszywy alarm.",
+"tytul": "Bezrobotni z Litwy pracowali za granicą: złapanych czekają nieprzyjemne konsekwencje"
+},
+"0606e2d9e9e19417": {
+"ts": "2026-12-28T12:45+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.9,
+"powod": "Rosyjska Służba Wywiadu Zagranicznego (SWR) publicznie grozi, że w razie wojny z NATO Polska i Rumunia byłyby pierwszym celem uderzeń odwetowych. To groźba słowna przeciwnika wobec Polski i sygnał ret",
+"tytul": "Groźby rosyjskiego wywiadu. W razie wojny z NATO Polska ma być pierwszym celem"
+},
+"d5ea82afc0fd8b91": {
+"ts": "2026-12-28T16:47+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Nagłówek dotyczy sporu w Polsce o skuteczność obrony powietrznej po wtargnięciu rosyjskiego drona. Wypowiedzi generała to komentarz strony własnej, a nie nowe działanie przeciwnika. Kategoria 'hybryda",
+"tytul": "Spór w sprawie obrony nieba nad Polską. Gen. Nowak odpowiada"
+},
+"6d41f906c2f15b12": {
+"ts": "2026-12-28T18:49+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda",
+"retoryka"
+],
+"pewnosc": 0.6,
+"powod": "Putin publicznie odrzuca polskie oskarżenia o rosyjskim dronie, który spadł pod Hrubieszowem. Sam incydent z dronem to naruszenie przestrzeni (hybryda), ale nagłówek opisuje komentarz Putina. Retoryka",
+"tytul": "Władimir Putin skomentował sprawę drona, który spadł w Polsce"
+},
+"412fb4b71d9f367d": {
+"ts": "2026-12-28T18:49+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Putin zaprzecza naruszeniu polskiej przestrzeni powietrznej przez rosyjski dron. Zaprzeczenie nie jest groźbą ani ultimatum, więc retoryka nie pasuje. Hybryda zostaje tylko ze względu na samo naruszen",
+"tytul": "Putin zaprzecza, że rosyjski dron wleciał nad Polskę. Incydent w Finlandii potwierdził"
+},
+"abc81fc7ef72db7b": {
+"ts": "2026-12-28T18:49+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda",
+"deeskalacja"
+],
+"pewnosc": 0.55,
+"powod": "Rosyjski pocisk Ch-101 naruszył przestrzeń powietrzną Finlandii, co formalnie pasuje do naruszeń przestrzeni. Putin przeprosił, co wskazuje raczej na incydent niż zamierzony atak i jest łagodzącym syg",
+"tytul": "Stubb says Putin apologised to Finland for airspace violation by Russian missile"
+},
+"c6129a6b0556b66e": {
+"ts": "2026-12-28T21:49+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"ostrzezenia_sojusznikow"
+],
+"pewnosc": 0.7,
+"powod": "Ukraina (partner) ostrzega przed kolejnym zmasowanym atakiem na Ukrainę i rozmawia z szefem polskiego MSZ. Ostrzeżenie dotyczy Ukrainy, nie Polski. Sygnał ma wartość pośrednią, bo wskazuje na trwającą",
+"tytul": "Ukraina ostrzega przed kolejnym zmasowanym atakiem Rosji. Sybiha rozmawiał z Sikorskim"
+},
+"d6217f0c055f7135": {
+"ts": "2026-12-28T21:49+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Szwedzki komentarz opiniotwórczy (debata) wzywający do przestawienia gospodarki na wojenną. To głos strony własnej o przygotowaniach obronnych, a nie ostrzeżenie wywiadu ani sygnał działań przeciwnika",
+"tytul": "DN Debata. „Szwecja i Europa muszą przestawić się na gospodarkę wojenną”"
+},
+"3134e065c4288eed": {
+"ts": "2026-12-28T21:49+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"pretekst"
+],
+"pewnosc": 0.55,
+"powod": "Putin publicznie zaprzecza wlotowi drona i odrzuca oskarżenia Warszawy. Sam nagłówek to wypowiedź, nie nowe naruszenie przestrzeni, więc kategoria 'hybryda' nie pasuje do tej pozycji (dotyczy wcześnie",
+"tytul": "Putin zaprzecza, że rosyjski dron wleciał do Polski"
+},
+"a047f275d7ff81a0": {
+"ts": "2026-12-28T21:49+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"pretekst"
+],
+"pewnosc": 0.55,
+"powod": "Putin oskarża Polskę o kłamstwo w sprawie drona. To reakcja słowna na wcześniejszy incydent, a nie nowe naruszenie przestrzeni, więc 'hybryda' nie pasuje. Odwracanie oskarżeń może wspierać narrację o ",
+"tytul": "Putin zarzuca Polsce kłamstwo. Wskazuje na incydent z dronem"
+},
+"255920bc9e9ef459": {
+"ts": "2026-12-28T23:50+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjski dron rozbił się w Polsce koło Hrubieszowa, bez ofiar. To naruszenie przestrzeni powietrznej pasujące do hybrydy. Nie wiadomo, czy było celowe, czy był to błąd lub zbłąkany dron, więc intencja",
+"tytul": "Did a Russian drone crash in Poland? Yes, near Hrubieszów; no one was hurt, Polish officials say"
+},
+"fe16cf7bd523d7f6": {
+"ts": "2026-12-29T01:49+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"przestrzen_transport"
+],
+"pewnosc": 0.8,
+"powod": "Polska (strona własna) dwukrotnie zawiesiła loty w reakcji na rosyjskie ataki na Ukrainę; to środek ostrożności dotyczący przestrzeni powietrznej, a nie atak na terytorium NATO. Reguła 'Atak zbrojny n",
+"tytul": "Poland twice suspends flights amid Russian attacks on Ukraine"
+},
+"019984b46655f9d6": {
+"ts": "2026-12-29T08:48+00:00",
+"strona": "neutralna",
+"intencja": "ofensywna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Zwykłe oszustwo phishingowe (podszywanie się pod PGE) motywowane finansowo; to nie jest cyberatak państwowy na infrastrukturę ani budowanie pretekstu. Słowo 'pretekst' w leadzie to fałszywy trop słown",
+"tytul": "Oszuści podszywają się pod PGE. Obiecują zwrot pieniędzy"
+},
+"f26846501f1f8266": {
+"ts": "2026-12-29T08:48+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"ostrzezenia_sojusznikow"
+],
+"pewnosc": 0.7,
+"powod": "Ukraiński szef MSZ ostrzega partnera (Polskę) przed spodziewanym zmasowanym atakiem Rosji; działa strona sojusznicza, a ostrzeżenie dotyczy Ukrainy, nie bezpośrednio Polski. Kategoria pasuje jako ostr",
+"tytul": "Sybiha ostrzega przed zmasowanym atakiem Rosji. Rozmawiał z Sikorskim"
+},
+"de9ddf2d525d52b1": {
+"ts": "2026-12-29T08:48+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Estońscy politycy wzywają do reakcji na rosyjskie testowanie granic NATO; to retoryka strony własnej, nie kremlowska. Pośrednio potwierdza rosyjskie prowokacje, ale sam nagłówek nie opisuje konkretneg",
+"tytul": "Estonian politicians: Russian boundary-testing demands a response"
+},
+"0829d1a00049ecb9": {
+"ts": "2026-12-29T08:48+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.85,
+"powod": "Rosja grozi, że niemieckie radary w Polsce i Rumunii dostaną pierwszy odwetowy cios; to groźba wobec infrastruktury NATO na terytorium Polski, czyli retoryka odstraszająca/ultimatum ze strony przeciwn",
+"tytul": "Russia warns German radar in Poland, Romania will receive the first retaliatory blow"
+},
+"21b0d77221f54031": {
+"ts": "2026-12-29T10:51+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"ostrzezenia_sojusznikow",
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Finlandia wzmacnia obronę antydronową (działanie obronne strony własnej). Sygnałem zagrożenia ze strony przeciwnika jest wcześniejszy incydent z rosyjskim pociskiem manewrującym, który naruszył fińską",
+"tytul": "Niepokój na północnej flance NATO. Finlandia rozbudowuje system antydronowy"
+},
+"5279ed8ef5c4b581": {
+"ts": "2026-12-29T10:51+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Opinia w szwedzkiej debacie o reformie polityki obronnej, czyli komentarz strony własnej, nie działanie przeciwnika. Wzmianka o „pretekście” Rosji do ataku na sąsiadów to ocena autora, a nie wskazany ",
+"tytul": "DN Debata. „Po ataku na Kubę rząd musi szybko wzmocnić obronność Szwecji”"
+},
+"4b5055b363e9dbcd": {
+"ts": "2026-12-29T12:53+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjski dron spadł w Polsce (naruszenie przestrzeni, incydent hybrydowy); intencja nieustalona, może to być błąd lub prowokacja. Wypowiedź Tuska jest reakcją strony własnej, ale sygnałem zagrożenia p",
+"tytul": "Tusk: dron, który spadł w Polsce w czasie świąt Bożego Narodzenia, był rosyjski, dowody trafią do Kremla"
+},
+"968414917f773792": {
+"ts": "2026-12-29T12:53+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka",
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Raport interpretuje przeprosiny Putina jako zawoalowaną groźbę nuklearną, co jest retoryką odstraszania. Rosyjski pocisk manewrujący naruszył przestrzeń Finlandii, więc kategoria hybryda też pasuje. I",
+"tytul": "Raport: rosyjskie przeprosiny mogły być groźbą użycia broni jądrowej"
+},
+"7de52cc517be2e6f": {
+"ts": "2026-12-29T12:53+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.8,
+"powod": "Putin w rozmowie z rosyjskimi mediami państwowymi wystosował według ISW zawoalowaną groźbę nuklearną wobec Finlandii. To klasyczna retoryka nacisku, bez wskazania konkretnych działań wojskowych.",
+"tytul": "ISW: Putin wystosował zawoalowaną groźbę nuklearną wobec Finlandii"
+},
+"bb54566cfa10c166": {
+"ts": "2026-12-29T12:53+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Nagłówek relacjonuje odpowiedź premiera Tuska: służby ustaliły, że dron był rosyjski, a dowody trafią na Kreml. Działanie dotyczy strony własnej (retoryka i dyplomacja), ale opisuje incydent hybrydowy",
+"tytul": "„Dowody wyślę na Kreml”. Tusk odpowiada Putinowi"
+},
+"0d2d1dcd1ea5659f": {
+"ts": "2026-12-29T14:55+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjska groźba ataku na radary w Polsce i Rumunii wspierające Ukrainę to ostrzeżenie słowne, a nie działanie zbrojne. Pasuje do retoryki Kremla. Nie ma oznak przygotowań do ataku, więc 'atak zbrojny ",
+"tytul": "Russia Threatens to Attack Radars in Poland and Romania That Support Ukraine"
+},
+"812c8288da973bb0": {
+"ts": "2026-12-29T14:55+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda",
+"pretekst"
+],
+"pewnosc": 0.5,
+"powod": "Tusk (strona własna) komentuje rosyjską próbę podziału NATO: przeprosiny wobec Finlandii za incydent z pociskiem przy jednoczesnym zaprzeczaniu rozbiciu się drona w Polsce. Kategoria 'hybryda' pasuje ",
+"tytul": "Tusk explains danger of Stubb's call with Putin, who apologised for missile"
+},
+"f886dfd5671c9f64": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Tusk (strona własna) ostrzega przed rosyjskimi próbami podziału NATO; to komentarz do naruszeń przestrzeni powietrznej, które są sygnałem hybrydowym przeciwnika, ale sam nagłówek to wypowiedź, nie now",
+"tytul": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations"
+},
+"7ac44a23b74bf449": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Duplikat nagłówka 0; ostrzeżenie Tuska o rosyjskich próbach dzielenia NATO w związku z naruszeniami przestrzeni.",
+"tytul": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations"
+},
+"ecde9102142f41a1": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Rosyjska rakieta w przestrzeni powietrznej Finlandii to naruszenie przez przeciwnika; intencja niejasna (możliwy błąd lub celowa prowokacja). Czat eksperta to komentarz.",
+"tytul": "Czat z ekspertem wojskowym o sytuacji bezpieczeństwa po rosyjskim naruszeniu przestrzeni powietrznej Finlandii"
+},
+"3b2ff50968c65805": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.55,
+"powod": "Powtórzenie ostrzeżenia Polski o próbach podziału NATO po naruszeniach przestrzeni; sygnał hybrydowy pośredni.",
+"tytul": "Russia trying to ‘divide’ NATO allies over airspace violations, warns Poland"
+},
+"5d00fc6edb1a90c6": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "sojusznicza",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Komentarz Frieda o decyzji Trumpa wobec Kuby; dotyczy USA, nie ma związku z pretekstem Rosji wobec Polski/regionu.",
+"tytul": "\"Pretekst był słaby\". Były ambasador USA ocenia decyzję Trumpa"
+},
+"28badc8ecaac93fd": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda",
+"retoryka"
+],
+"pewnosc": 0.65,
+"powod": "Putin odrzuca polskie oskarżenia o drona i tłumaczy rakietę w Finlandii; zdarzenia hybrydowe z towarzyszącą retoryką zaprzeczenia.",
+"tytul": "Putin dismisses Poland’s Russian drone claim, explains missile incursion into Finland | Videos"
+},
+"ef73acc743ae203f": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.75,
+"powod": "Rosyjski wywiad grozi konsekwencjami Polsce i Rumunii za udział w operacjach; groźba słowna, bez dowodu działań.",
+"tytul": "Russian Intelligence: Poland, Romania have become involved in military operations, must face consequences"
+},
+"c556a9ef27ece476": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjski dron rozbił się w Polsce, Mołdawia zgłasza kolejne naruszenia; realne naruszenia przestrzeni, intencja niejasna (spillover z ataków na Ukrainę lub celowe).",
+"tytul": "Russian drone crashes in Poland, while Moldova reports two more airspace violations – Rubryka"
+},
+"99ca2c3787821ac2": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Dron z głowicą w polskiej przestrzeni to poważne naruszenie; brak przesłanek, czy było celowe.",
+"tytul": "NATO Alarm: Russian Warhead-Carrying Drone Enters Polish Airspace, Crashes Near Ukraine Border"
+},
+"37e61a0513ebba57": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Rosyjski dron rozbił się w Polsce po przechwyceniu samolotu; naruszenie przestrzeni, intencja niejasna.",
+"tytul": "Russian drone crashes in Poland hours after aircraft intercepted"
+},
+"0ba7a0762901f981": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [
+"gotowosc"
+],
+"pewnosc": 0.85,
+"powod": "Polska podnosi gotowość obrony powietrznej w reakcji na rosyjski atak na Ukrainę; to działanie obronne strony własnej, nie atak na NATO. Krytyczna etykieta 'atak zbrojny na terytorium NATO' nietrafna,",
+"tytul": "Poland raises air defense readiness amid Russian attack on Ukraine"
+},
+"285c082eae708b62": {
+"ts": "2026-12-29T16:57+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjski dron bojowy z głowicą rozbił się w południowo-wschodniej Polsce; realne naruszenie, intencja niejasna.",
+"tytul": "Russian combat drone carrying warhead crashes in southeastern Poland: Military police"
+},
+"ccbc07279dc82549": {
+"ts": "2026-12-29T18:52+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Polska identyfikuje rozbity dron jako rosyjski, co wskazuje na naruszenie przestrzeni powietrznej przez przeciwnika. Nagłówek nie rozstrzyga, czy był to celowy akt, czy błąd lub awaria, więc intencja ",
+"tytul": "Poland Says Crashed Drone Is Russian"
+},
+"16a985ea82fe88de": {
+"ts": "2026-12-29T20:53+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Retrospektywne podsumowanie roku incydentów (drony, sabotaż) na wschodniej flance NATO; opisuje działania hybrydowe przeciwnika, ale to przegląd, nie nowy sygnał. Sprawca nie jest wprost nazwany w nag",
+"tytul": "Drone incursions, sabotage and political turmoil: A year on NATO’s Baltic front"
+},
+"52c121138a4109f2": {
+"ts": "2026-12-29T20:53+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Główna akcja to wzmocnienie systemu radarowego przez Finlandię (działanie obronne strony własnej). Wcześniejsze naruszenia przestrzeni przez Rosję są tylko tłem, a sam nagłówek nie opisuje nowego incy",
+"tytul": "Po naruszeniach przestrzeni powietrznej Finlandia wzmacnia system radarowy"
+},
+"2bdf747ecf832da0": {
+"ts": "2026-12-30T06:40+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Lokalny pożar w piwnicy bloku w Wilnie, podejrzany o podpalenie to pojedynczy mężczyzna. Brak wskazania na rosyjskie służby, cel państwowy lub infrastrukturę krytyczną, więc to zwykłe zdarzenie krymin",
+"tytul": "W piwnicy wileńskiego bloku wybuchł pożar, podejrzany o podpalenie mężczyzna trafił do szpitala"
+},
+"e7bed85119f38584": {
+"ts": "2026-12-30T09:09+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.95,
+"powod": "Zwykły incydent kryminalny w Wilnie: podejrzany o podpalenie piwnicy to bezdomny, który sam ucierpiał. Brak wskazań na udział rosyjskich lub białoruskich służb, więc kategoria 'hybryda' (sabotaż) zost",
+"tytul": "Bezdomny z Wilna podejrzany o podpalenie piwnicy bloku – sam zatruł się dymem i trafił do szpitala"
+},
+"0ffcba6a6d205e31": {
+"ts": "2026-12-30T11:12+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.6,
+"powod": "Nagłówek Newsweeka opisuje rzekomą groźbę nuklearną Putina wobec Finlandii po incydencie z pociskiem. Działający to Putin (przeciwnik), a komunikat ma charakter słowny, więc kategoria retoryka pasuje.",
+"tytul": "Putin Issues Nuclear Threat to Finland After Missile Incursion: Analysts"
+},
+"7d8bba1aa134fd95": {
+"ts": "2026-12-30T13:13+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Komentarz byłego szefa fińskiego wywiadu o próbie podziału Finlandii i Polski przez Putina po incydencie z dronem. To ocena dyplomatyczno-informacyjna, nie nowy akt sabotażu ani naruszenia. Incydent z",
+"tytul": "Były szef fińskiego wywiadu o działaniu Putina: \"Wbić klin między Finów a Polaków\""
+},
+"e2488e085e979306": {
+"ts": "2026-12-30T13:13+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.93,
+"powod": "Niemiecka prokuratura wskazuje, że Moskwa zleciła dwóm obywatelom Łotwy podłożenie ładunków przy producencie komponentów do dronów. To rosyjski sabotaż na terenie państwa NATO, choć udaremniony.",
+"tytul": "Germany blames Russia for foiled arson attack on key defence supplier"
+},
+"c6246f2fcc1cd413": {
+"ts": "2026-12-30T15:15+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Zwykły incydent kryminalny w Wilnie: pożar w piwnicy wieżowca i akcja ratunkowa wobec mężczyzny podejrzanego o podpalenie. Brak jakichkolwiek wskazań na udział rosyjskich lub białoruskich służb, sabot",
+"tytul": "Strażacy ujawnili, jak w wieżowcu ratowali wilnianina podejrzanego o podpalenie"
+},
+"951cf2fa26e9a4b4": {
+"ts": "2026-12-30T17:22+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Białoruś buduje poligon przy granicy z Ukrainą, nie z Polską ani Bałtami. Sama infrastruktura nie jest koncentracją wojsk. Może służyć szkoleniu lub późniejszemu rozmieszczeniu, ale brak danych o obec",
+"tytul": "Białoruś buduje poligon wojskowy przy granicy z Ukrainą"
+},
+"c94ddc0e0d28727a": {
+"ts": "2026-12-30T19:23+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"wojska_granica"
+],
+"pewnosc": 0.6,
+"powod": "Rosja wzmacnia obecność w Kaliningradzie (do 4000 żołnierzy) po wzroście lotów transportowych; to ruch przeciwnika, ale w eksklawie, nie przy granicy z konkretnym celem ofensywnym. Wskaźnik wzmocnieni",
+"tytul": "Russia to Deploy Up to 4,000 Additional Troops to Kaliningrad, NATO General Says"
+},
+"02b383b6c29df937": {
+"ts": "2026-12-30T19:23+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"wojska_granica"
+],
+"pewnosc": 0.55,
+"powod": "Duplikat pozycji 0 (ta sama informacja od gen. NATO o przerzucie do 4000 żołnierzy do Kaliningradu); sygnał wzmocnienia wojsk, bez potwierdzenia celu ofensywnego.",
+"tytul": "Russia to redeploy up to 4,000 troops to Kaliningrad, says NATO general"
+},
+"6d312d22dd7fe217": {
+"ts": "2026-12-30T19:23+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.55,
+"powod": "Polska ostrzega, że Rosja chce podzielić sojuszników w sprawie naruszeń przestrzeni powietrznej; to komunikat strony własnej o działaniach politycznych Rosji, a nie opis konkretnego incydentu. Kategor",
+"tytul": "Russia trying to ‘divide’ NATO allies over airspace violations, warns Poland"
+},
+"529973eca11c9620": {
+"ts": "2026-12-31T07:48+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"wojska_granica"
+],
+"pewnosc": 0.7,
+"powod": "Rosja rozbudowuje infrastrukturę wojskową przy granicy z Estonią (działanie przeciwnika), co pasuje do koncentracji wojsk przy granicy. Ostrzeżenie gen. Herema to sygnał strony własnej, ale kategoria ",
+"tytul": "Rosja rozbudowuje bazy przy estońskiej granicy. Gen. Herem ostrzega NATO"
+},
+"4757cb25e6cb7d92": {
+"ts": "2026-12-31T11:15+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Komentarz łotewskiego politologa (strona własna/analityczna) o zachodnich obawach co do rozpadu Rosji; to nie jest retoryka ani ultimatum Kremla, tylko analiza zewnętrzna, więc kategoria 'retoryka' ni",
+"tytul": "Łotewski politolog: obawy o możliwy rozpad Rosji są korzystne dla Putina"
+},
+"fc1c586d295375ff": {
+"ts": "2026-12-31T11:15+00:00",
+"strona": "sojusznicza",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.6,
+"powod": "Poderwanie myśliwców przez Polskę i alarm w Finlandii to reakcje obronne strony własnej. Rosyjskie uderzenia są tu tłem, najpewniej na Ukrainie, a nagłówek nie wskazuje ataku na terytorium NATO. Kryty",
+"tytul": "Poland scrambles fighter jets and Finland on alert after massive Russia strikes"
+},
+"f04c19635ebee874": {
+"ts": "2026-12-31T15:18+00:00",
+"strona": "neutralna",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"pretekst",
+"retoryka"
+],
+"pewnosc": 0.6,
+"powod": "Komentarz analityczny o skutkach rosyjskiej propagandy przedstawiającej Estonię jako zagrożenie; to opis narracji budującej pretekst, a nie nowa deklaracja ani działanie Kremla. Sygnał pośredni, niski",
+"tytul": "Aimar Ventsel: What do they think about Estonia in Russia?"
+},
+"4147161e48ca4b87": {
+"ts": "2026-12-31T15:18+00:00",
+"strona": "wlasna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Polska wzmacnia obronę powietrzną, więc to działanie obronne strony własnej, a nie wskaźnik ataku. Atak na Ukrainę nie jest atakiem na terytorium NATO, więc flaga krytyczna jest błędna. Brak retoryki ",
+"tytul": "Poland has stepped up its air defense capabilities in response to Russia's attack on Ukraine"
+},
+"c8ea11cb8e8c7f46": {
+"ts": "2026-12-31T15:18+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.4,
+"powod": "Ultimatum wobec NATO (powrót do granic z 1997 r.) pasuje do retoryki Kremla, ale źródło to portal finansowy o niskiej wiarygodności, a nagłówek łączy je z niepotwierdzonym transportem lotniczym do Kal",
+"tytul": "Russia's historic ultimatum to NATO: \"Return to 1997 borders\" as 50 cargo planes land in Kaliningrad"
+},
+"3800e7937640ae86": {
+"ts": "2026-12-31T17:19+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"wojska_granica"
+],
+"pewnosc": 0.6,
+"powod": "Rosyjskie wzmocnienie sił w obwodzie kaliningradzkim (wg generała NATO) to ruch przeciwnika przy granicy z Polską i Litwą. Informacja pochodzi z drugiej ręki, a skala (4 tys.) jest umiarkowana, więc p",
+"tytul": "Putin to deploy additional 4,000 troops to Kaliningrad region - NATO general - RBC-Ukraine"
+},
+"b64a34e295f0a9a4": {
+"ts": "2026-12-31T17:19+00:00",
+"strona": "neutralna",
+"intencja": "obronna",
+"kategorie_ok": [],
+"pewnosc": 0.55,
+"powod": "Poderwanie myśliwców przez Polskę i alarm w Finlandii to reakcje obronne strony własnej, a nie atak na NATO. Rosyjskie uderzenia dotyczą zapewne Ukrainy, więc krytyczny znacznik „Atak zbrojny na teryt",
+"tytul": "Poland scrambles fighter jets and Finland on alert after massive Russia strikes"
+},
+"334f6c4f89446885": {
+"ts": "2026-12-31T19:20+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Wypowiedź Sikorskiego (strona własna) jest ironiczną odpowiedzią retoryczną na postulat Ławrowa. Nie jest to ultimatum ani groźba Kremla, więc kategoria 'retoryka' nie opisuje tu sygnału zagrożenia ze",
+"tytul": "Sikorski odpowiada Ławrowowi propozycją przekazania Ukrainie broni jądrowej"
+},
+"f74e4fe1c152f4ef": {
+"ts": "2026-12-31T19:20+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.9,
+"powod": "Rosyjski dron uderzeniowy naruszył polską przestrzeń powietrzną 26 grudnia, co jest naruszeniem przestrzeni. Nota protestacyjna MSZ to reakcja strony własnej. Intencja nieustalona (możliwy błąd nawiga",
+"tytul": "Rosyjski dron w polskiej przestrzeni. MSZ przekazało notę protestacyjną"
+},
+"da725ed51ad49aff": {
+"ts": "2026-12-31T21:20+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.8,
+"powod": "Nagłówek opisuje ripostę Sikorskiego (strona własna) na wcześniejsze żądanie Ławrowa dotyczące cofnięcia NATO do granic z 1997 r. Sama odpowiedź Polski nie jest sygnałem zagrożenia. Retoryka Ławrowa j",
+"tytul": "Polish foreign minister responds to Lavrov's idea of NATO returning to 1997 borders, suggesting Russia return Ukraine's nuclear weapons"
+},
+"aca912954de326bb": {
+"ts": "2027-01-01T05:35+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.5,
+"powod": "To komentarz do reakcji Putina na incydenty: rosyjski pocisk manewrujący naruszył przestrzeń Finlandii, a rosyjski dron spadł w Polsce. Same naruszenia przestrzeni pasują do 'hybryda', ale intencja je",
+"tytul": "„To jest rzecz, którą Rosjanie uwielbiają”. Dlatego Putin nie przeprosi Polski"
+},
+"add23870810ca91f": {
+"ts": "2027-01-01T09:37+00:00",
+"strona": "neutralna",
+"intencja": "szkoleniowa",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Wywiad z polskim ochotnikiem o doświadczeniach z frontu w Ukrainie i lekcjach dla wojska. To materiał informacyjny, a nie sygnał przeciwnika. Słowo „mobilizacja” dotyczy ukraińskich rezerwistów, więc ",
+"tytul": "„Wojna to system”. Ochotnik o doświadczeniach z frontu, dronach i lekcjach dla wojska"
+},
+"7a71a1911a771b4a": {
+"ts": "2027-01-01T09:37+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"ostrzezenia_sojusznikow"
+],
+"pewnosc": 0.7,
+"powod": "Rosja odtwarza lotniska w pobliżu granicy NATO, a ostrzega Estonia, czyli sojusznik. Działanie przeciwnika może wzmacniać jego zdolności na kierunku bałtyckim. Intencja nie jest jednoznaczna, bo może ",
+"tytul": "Russia Is Restoring World War II-Era Airfields Near NATO's Border, Estonia Warns"
+},
+"414e8eeb0af6d7cb": {
+"ts": "2027-01-01T14:38+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.7,
+"powod": "Nagłówek przedstawia groźbę Rosji wobec NATO w sprawie Kaliningradu i wzmiankę o Iskanderach „w pozycji”. To sygnał retoryczny i odstraszający, a nie koncentracja wojsk przy granicy. Iskandery stale s",
+"tytul": "Message received - Russia to NATO: \"Dare to touch Kaliningrad!\" - Harsh retaliation, Iskanders in position"
+},
+"8a48625be554a8e1": {
+"ts": "2027-01-01T16:40+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.8,
+"powod": "Rosyjski dron naruszył polską przestrzeń powietrzną 26 grudnia, co jest naruszeniem typu hybrydowego. Nota protestacyjna Polski to reakcja dyplomatyczna strony własnej, ale sam sygnał zagrożenia pocho",
+"tytul": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash"
+},
+"563610cb5cae154c": {
+"ts": "2027-01-01T16:40+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.75,
+"powod": "Groźby wobec NATO w sprawie Kaliningradu i wzmianka o Iskanderach to przekaz odstraszający i retoryczny, a nie koncentracja wojsk przy granicy. Kategoria wojska_granica nie pasuje: Kaliningrad to rosy",
+"tytul": "Message received - Russia to NATO: \"Dare to touch Kaliningrad!\" - Harsh retaliation, Iskanders in position"
+},
+"cfc37248c1629bf3": {
+"ts": "2027-01-01T18:40+00:00",
+"strona": "wlasna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.98,
+"powod": "Świąteczna tradycja łotewskich dzieci i ambasady w Londynie; to nie ewakuacja dyplomatów ani ostrzeżenie dla podróżnych, a przeciwnik nie występuje. Kategoria przypisana błędnie, prawdopodobnie przez ",
+"tytul": "Dekoracje wykonane przez łotewskie dzieci zdobią choinkę ambasady w Londynie"
+},
+"c910d55c5687d7ff": {
+"ts": "2027-01-01T20:41+00:00",
+"strona": "przeciwnik",
+"intencja": "retoryczna",
+"kategorie_ok": [
+"retoryka"
+],
+"pewnosc": 0.7,
+"powod": "Nagłówek przedstawia groźbę Rosji wobec NATO w sprawie Kaliningradu, z odwołaniem do Iskanderów, co jest typową retoryką odstraszania, a nie nowym ruchem wojsk. Kategoria 'wojska_granica' nie pasuje, ",
+"tytul": "Message received - Russia to NATO: \"Dare to touch Kaliningrad!\" - Harsh retaliation, Iskanders in position"
+},
+"a94d78e9fe00de8b": {
+"ts": "2027-01-02T00:42+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Działającym jest białoruski wywiad (prowokacja), a polski MON tylko reaguje dyplomatycznie. Kategoria 'pretekst' nie pasuje: to Polska oskarża Białoruś, a nie przeciwnik buduje pretekst do agresji. Na",
+"tytul": "Niebezpieczna prowokacja białoruskich służb. Szef MON: To absolutnie nieakceptowalne. Wezwiemy attaché obrony Białorusi"
+},
+"6bcad8576837cdbd": {
+"ts": "2027-01-02T10:58+00:00",
+"strona": "neutralna",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.85,
+"powod": "Dotyczy konfliktu Iran–sojusznicy USA na Bliskim Wschodzie; zamknięcia przestrzeni powietrznej dotyczą państw regionu, nie Polski ani Bałtów. Ostrzeżenie norweskiego MSZ to komunikat dla podróżnych w ",
+"tytul": "Iran odpowiada atakami na sojuszników USA na Bliskim Wschodzie"
+},
+"b8dc112cc46508cb": {
+"ts": "2027-01-02T12:59+00:00",
+"strona": "neutralna",
+"intencja": "administracyjna",
+"kategorie_ok": [],
+"pewnosc": 0.9,
+"powod": "Odwołania lotów wynikają z amerykańsko-izraelskich uderzeń na Iran, nie z działań Rosji ani Białorusi; to nie jest zamknięcie przestrzeni w regionie bałtyckim przez przeciwnika.",
+"tytul": "Odwołany lot z Wilna do Tel Awiwu, samolot lecący do Dubaju zawrócił"
+},
+"3d3e9e0f8c053412": {
+"ts": "2027-01-02T12:59+00:00",
+"strona": "wlasna",
+"intencja": "retoryczna",
+"kategorie_ok": [],
+"pewnosc": 0.7,
+"powod": "Komentarz polskiego generała (ekspert) o możliwych skutkach wojny USA z Iranem; to ocena ryzyka, nie działanie przeciwnika. Wzmianka o nasileniu działań hybrydowych jest hipotetyczna, a nie retoryką K",
+"tytul": "Wojna z Iranem może wpłynąć na bezpieczeństwo Polski. Gen. Polko wskazuje dwa zagrożenia"
+},
+"2a991c312c83260c": {
+"ts": "2027-01-02T12:59+00:00",
+"strona": "wlasna",
+"intencja": "administracyjna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Polska wysyła notę protestacyjną (działanie dyplomatyczne strony własnej), ale jej przedmiotem jest incydent z dronem, czyli sygnał hybrydowy przeciwnika. Kategoria pasuje do zdarzenia bazowego, nie d",
+"tytul": "Poland Sends Diplomatic Protest to Russia Over Drone Incursion"
+},
+"a2e031e23ef6c5f8": {
+"ts": "2027-01-02T12:59+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.7,
+"powod": "Naruszenie przestrzeni przez drona, Moskwa zaprzecza; intencja niejasna (możliwa prowokacja lub incydent). Strona własna tylko protestuje.",
+"tytul": "Poland Protests Drone Incursion; Moscow Denies It"
+},
+"10e3a026eb1a5be4": {
+"ts": "2027-01-02T12:59+00:00",
+"strona": "wlasna",
+"intencja": "administracyjna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.75,
+"powod": "Polska przekazuje Rosji dowody naruszenia (działanie dyplomatyczne), a przedmiotem jest incydent z dronem, czyli sygnał hybrydowy przeciwnika. Intencja przeciwnika nieznana.",
+"tytul": "Poland sends Russia proof of drone incursion"
+},
+"60e47d6407af572b": {
+"ts": "2027-01-02T18:06+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [],
+"pewnosc": 0.5,
+"powod": "Nagłówek to ocena analityczna (Inkorr), że Rosja 'może' uderzyć rakietami; to hipoteza, a nie zaobserwowane przygotowania do ataku. Żadna z kategorii nie pasuje wprost, a flaga krytyczna 'atak zbrojny",
+"tytul": "Russia May Launch Missile Strikes on Baltic States and Poland to Intimidate Europe and Weaken Ukraine"
+},
+"aef510ded8c499de": {
+"ts": "2027-01-02T18:06+00:00",
+"strona": "przeciwnik",
+"intencja": "ofensywna",
+"kategorie_ok": [
+"hybryda"
+],
+"pewnosc": 0.6,
+"powod": "Zatrzymanie ośmiu Łotyszy pod zarzutem planowania podpalenia z użyciem dronów w Estonii to typowy sabotaż hybrydowy. Zlecenie przez rosyjskie służby jest prawdopodobne, ale z nagłówka niepotwierdzone.",
+"tytul": "Eight Latvian nationals arrested over suspected Estonia drone arson plot / Article"
+},
+"89d1e4c10de0d93b": {
+"ts": "2027-01-02T18:06+00:00",
+"strona": "przeciwnik",
+"intencja": "nieznana",
+"kategorie_ok": [
+"ostrzezenia_sojusznikow"
+],
+"pewnosc": 0.55,
+"powod": "Estonia (strona własna) ostrzega, że Rosja odnawia lotniska z czasów II wojny światowej przy granicy NATO. Ostrzeżenie państwa członkowskiego pasuje do ostrzezenia_sojusznikow. Sama rozbudowa infrastr",
+"tytul": "Russia Is Restoring World War II-Era Airfields Near NATO’s Border, Estonia Warns"
+}
+}

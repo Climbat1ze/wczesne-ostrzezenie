@@ -1,0 +1,1130 @@
+{
+ "wygenerowano": "2027-01-02T18:06+00:00",
+ "dzien": "2027-01-02",
+ "indeks": 14.4,
+ "natezenie": {
+  "wojska_granica": 0.052,
+  "gotowosc": 0.0,
+  "ewakuacja": 0.0,
+  "ostrzezenia_sojusznikow": 0.453,
+  "pretekst": 0.0,
+  "retoryka": 0.339,
+  "hybryda": 0.345,
+  "cyber": 0.782,
+  "granica_migracja": 0.165,
+  "przestrzen_transport": 0.236,
+  "cwiczenia": 0.0,
+  "deeskalacja": 0.92
+ },
+ "sila": {
+  "wojska_granica": 0.21,
+  "gotowosc": 0.0,
+  "ewakuacja": 0.0,
+  "ostrzezenia_sojusznikow": 2.41,
+  "pretekst": 0.0,
+  "retoryka": 1.66,
+  "hybryda": 1.69,
+  "cyber": 6.09,
+  "granica_migracja": 0.72,
+  "przestrzen_transport": 1.08,
+  "cwiczenia": 0.0,
+  "deeskalacja": 10.13
+ },
+ "wpisow_24h": 107,
+ "prog": {
+  "od": 0,
+  "nazwa": "Spokojnie",
+  "kolor": "zielony",
+  "opis": "Tło informacyjne bez wyraźnych sygnałów wobec Polski i Bałtów.",
+  "luzno": "Pij kawę",
+  "luzno_opis": "Świat jak zwykle wariuje, ale nie celuje w nas."
+ },
+ "trend": {
+  "wczoraj": 9.5,
+  "sr_7": 16.7,
+  "sr_30": 17.1,
+  "dni_historii": 74
+ },
+ "zbieznosc": {
+  "poziom": 1,
+  "nazwa": "Uwaga",
+  "kategorie": {
+   "wojska_granica": {
+    "grupy": 2,
+    "przyklady": [
+     {
+      "tytul": "Russia to Deploy Up to 4,000 Additional Troops to Kaliningrad, NATO General Says",
+      "link": "https://www.kyivpost.com/post/94251",
+      "wydawca": "Kyiv Post"
+     },
+     {
+      "tytul": "Putin to deploy additional 4,000 troops to Kaliningrad region - NATO general - RBC-Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTjg5UjZ6QlpHQmFwWWl0cTZmOEh1Zm9ZbC1RMEVJT1BQWXZ3dG5qVnRXc1VWc2RRWkVkbGhLWjlHUnd2TFdoM3o4RVJyZ1VzVXlmS0pmUFg3RW5ZQ21MbG01QXJzUUthTERia3NBcTkyclJWVi02X1BVU2VrRHIyRXJuXzNtUkhJLWFuQTl1bGRjREE4?oc=5",
+      "wydawca": "RBC-Ukraine"
+     }
+    ]
+   },
+   "gotowosc": {
+    "grupy": 0,
+    "przyklady": []
+   },
+   "ewakuacja": {
+    "grupy": 0,
+    "przyklady": []
+   },
+   "ostrzezenia_sojusznikow": {
+    "grupy": 2,
+    "przyklady": [
+     {
+      "tytul": "Russia Is Restoring World War II-Era Airfields Near NATO's Border, Estonia Warns",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQU4tQURUa3hXSnR1d3hnb1hhazFpamJVTEFQdDVVV3NiX2gzQkZSMWFSOW9aY0Y2LXN5bjdzcVpFT2sxSU1vbVpaSlNPT3NOTk9RMHZPMHc1a3daTERvaUtHVE1CWDJZYU01a21iTmNCek1PN3NxZzNCOFkyZmZwNEk0UTV5RWJQX0JHODc1R1VoSWs4TUVuUzBTUHVJZzUtWDlZcktQaw?oc=5",
+      "wydawca": "inkl"
+     },
+     {
+      "tytul": "Russia Is Restoring World War II-Era Airfields Near NATO’s Border, Estonia Warns",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2hudEFyS0FlWThPN3RnbTZjc081Rk9nZHZFSEczdG5kYjllal9HMjEtZ2pFTEJHczFISFdfUkdpMGZTaXFyMjNLRUpjRG5SN1BDeFRsNXNaRUFhNXdqaFEtZVVnM0haRzNCdWIyRkFkR185VlhldzBkc19EQXFlVVpZeWRpdDlFdnN5akhtR2s5WlE?oc=5",
+      "wydawca": "International Business Times"
+     }
+    ]
+   },
+   "pretekst": {
+    "grupy": 1,
+    "przyklady": [
+     {
+      "tytul": "Aimar Ventsel: What do they think about Estonia in Russia?",
+      "link": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",
+      "wydawca": "ERR News (Estonia)"
+     }
+    ]
+   },
+   "retoryka": {
+    "grupy": 1,
+    "przyklady": [
+     {
+      "tytul": "Aimar Ventsel: What do they think about Estonia in Russia?",
+      "link": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",
+      "wydawca": "ERR News (Estonia)"
+     }
+    ]
+   },
+   "hybryda": {
+    "grupy": 6,
+    "przyklady": [
+     {
+      "tytul": "Rosyjski dron w polskiej przestrzeni. MSZ przekazało notę protestacyjną",
+      "link": "https://defence24.pl/wiadomosci/rosyjski-dron-w-polskiej-przestrzeni-msz-przekazalo-note-protestacyjna",
+      "wydawca": "Defence24"
+     },
+     {
+      "tytul": "Poland sends Russia proof of drone incursion",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVBmYklEd1ltWW44Z0ItYllCSDdublRZVmxERm5wbWc4aElQRnBCZmVtOVA3bEpwTmphNDNXZ3B3Sm1vNzIxWWRHM2ZfZFJzZUs5Y053NkprQkZjUFJLX3REZm1UZjhEZktkWHVSbWJvTDJxM2RFYm5MV3hLMExyTXg3cm5uWngxSkhHcDBDallVLTQ?oc=5",
+      "wydawca": "Breakingthenews.net"
+     },
+     {
+      "tytul": "Poland Protests Drone Incursion; Moscow Denies It",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnUtU3FKZXNLNS1pMUdsY3RxYVJRbGhFdVg5bk1xX2V6NHF4NlNUamV5Y0I4ZXhlblpRM01VYVNpQmY3SmdWQW9rUmdYRFIyYkRMWmdRSnA5ajgxYjNtTjFBemo3UDFNWDNaalZ3OG00YXlSREdiWmRuUXk3NF9HNFQzdHNWcWg1OU10YUlFN0NFV3ZOZUE?oc=5",
+      "wydawca": "The Eastern Herald"
+     },
+     {
+      "tytul": "Poland Sends Diplomatic Protest to Russia Over Drone Incursion",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa3VIQlpvN2Y3dmxNNjFPZ3VRR2lTOTNCUXZBbldnc0o5TmR4U1RjWnZoRFZoQW5NRXRBcnFCQm04Z2N0VUExQW1IZHBUOU9fLVhmOHhsRlhGaFJIbndhek9BZ1Z0R1lCelg1ZzV2ci1mcmJuTVU3Zy1ONm9wQlpQMTd2UW1BMnhzQnhHQ09HOFZ4dHROZnF4VGtB?oc=5",
+      "wydawca": "Caspian Post"
+     }
+    ]
+   },
+   "przestrzen_transport": {
+    "grupy": 0,
+    "przyklady": []
+   }
+  },
+  "zbiezne": [
+   "hybryda"
+  ]
+ },
+ "analogia": [
+  {
+   "kategoria": "wojska_granica",
+   "kiedy": "XI 2021",
+   "co": "Zdjęcia satelitarne i dokument wywiadu USA: ok. 175 tys. żołnierzy przy granicy Ukrainy (Washington Post, 3.12.2021).",
+   "odpowiednik": "Rosja lub Białoruś gromadzi albo przerzuca własne wojska, sprzęt lub rakiety w pobliże Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": true,
+   "grup": 21,
+   "odrzucone": 22,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Putin to deploy additional 4,000 troops to Kaliningrad region - NATO general - RBC-Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTjg5UjZ6QlpHQmFwWWl0cTZmOEh1Zm9ZbC1RMEVJT1BQWXZ3dG5qVnRXc1VWc2RRWkVkbGhLWjlHUnd2TFdoM3o4RVJyZ1VzVXlmS0pmUFg3RW5ZQ21MbG01QXJzUUthTERia3NBcTkyclJWVi02X1BVU2VrRHIyRXJuXzNtUkhJLWFuQTl1bGRjREE4?oc=5",
+     "wydawca": "RBC-Ukraine",
+     "powod": "Rosja przerzuca dodatkowe 4 tys. własnych żołnierzy do Obwodu Kaliningradzkiego, przy granicy Polski i Litwy; konkretne zdarzenie, choć mniejsza skala."
+    },
+    {
+     "tytul": "Russia to redeploy up to 4,000 troops to Kaliningrad, says NATO general",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbW1mVEdDd3FTdDdTbDhWelhUNWFad2MwSVhxaUM4c3J1SWhwTzJhanJGOTlXN2pycEkyVzVBbXN1WXBldXA4YnNxUkNhTm0wNnFRaEZPaXdvQ1NScFEtd0l3RDFQMzhxd1lnUDhPdXlQZEk1Z2t1NFdXZTFhdVlkQUpYekYzT1ZhZVVzcnNEeEJXS0lqTWpnUDNtcjhHZVZHdEFVeXVpS1lPZmdqU1VhZg?oc=5",
+     "wydawca": "The Straits Times",
+     "powod": "To samo zdarzenie: Rosja przerzuca do 4000 żołnierzy do Kaliningradu, przy granicy z Polską i Litwą."
+    }
+   ]
+  },
+  {
+   "kategoria": "ostrzezenia_sojusznikow",
+   "kiedy": "XI–XII 2021",
+   "co": "USA i Wielka Brytania publicznie ostrzegają, że Rosja może zaatakować; odtajniają wywiad.",
+   "odpowiednik": "Rząd, wywiad albo dowództwo USA, Wielkiej Brytanii, NATO lub państwa regionu publicznie ostrzega, że Rosja lub Białoruś może zaatakować Polskę, Bałtów lub kraje nordyckie, albo ujawnia wywiad o takich planach. Rosyjskie oskarżenia, że to Polska lub NATO szykuje atak, NIE są odpowiednikiem (to pretekst).",
+   "trafienie": true,
+   "grup": 10,
+   "odrzucone": 25,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Russia Is Restoring World War II-Era Airfields Near NATO's Border, Estonia Warns",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQU4tQURUa3hXSnR1d3hnb1hhazFpamJVTEFQdDVVV3NiX2gzQkZSMWFSOW9aY0Y2LXN5bjdzcVpFT2sxSU1vbVpaSlNPT3NOTk9RMHZPMHc1a3daTERvaUtHVE1CWDJZYU01a21iTmNCek1PN3NxZzNCOFkyZmZwNEk0UTV5RWJQX0JHODc1R1VoSWs4TUVuUzBTUHVJZzUtWDlZcktQaw?oc=5",
+     "wydawca": "inkl",
+     "powod": "Estonia (państwo regionu) publicznie ostrzega przed odbudową przez Rosję lotnisk przy granicy NATO. To konkretne ostrzeżenie o rosyjskich przygotowaniach wojskowych, choć nie wprost o planowanym ataku"
+    },
+    {
+     "tytul": "Poland builds anti-tank defenses near Kaliningrad as NATO officials warn of a possible Russian attack",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQk0yYkNvLWsyMTdhd1JjeWYzTHIzVjdHZF9JdUF1NVdIZEFWbmZFLU9mNG56NGtCMjFKTzF3VzFfZmotZmRtZF9jNWhSYmNwRXloMnBqbGl3RlIzVXp1b3o4ekxoQWpDNFBCTnBHSkVxTkRpWFdnejdJTE1ISWlqMmFrUXQ?oc=5",
+     "wydawca": "International Business Times",
+     "powod": "Urzędnicy NATO ostrzegają przed możliwym rosyjskim atakiem, a Polska buduje umocnienia przy Kaliningradzie. Dotyczy Polski i jest to konkretne ostrzeżenie strony zachodniej."
+    }
+   ]
+  },
+  {
+   "kategoria": "retoryka",
+   "kiedy": "17.12.2021",
+   "co": "Rosja publikuje projekty traktatów z NATO i USA: żądanie gwarancji bezpieczeństwa i wycofania NATO.",
+   "odpowiednik": "Rosja stawia NATO, Polsce lub Bałtom formalne żądania albo ultimatum dotyczące bezpieczeństwa (wycofanie wojsk, gwarancje, strefy wpływów).",
+   "trafienie": false,
+   "grup": 1,
+   "odrzucone": 53,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Russia's historic ultimatum to NATO: \"Return to 1997 borders\" as 50 cargo planes land in Kaliningrad",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTGxoMGtmakhOTmQyV2Vxam56VFdDZTJhQkFuVVpGYVZ3d2h3U0N3aXJBV2hhcUpJYW5yME5LWXY4ZmVrSUE4Y2lFcHVubDh1MHJERVJsZkdwUjNfVzVoczN1MGE4bDFmTmxHOHM1c1FvNVk1Tm1EenB0TTdqUTQ4dkowbjJRUzV6Um55bWNWU0hnREE3QVFVSGFOTDNUZ1dxRS1BUHY4WnY3TVBDUF8tcHZFQmMxMG9JemdFaWVTT3RsdkVjbC1IRUFfdzhlSUc3RUt0VWZGNDQ1ajRjcHhfSWVoSWhCSXd2SkRCM3FqLTdjY1JNWkYtZDJUUGN1UXc?oc=5",
+     "wydawca": "Bankingnews",
+     "powod": "Nagłówek mówi o rosyjskim ultimatum wobec NATO (powrót do granic z 1997), co pasuje do formalnych żądań. Źródło to serwis finansowy, a wzmianka o 50 samolotach w Kaliningradzie brzmi sensacyjnie, więc"
+    }
+   ]
+  },
+  {
+   "kategoria": "cyber",
+   "kiedy": "14.01.2022",
+   "co": "Atak na ukraińskie strony rządowe i złośliwe oprogramowanie WhisperGate.",
+   "odpowiednik": "Poważny cyberatak na instytucje państwowe lub infrastrukturę Polski, Bałtów albo krajów nordyckich, przypisywany Rosji lub Białorusi.",
+   "trafienie": true,
+   "grup": 13,
+   "odrzucone": 96,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Operator sieci elektroenergetycznej w Polsce padł ofiarą cyberataku, trzeba było wyłączyć stronę",
+     "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/lenkijos-elektros-tinklu-operatorius-patyre-kibernetine-ataka-teko-isjungti-svetaine-57-2834360?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+     "wydawca": "15min.lt (Litwa)",
+     "powod": "Cyberatak na PSE, operatora krajowej sieci energetycznej w Polsce, to infrastruktura krytyczna. W nagłówku i leadzie brak jednak przypisania Rosji lub Białorusi, więc pewność jest umiarkowana."
+    },
+    {
+     "tytul": "Cyberattack on Poland's Orlen ‘almost certainly’ Russian retaliation for sanctions",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX3dCLTlodHBuOUZvSkJHQzJxVGVwUUp1ZElhaWdDTkhCRDVUNVRSN1JEWFozaGtKNFFlbFBUU2tGWExuZ1U3cDQtRmNPdWQwRFN2Mzc0YnYydzI3dm1CNXk3ZDU5XzE3V1pieXdSdV9RSjV5LXJnNWprWFZQZzBQQWtlSFM3Y040SGpvUUp4aGN3MHpyYldKNFdTelhERWly?oc=5",
+     "wydawca": "TVP World",
+     "powod": "Cyberatak na Orlen, polskiego koncernu państwowego i infrastrukturę energetyczną, przypisywany Rosji jako odwet za sankcje."
+    }
+   ]
+  },
+  {
+   "kategoria": "pretekst",
+   "kiedy": "14.01.2022",
+   "co": "USA ostrzegają, że Rosja przygotowuje operację pod fałszywą flagą jako pretekst.",
+   "odpowiednik": "Zachodnie służby lub rządy ostrzegają, że Rosja szykuje prowokację pod fałszywą flagą wobec Polski, Bałtów lub krajów nordyckich, albo Rosja oskarża te państwa o przygotowanie ataku i buduje w ten sposób pretekst.",
+   "trafienie": true,
+   "grup": 8,
+   "odrzucone": 26,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "West seeks to open second front in Kaliningrad — Belarusian president",
+     "link": "https://tass.com/world/2236681",
+     "wydawca": "TASS (EN)",
+     "powod": "Łukaszenka oskarża Zachód o chęć otwarcia drugiego frontu w Kaliningradzie i nazywa oskarżenia pod adresem Rosji pretekstem – rosyjska strona buduje narrację o agresji Zachodu. Jest to jednak wypowied"
+    },
+    {
+     "tytul": "K. Budrys: wykryto próby rosyjskiego wywiadu zorganizowania prowokacji z Kaliningradu",
+     "link": "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/16/news/k-budrys-fiksuojami-rusijos-zvalgybos-bandymai-rengti-provokacijas-is-kaliningrado-45393786",
+     "wydawca": "Lrytas.lt (Litwa)",
+     "powod": "Litewski minister (rząd regionu) ujawnia, że rosyjski wywiad próbował zorganizować prowokacje z Kaliningradu wobec sąsiadów jako pretekst – zgodne z ostrzeżeniem o fałszywej fladze."
+    }
+   ]
+  },
+  {
+   "kategoria": "gotowosc",
+   "kiedy": "I 2022",
+   "co": "Doniesienia o zapasach krwi i szpitalach polowych przy granicy.",
+   "odpowiednik": "Rosja lub Białoruś gromadzi zapasy krwi, rozwija szpitale polowe, mobilizuje rezerwistów albo podnosi gotowość bojową w pobliżu Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 16,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "ewakuacja",
+   "kiedy": "23.01 i 11.02.2022",
+   "co": "USA ewakuują rodziny dyplomatów z Kijowa, potem wzywają obywateli do wyjazdu.",
+   "odpowiednik": "Państwa zachodnie ewakuują dyplomatów lub wzywają obywateli do opuszczenia Polski, Bałtów lub krajów nordyckich.",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 2,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "cwiczenia",
+   "kiedy": "10–20.02.2022",
+   "co": "Ćwiczenia Union Resolve na Białorusi; wojska rosyjskie nie wracają po ich końcu.",
+   "odpowiednik": "Duże ćwiczenia wojsk Rosji lub Białorusi blisko Polski, Bałtów lub krajów nordyckich, zwłaszcza gdy wojska nie wracają po ich końcu. Ćwiczenia NATO, Polski albo państw europejskich NIE są odpowiednikiem.",
+   "trafienie": false,
+   "grup": 1,
+   "odrzucone": 10,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Niepokojące ćwiczenia Rosji u granic Polski",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYld2b2NTdm1QeWk2Qm9MeWhka25UcHVOT0hoRVVSajQ2S19yVEhIUC1ITjhldGgwcHBsZkVpWF9BUGtkT0RxNnRsbFNlNlF0c2dubWFzcWJSb0xHZ01rUDdNamZaLU1YY1VVWEFqejgyUmdJbk1YdndJNVlkczNvQnRSaHNJbkdNNUM0WjRLcmVJdzQ5MmlsTGNiZlFFVUEwOUxCTmdqSFhhNWc1VWVDbTdvdFAxMTRLNDRaX3k2SktNREtzVURWTzFkLTZWbUoxM0pz?oc=5",
+     "wydawca": "Portal i.pl",
+     "powod": "Nagłówek mówi o ćwiczeniach Rosji u granic Polski, więc działa właściwa strona i właściwy cel. Brak szczegółów o skali i o tym, czy wojska pozostają po zakończeniu, obniża pewność."
+    }
+   ]
+  },
+  {
+   "kategoria": "przestrzen_transport",
+   "kiedy": "II 2022",
+   "co": "Ubezpieczyciele i linie lotnicze wycofują się z ukraińskiego nieba; 24.02 zamknięcie przestrzeni.",
+   "odpowiednik": "Ubezpieczyciele lub linie lotnicze wycofują się z lotów nad Polską, Bałtami lub krajami nordyckimi z powodu zagrożenia wojskowego, albo przestrzeń zostaje zamknięta.",
+   "trafienie": false,
+   "grup": 0,
+   "odrzucone": 3,
+   "niezweryfikowane": 0,
+   "przyklady": []
+  },
+  {
+   "kategoria": "hybryda",
+   "kiedy": "II 2022",
+   "co": "Incydenty i ostrzał w Donbasie przedstawiane przez Rosję jako ataki Ukrainy.",
+   "odpowiednik": "Incydenty, sabotaż, drony lub prowokacje na terytorium Polski, Bałtów lub krajów nordyckich, przypisywane Rosji lub Białorusi albo przedstawiane przez Rosję jako agresja tych państw.",
+   "trafienie": true,
+   "grup": 105,
+   "odrzucone": 134,
+   "niezweryfikowane": 0,
+   "przyklady": [
+    {
+     "tytul": "Poland Sends Diplomatic Protest to Russia Over Drone Incursion",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa3VIQlpvN2Y3dmxNNjFPZ3VRR2lTOTNCUXZBbldnc0o5TmR4U1RjWnZoRFZoQW5NRXRBcnFCQm04Z2N0VUExQW1IZHBUOU9fLVhmOHhsRlhGaFJIbndhek9BZ1Z0R1lCelg1ZzV2ci1mcmJuTVU3Zy1ONm9wQlpQMTd2UW1BMnhzQnhHQ09HOFZ4dHROZnF4VGtB?oc=5",
+     "wydawca": "Caspian Post",
+     "powod": "Polska składa protest dyplomatyczny wobec Rosji za naruszenie przestrzeni powietrznej przez drona – incydent na terytorium Polski przypisywany Rosji."
+    },
+    {
+     "tytul": "Poland sends Russia proof of drone incursion",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVBmYklEd1ltWW44Z0ItYllCSDdublRZVmxERm5wbWc4aElQRnBCZmVtOVA3bEpwTmphNDNXZ3B3Sm1vNzIxWWRHM2ZfZFJzZUs5Y053NkprQkZjUFJLX3REZm1UZjhEZktkWHVSbWJvTDJxM2RFYm5MV3hLMExyTXg3cm5uWngxSkhHcDBDallVLTQ?oc=5",
+     "wydawca": "Breakingthenews.net",
+     "powod": "Polska przekazuje Rosji dowody na wtargnięcie drona – konkretny incydent w Polsce przypisywany Rosji."
+    }
+   ]
+  }
+ ],
+ "skoki": [],
+ "trend_alarm": {
+  "stan": "norma",
+  "opis": "średnia z 7 dni -1 pkt wobec normy 18 z poprzednich 30 dni; suma nadwyżek 0 przy progu 22.",
+  "norma": 17.7,
+  "sigma": 5.6,
+  "suma": 0.0,
+  "prog": 22.4,
+  "nadwyzka_7d": -1.4
+ },
+ "najwazniejsze": [
+  {
+   "tytul": "W cyberataku wykradziono dane 2,9 mln użytkowników portalu usług publicznych Litwy",
+   "link": "https://www.tvnet.lv/8610856/kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-2-9-miljonu-lietotaju-dati",
+   "lead": "W cyberataku wykradziono dane 2,9 mln użytkowników – osób fizycznych i prawnych – portalu usług publicznych Litwy, poinformowała w piątek Litewska Agencja Cyfrowych Rozwiązań Państwowych.",
+   "jezyk": "lv",
+   "oryginal": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju dati",
+   "data": "2027-01-01T22:13+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 2.16,
+   "zrodla": [
+    [
+     "Diena (Łotwa)",
+     "https://diena.lv/raksts/pasaule/baltijas-valstis/kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-29-miljonu-lietotaju-dati?utm_source=rss&utm_campaign=rss&utm_medium=links"
+    ],
+    [
+     "TVNET (Łotwa)",
+     "https://www.tvnet.lv/8610856/kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-2-9-miljonu-lietotaju-dati"
+    ]
+   ],
+   "grup": 2
+  },
+  {
+   "tytul": "Parkujesz przy lotnisku? Wyciekły dane klientów sieci parkingów",
+   "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/parkujesz-przy-lotnisku-wyciekly-dane-klientow-sieci-parkingow",
+   "lead": "W wyniku cyberataku na znaną sieć parkingów lotniskowych w Polsce doszło do wycieku danych klientów. Incydent obejmuje m.in. informacje o rezerwacjach, w tym płatnościach.",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2027-01-02T10:12+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.7,
+   "zrodla": [
+    [
+     "CyberDefence24",
+     "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/parkujesz-przy-lotnisku-wyciekly-dane-klientow-sieci-parkingow"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Specjalista ds. cyberbezpieczeństwa ostrzega: w internecie rzekomo sprzedawane są dane Litwinów",
+   "link": "https://www.15min.lt/naujiena/aktualu/lietuva/kibernetinio-saugumo-specialistas-paskelbe-apie-galima-prekyba-nutekintais-lietuvos-gyventoju-duomenimis-56-2840622?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "lead": "Po ogromnym cyberataku, w wyniku którego wykradziono dane 2,9 mln użytkowników Bram Elektronicznej Administracji, w mediach społecznościowych pojawiły się informacje o możliwym handlu nimi. Specjalista ds. cyberbezpieczeństwa…",
+   "jezyk": "lt",
+   "oryginal": "Kibernetinio saugumo specialistas įspėja: internete esą parduodami lietuvių duomenys",
+   "data": "2027-01-02T12:17+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "15min.lt (Litwa)",
+     "https://www.15min.lt/naujiena/aktualu/lietuva/kibernetinio-saugumo-specialistas-paskelbe-apie-galima-prekyba-nutekintais-lietuvos-gyventoju-duomenimis-56-2840622?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "W internecie za 120 dolarów sprzedają już dane Litwinów: ostrzeżenie, przed czym się teraz chronić",
+   "link": "https://www.lrytas.lt/verslas/rinkos-pulsas/2027/01/02/news/internete-uz-120-doleriu-jau-pardavinejami-lietuviu-duomenis-ispeja-ko-dabar-saugotis-45658114",
+   "lead": "Skutki cyberataku przeprowadzonego w ostatni dzień minionego roku już się ujawniają – w internecie wykryto ogłoszenie, w którym proponuje się zakup danych, które jak się podejrzewa, zostały wykradzione z Bram Elektronicznej Administracji. O takim ogłoszeniu…",
+   "jezyk": "lt",
+   "oryginal": "Internete už 120 dolerių jau pardavinėjami lietuvių duomenys: įspėja, ko dabar saugotis",
+   "data": "2027-01-02T12:25+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "Lrytas.lt (Litwa)",
+     "https://www.lrytas.lt/verslas/rinkos-pulsas/2027/01/02/news/internete-uz-120-doleriu-jau-pardavinejami-lietuviu-duomenis-ispeja-ko-dabar-saugotis-45658114"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Po cyberataku – komunikat dla mieszkańców: informuje, jakich środków ostrożności przestrzegać",
+   "link": "https://www.lrytas.lt/verslas/rinkos-pulsas/2027/01/02/news/po-kibernetines-atakos-zinute-gyventojams-skelbia-kokiu-atsargumo-priemoniu-imtis-45659945",
+   "lead": "Po cyberataku na „Elektroniczne Wrota Władzy” Narodowe Centrum Cyberbezpieczeństwa (NKSC) zaleca mieszkańcom Litwy podjęcie środków ostrożności.",
+   "jezyk": "lt",
+   "oryginal": "Po kibernetinės atakos – žinutė gyventojams: skelbia, kokių atsargumo priemonių imtis",
+   "data": "2027-01-02T14:54+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.44,
+   "zrodla": [
+    [
+     "Lrytas.lt (Litwa)",
+     "https://www.lrytas.lt/verslas/rinkos-pulsas/2027/01/02/news/po-kibernetines-atakos-zinute-gyventojams-skelbia-kokiu-atsargumo-priemoniu-imtis-45659945"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Potężny cyberatak na Litwę. Wyciekły dane prawie 3 mln osób i 200 tys. firm",
+   "link": "https://www.rmf24.pl/fakty/swiat/news-potezny-cyberatak-na-litwe-wyciekly-dane-prawie-3-mln-osob-i,nIdn,1032483",
+   "lead": "Potężny cyberatak na Litwę. Wyciekły dane prawie 3 mln osób i 200 tys. firm",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2027-01-02T11:08+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.2,
+   "zrodla": [
+    [
+     "RMF24 Świat",
+     "https://www.rmf24.pl/fakty/swiat/news-potezny-cyberatak-na-litwe-wyciekly-dane-prawie-3-mln-osob-i,nIdn,1032483"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Ogromny cyberatak u sąsiada Polski. W 30 minut wykradziono dane 2,7 mln osób",
+   "link": "https://www.polsatnews.pl/wiadomosc/2027-01-02/ogromny-cyberatak-u-sasiada-polski-w-30-minut-wykradziono-dane-27-mln-osob/",
+   "lead": "W wyniku cyberataku na Litwie skradzono dane z ok. 2,7 mln kont osób fizycznych oraz 200 tys. podmiotów prawnych - przekazano w sobotę po posiedzeniu rządowej Komisji Bezpieczeństwa Narodowego. Do ataku wykorzystano narzędzia sztucznej inteligencji, łamiąc zabezpieczenia sieci Litewskiej Służby Geol",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2027-01-02T12:26+00:00",
+   "kategorie": [
+    "cyber"
+   ],
+   "ocena": 1.2,
+   "zrodla": [
+    [
+     "Polsat News Świat",
+     "https://www.polsatnews.pl/wiadomosc/2027-01-02/ogromny-cyberatak-u-sasiada-polski-w-30-minut-wykradziono-dane-27-mln-osob/"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "Alarm na wschodniej flance NATO. Francuski system Mistral zestrzelił drona",
+   "link": "https://www.rp.pl/konflikty-zbrojne/art45707941-alarm-na-wschodniej-flance-nato-francuski-system-mistral-zestrzelil-drona",
+   "lead": "Francuskie siły rozmieszczone w Rumunii zestrzeliły drona, który naruszył przestrzeń powietrzną państwa NATO. Do akcji wkroczył system obrony przeciwlotniczej Mistral. Mieszkańcy terenów przy granicy z Ukrainą otrzymali ostrzeżenia.",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2027-01-02T15:29+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 1.14,
+   "zrodla": [
+    [
+     "Rzeczpospolita",
+     "https://www.rp.pl/konflikty-zbrojne/art45707941-alarm-na-wschodniej-flance-nato-francuski-system-mistral-zestrzelil-drona"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "French NATO troops shoot down drone after Romanian airspace breach, authorities say",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0pBUS1DamtQZ09hVng2bHRlbmhzMEYxNXJvbGZVNHNuQ1l5ck9kZURndmZGOWxrS0l4dkRNWlhOY1JSVTNfS1ZBSkRmd1FXQXhxYTdkUzR1Y1pvbWNyem1jcWh1OHdzWW95ZzlGbDhtLXR3bmdzUk9rRGlzZVBDdg?oc=5",
+   "lead": "French NATO troops shoot down drone after Romanian airspace breach, authorities say AOL.co.uk",
+   "jezyk": null,
+   "oryginal": null,
+   "data": "2027-01-02T14:56+00:00",
+   "kategorie": [
+    "hybryda"
+   ],
+   "ocena": 0.86,
+   "zrodla": [
+    [
+     "AOL.co.uk",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0pBUS1DamtQZ09hVng2bHRlbmhzMEYxNXJvbGZVNHNuQ1l5ck9kZURndmZGOWxrS0l4dkRNWlhOY1JSVTNfS1ZBSkRmd1FXQXhxYTdkUzR1Y1pvbWNyem1jcWh1OHdzWW95ZzlGbDhtLXR3bmdzUk9rRGlzZVBDdg?oc=5"
+    ]
+   ],
+   "grup": 1
+  },
+  {
+   "tytul": "VSAT: pierwszego dnia roku na granicy z Białorusią nie odnotowano nielegalnych migrantów",
+   "link": "https://www.lrytas.lt/lietuvosdiena/aktualijos/2027/01/02/news/vsat-pirmaja-metu-diena-pasienyje-su-baltarusija-neteisetu-migrantu-nefiksuota-45654779",
+   "lead": "Pierwszego dnia tego roku na litewskiej granicy z Białorusią nie odnotowano nielegalnych migrantów – poinformowała Państwowa Służba Ochrony Granicy (VSAT).",
+   "jezyk": "lt",
+   "oryginal": "VSAT: pirmąją metų dieną pasienyje su Baltarusija neteisėtų migrantų nefiksuota",
+   "data": "2027-01-02T07:29+00:00",
+   "kategorie": [
+    "granica_migracja"
+   ],
+   "ocena": 0.72,
+   "zrodla": [
+    [
+     "Lrytas.lt (Litwa)",
+     "https://www.lrytas.lt/lietuvosdiena/aktualijos/2027/01/02/news/vsat-pirmaja-metu-diena-pasienyje-su-baltarusija-neteisetu-migrantu-nefiksuota-45654779"
+    ]
+   ],
+   "grup": 1
+  }
+ ],
+ "wlasne": [
+  {
+   "tytul": "Odwołany lot z Wilna do Tel Awiwu, samolot lecący do Dubaju zawrócił",
+   "link": "https://www.lrt.lt/naujienos/verslas/4/3163069/atsauktas-skrydis-is-vilniaus-i-tel-aviva-grizo-i-dubaju-isskrides-lektuvas",
+   "wydawca": "LRT (Litwa, po litewsku)",
+   "data": "2027-01-02T12:30+00:00",
+   "zdjete": [
+    "przestrzen_transport"
+   ],
+   "zdjete_nazwy": [
+    "zamknięcia przestrzeni powietrznej i odwołane loty"
+   ],
+   "powod": "Odwołania lotów wynikają z amerykańsko-izraelskich uderzeń na Iran, nie z działań Rosji ani Białorusi; to nie jest zamknięcie przestrzeni w regionie bałtyckim przez przeciwnika.",
+   "grup": 1
+  },
+  {
+   "tytul": "Wojna z Iranem może wpłynąć na bezpieczeństwo Polski. Gen. Polko wskazuje dwa zagrożenia",
+   "link": "https://www.rp.pl/wojsko/art45707541-wojna-z-iranem-moze-wplynac-na-bezpieczenstwo-polski-gen-polko-wskazuje-dwa-zagrozenia",
+   "wydawca": "Rzeczpospolita",
+   "data": "2027-01-02T11:39+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Komentarz polskiego generała (ekspert) o możliwych skutkach wojny USA z Iranem; to ocena ryzyka, nie działanie przeciwnika. Wzmianka o nasileniu działań hybrydowych jest hipotetyczna, a nie retoryką K",
+   "grup": 1
+  },
+  {
+   "tytul": "Dekoracje wykonane przez łotewskie dzieci zdobią choinkę ambasady w Londynie",
+   "link": "https://www.lsm.lv/raksts/kultura/izklaide/01.01.2027-latviesu-bernu-rotajumi-grezno-vestniecibas-egliti-londona.a678248/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "wydawca": "LSM (Łotwa, po łotewsku)",
+   "data": "2027-01-01T16:49+00:00",
+   "zdjete": [
+    "ewakuacja"
+   ],
+   "zdjete_nazwy": [
+    "ewakuacja dyplomatów i ostrzeżenia dla podróżnych"
+   ],
+   "powod": "Świąteczna tradycja łotewskich dzieci i ambasady w Londynie; to nie ewakuacja dyplomatów ani ostrzeżenie dla podróżnych, a przeciwnik nie występuje. Kategoria przypisana błędnie, prawdopodobnie przez ",
+   "grup": 1
+  },
+  {
+   "tytul": "Message received - Russia to NATO: \"Dare to touch Kaliningrad!\" - Harsh retaliation, Iskanders in position",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWXpTR2QwRmNQejVtcmVwN2FTSERibzViLXhQdFNDOFVhWFBNTGE5SmNNSGp6Umo3OUUxVlRBaDBBU0JZQWZZSzRnSXk4d3NDRDRtTXVfWmNPWV8xRVdVZUw2WW1nVXhpTDJLam52bEYzZVotdmVYeDNYQzc4YTJ0YnQ3akV0UjZvQUEza1gtY1Flc042SGV2MUJlMTgxX3ZVdWhBWVBDY2ljMEpIVUxyQndaUjVaMTdsOE5LS0RXTGhqNjNKck1Nb2FSYnV0ZGtwLWFZaUl2MHdmejBpZEpUUFY5MWdub1VqOVluT1hB?oc=5",
+   "wydawca": "Bankingnews",
+   "data": "2027-01-01T14:33+00:00",
+   "zdjete": [
+    "wojska_granica"
+   ],
+   "zdjete_nazwy": [
+    "koncentracja wojsk przy granicy"
+   ],
+   "powod": "Nagłówek przedstawia groźbę Rosji wobec NATO w sprawie Kaliningradu i wzmiankę o Iskanderach „w pozycji”. To sygnał retoryczny i odstraszający, a nie koncentracja wojsk przy granicy. Iskandery stale s",
+   "grup": 1
+  },
+  {
+   "tytul": "Niebezpieczna prowokacja białoruskich służb. Szef MON: To absolutnie nieakceptowalne. Wezwiemy attaché obrony Białorusi",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1dGUS1qMmdtb2t4MGQ3SDlrWlBiWnYzVW5sUUJTMkVOdVI0UkhmUzR2NVRpWHpuT1J1UGpwVUFxeHdFYjNjTnp3dGpLaDdQYlpRQjdvM0c4ejBYal9mZUwyZGo1YlVTdnZIVVp6MFR4SnkxRDM5TnBnV0NSTTdnVG5Rdw?oc=5",
+   "wydawca": "wPolityce.pl",
+   "data": "2027-01-01T10:39+00:00",
+   "zdjete": [
+    "pretekst"
+   ],
+   "zdjete_nazwy": [
+    "budowanie pretekstu i oskarżenia"
+   ],
+   "powod": "Działającym jest białoruski wywiad (prowokacja), a polski MON tylko reaguje dyplomatycznie. Kategoria 'pretekst' nie pasuje: to Polska oskarża Białoruś, a nie przeciwnik buduje pretekst do agresji. Na",
+   "grup": 1
+  },
+  {
+   "tytul": "„Wojna to system”. Ochotnik o doświadczeniach z frontu, dronach i lekcjach dla wojska",
+   "link": "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/wojna-to-system-ochotnik-o-doswiadczeniach-z-frontu-dronach-i-lekcjach-dla-wojska",
+   "wydawca": "Defence24",
+   "data": "2027-01-01T08:30+00:00",
+   "zdjete": [
+    "gotowosc"
+   ],
+   "zdjete_nazwy": [
+    "gotowość bojowa i mobilizacja"
+   ],
+   "powod": "Wywiad z polskim ochotnikiem o doświadczeniach z frontu w Ukrainie i lekcjach dla wojska. To materiał informacyjny, a nie sygnał przeciwnika. Słowo „mobilizacja” dotyczy ukraińskich rezerwistów, więc ",
+   "grup": 1
+  },
+  {
+   "tytul": "Sikorski odpowiada Ławrowowi propozycją przekazania Ukrainie broni jądrowej",
+   "link": "https://www.tvnet.lv/8610471/sikorskis-atbild-lavrovam-ar-ierosinajumu-atdot-ukrainai-kodolierocus",
+   "wydawca": "TVNET (Łotwa)",
+   "data": "2026-12-31T18:56+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Wypowiedź Sikorskiego (strona własna) jest ironiczną odpowiedzią retoryczną na postulat Ławrowa. Nie jest to ultimatum ani groźba Kremla, więc kategoria 'retoryka' nie opisuje tu sygnału zagrożenia ze",
+   "grup": 1
+  },
+  {
+   "tytul": "Polish foreign minister responds to Lavrov's idea of NATO returning to 1997 borders, suggesting Russia return Ukraine's nuclear weapons",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070289/",
+   "wydawca": "Ukrainska Pravda EN",
+   "data": "2026-12-31T18:27+00:00",
+   "zdjete": [
+    "retoryka"
+   ],
+   "zdjete_nazwy": [
+    "retoryka i ultimata kremla"
+   ],
+   "powod": "Nagłówek opisuje ripostę Sikorskiego (strona własna) na wcześniejsze żądanie Ławrowa dotyczące cofnięcia NATO do granic z 1997 r. Sama odpowiedź Polski nie jest sygnałem zagrożenia. Retoryka Ławrowa j",
+   "grup": 1
+  }
+ ],
+ "intencja": {
+  "ocenione": 159,
+  "po_stronie": {
+   "wlasna": 24,
+   "przeciwnik": 112,
+   "neutralna": 19,
+   "sojusznicza": 4
+  },
+  "przyklady_wlasne": [
+   "Alert RCB dla województwa lubelskiego. Zagrożenie atakiem z powietrza",
+   "Nowe zagrożenia zmieniają wymagania wobec infrastruktury",
+   "Poland puts air defences on alert after Russian drone crash",
+   "Poland Grounds Rzeszow Flights as Russia Resumes Strikes on Ukraine",
+   "Poland puts air defenses on alert as Russia launches massive attack on Ukraine - RBC-Ukraine"
+  ]
+ },
+ "historia": [
+  {
+   "dzien": "2026-10-19",
+   "indeks": 4.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-20",
+   "indeks": 1.7,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-21",
+   "indeks": 3.2,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-22",
+   "indeks": 0.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-23",
+   "indeks": 2.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-25",
+   "indeks": 0.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-26",
+   "indeks": 3.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-27",
+   "indeks": 0.0,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-28",
+   "indeks": 6.1,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-29",
+   "indeks": 7.1,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-30",
+   "indeks": 3.4,
+   "alarm": 1,
+   "rek": true
+  },
+  {
+   "dzien": "2026-10-31",
+   "indeks": 6.4,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-11-01",
+   "indeks": 1.8,
+   "alarm": 0,
+   "rek": true
+  },
+  {
+   "dzien": "2026-11-02",
+   "indeks": 24.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-03",
+   "indeks": 29.6,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-04",
+   "indeks": 15.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-05",
+   "indeks": 14.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-06",
+   "indeks": 18.7,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-07",
+   "indeks": 7.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-08",
+   "indeks": 4.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-09",
+   "indeks": 15.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-10",
+   "indeks": 17.7,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-11",
+   "indeks": 14.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-12",
+   "indeks": 13.6,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-13",
+   "indeks": 11.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-14",
+   "indeks": 7.6,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-15",
+   "indeks": 13.0,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-16",
+   "indeks": 18.4,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-17",
+   "indeks": 16.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-18",
+   "indeks": 20.8,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-19",
+   "indeks": 22.6,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-20",
+   "indeks": 26.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-21",
+   "indeks": 15.9,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-22",
+   "indeks": 17.0,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-23",
+   "indeks": 26.9,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-24",
+   "indeks": 14.1,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-25",
+   "indeks": 11.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-26",
+   "indeks": 22.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-27",
+   "indeks": 21.5,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-28",
+   "indeks": 7.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-29",
+   "indeks": 9.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-11-30",
+   "indeks": 19.5,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-01",
+   "indeks": 23.9,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-02",
+   "indeks": 33.2,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-03",
+   "indeks": 14.8,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-04",
+   "indeks": 19.1,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-05",
+   "indeks": 9.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-06",
+   "indeks": 11.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-07",
+   "indeks": 17.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-08",
+   "indeks": 15.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-09",
+   "indeks": 19.4,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-10",
+   "indeks": 20.0,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-11",
+   "indeks": 21.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-12",
+   "indeks": 13.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-13",
+   "indeks": 9.7,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-14",
+   "indeks": 20.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-15",
+   "indeks": 18.4,
+   "alarm": 1,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-16",
+   "indeks": 26.1,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-17",
+   "indeks": 24.2,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-18",
+   "indeks": 22.3,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-19",
+   "indeks": 19.7,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-20",
+   "indeks": 12.4,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-21",
+   "indeks": 19.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-22",
+   "indeks": 20.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-23",
+   "indeks": 17.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-24",
+   "indeks": 9.6,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-25",
+   "indeks": 15.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-26",
+   "indeks": 17.3,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-27",
+   "indeks": 17.9,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-28",
+   "indeks": 23.1,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-29",
+   "indeks": 22.4,
+   "alarm": 3,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-30",
+   "indeks": 13.8,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2026-12-31",
+   "indeks": 13.0,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2027-01-01",
+   "indeks": 9.5,
+   "alarm": 2,
+   "rek": false
+  },
+  {
+   "dzien": "2027-01-02",
+   "indeks": 14.4,
+   "alarm": 1,
+   "rek": false
+  }
+ ],
+ "skrot": [
+  "Poziom: spokojnie, indeks zagrożenia 14/100. Wobec tygodnia: bez zmian (-2); wobec miesiąca: bez zmian (-3).",
+  "Najsilniejsze sygnały: ostrzeżenia wywiadu i sojuszników (45% skali); cyberataki na państwo i infrastrukturę (78% skali); sabotaż, drony, naruszenia przestrzeni (34% skali).",
+  "Spiętrzenie zbieżnych komunikatów: uwaga. Co najmniej 3 niezależne redakcje w 72 h w kategoriach: sabotaż, drony, naruszenia przestrzeni.",
+  "Sygnały deeskalacji obecne (92% skali), obniżają indeks.",
+  "Analogia do zimy 2021/22: 5 z 10 zdarzeń, które poprzedziły atak Rosji na Ukrainę 24.02.2022, ma dziś odpowiednik w wiadomościach o Polsce, Bałtach i krajach nordyckich (każde opisały co najmniej 2 niezależne redakcje w 30 dniach)."
+ ]
+}
